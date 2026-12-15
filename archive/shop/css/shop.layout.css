@@ -1,0 +1,648 @@
+@charset "UTF-8";
+
+
+.doubleline-red{
+    background-image: url(../img/payment/doubleline_red.gif);
+    background-repeat: repeat-x;
+    background-position: center;
+}
+
+.doubleline-white{
+    background-image: url(../img/payment/doubleline_white.gif);
+    background-repeat: repeat-x;
+    background-position: center;
+}
+
+
+.box2 p{
+	padding:0 0 5px;
+}
+.box2 img{
+	width:80%;
+	border:2px solid #464646;
+}
+@media screen and (max-width: 679px) {
+	.box2 img{
+	width:100%;
+	}
+}
+
+/*
+ *
+ * Goods
+ *
+ *
+*/
+._parts_goods_head{
+	overflow:hidden;
+}
+
+	._parts_goods_head .title_text{
+		width:250px;
+		padding:10px 0 0;
+		float:left;
+	}
+	._parts_goods_head .title_image{
+		width:390px;
+		padding:0 0 0 15px;
+		box-sizing:border-box;
+		float:right;
+	}
+
+/* 横幅 680px以下 */
+@media screen and (max-width: 679px) {
+	._parts_goods_head .title_text{
+		width:100%;
+		float:none;
+	}
+	._parts_goods_head .title_image{
+		width:100%;
+		padding:10px 0 0;
+		float:right;
+	}
+}
+
+
+
+/*
+ *
+ * Goods
+ *
+ *
+*/
+.goods_list{
+	padding:15px;
+	color: #d5d4d4;
+    text-align: left;
+    background: #262626;
+    border: 1px solid #464444;
+	overflow:hidden;
+	box-sizing:border-box;
+	position:relative;
+	overflow:hidden;
+}
+	.goods_list_image{
+		width:115px;
+		float:left;
+	}
+
+		#shopPcBody ._parts_informationArticle .goods_list_image img,
+		#shopIngame ._parts_informationArticle .goods_list_image img{
+			margin:0;
+		}
+
+	.goods_list_txt{
+		width:490px;
+		box-sizing:border-box;
+		padding:0 0 0 15px;
+		float:left;
+	}
+
+	dl.goods_list_txt_note{
+		display:table;
+	}
+
+		.goods_list_txt_note dt{
+			min-width:50px;
+		}
+		.goods_list_txt_note dt,
+		.goods_list_txt_note dd{
+			word-wrap: keep-all;
+			display:table-cell;
+		}
+
+		.goods_list_txt_note dt p span,
+		.goods_list_txt_note dd p span{
+			max-width:1000px;
+			padding:0 1px 0 0;
+		}
+/* 横幅 680px以下 */
+@media screen and (max-width: 679px) {
+	.goods_list_image{
+		float:none;
+		width:100%;
+		text-align:center;
+		padding:0 0 10px;
+	}
+	.goods_list_image img{
+		max-width:115px;
+		margin:0 auto;
+	}
+
+	.goods_list_txt{
+		width:100%;
+		padding:0;
+	}
+
+}
+
+
+#lotTab{
+	width:400px;
+	padding:0 0 15px;
+	margin:0 auto;
+}
+
+#lotList2,#lotList2_2{
+	display:none;
+}
+
+
+
+
+
+
+/*
+ *
+ * lot_28
+ *
+*/
+.lot_28_table .detail_itemIcon{width:30px;height:30px;position:relative; float:left; margin:0 10px 0 0;}
+.lot_28_table .detail_itemIcon img {width:44px;height:44px;position: absolute;top: -7px;left: -7px;}
+.lot_28_table td.aicon{
+	position:relative;
+	padding:10px 10px 10px 50px;
+	border:1px soid #464444 !important;
+	border-width:1px 1px 1px 1px !important;
+}
+.lot_28_table td{height:30px;}
+.lot_28_table td:first-child{
+	border:1px soid #464444 !important;
+	border-width:1px 1px 1px 1px !important;
+}
+.lot_28_table td .detail_itemIcon{position:absolute;top:10px;left:10px;}
+.lot_28_table td .aname{width:100%;display:table-cell;min-height:30px;box-sizing:border-box;padding:0 0 0 40px;float:left;vertical-align: middle;}
+/* 横幅 640px以下 */
+@media screen and (max-width: 679px){
+	.lot_28_table ._parts_informationArticle table .detail_itemIcon img{width:44px !important;height:44px !important;}
+}
+
+
+
+._parts_lotList{
+	overflow:hidden;
+}
+	._parts_lotList > ul > li{
+		width:49.8%;
+		box-sizing:border-box;
+		padding:5px 15px;
+		border:1px solid #343734;
+		border-radius: 5px;
+		margin:3px 0 0;
+	}
+
+	._parts_lotList > ul > li:nth-child(even){
+		float:right;
+	}
+
+	._parts_lotList > ul > li:nth-child(odd){
+		float:left;
+	}
+
+.purpose ._parts_icon_lotRank{
+	position:absolute;
+	top:-11px;
+	left:4px;
+}
+
+
+/* 横幅 640px以下 */
+@media screen and (max-width: 639px) {
+	._parts_lotList > ul > li{
+		width:100%;
+	}
+
+	._parts_lotList > ul .addition{
+		display:none;
+	}
+
+	#lotTab{
+		width:100%;
+		max-width:400px;
+	}
+}
+
+
+/*
+ *
+ * インゲーム用
+ *
+*/
+#shopIngame{
+	padding:15px 0 0;
+}
+#shopPcBody ._parts_ui_noteBox p{
+	font-weight:bold;
+}
+.shopIngameBody{
+	width:450px;
+	margin:0 auto;
+}
+.shopAttentionBody{
+	width:100%;
+	box-sizing:border-box;
+	padding:0 10px;
+	margin:0 auto;
+}
+
+
+
+.itemheader{
+	position:relative;
+}
+	.itemheader h1{
+		text-align:left;
+		font-size:120%;
+		line-height:140%;
+		color:#a39a72;
+	}
+	.itemheader img{
+		position:absolute;
+		top:0;
+		left:0;
+	}
+
+	.itemheader .storne_number{
+		width:59px;
+		height:23px;
+		background:url(../img/payment/storne_number.jpg) no-repeat;
+		margin:8px 0 6px;
+		text-align:right;
+		padding:8px 10px 0;
+		color:#cac8c8;
+		position:relative;
+	}
+
+	.storne_number_sup{
+		width:80px;
+		position:absolute;
+		top:7px;
+		left:80px;
+	}
+
+	.itemheader .itemheaderInr{
+		padding:4px 0 0 100px;
+		min-height:70px;
+	}
+
+	.itemheader .itemheaderInr.noimage{
+		padding:4px 0 0 0;
+	}
+
+
+._parts_informationArticle h3{
+	background:none;
+	padding:0;
+	margin:0 0 5px;
+}
+
+._parts_informationArticle h2.purpose{
+	width: 100%;
+    color: #cac8c8;
+    padding: 10px 0;
+    margin: 0 0 10px;
+    font-weight: normal;
+    box-sizing: border-box;
+    background: url(/common/img/parts/_parts_border.gif) repeat-x left bottom #262626;
+    text-align: center;
+}
+	#shopPcBody ._parts_informationArticle img,
+	#shopIngame ._parts_informationArticle img{
+		max-width:none;
+		margin:0 0 6px;
+	}
+
+
+	._parts_ui_ingameBtn_caution a{
+		width:450px;
+		height:44px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/parts/_parts_ui_ingameBtn_caution.jpg) no-repeat;
+	}
+		._parts_ui_ingameBtn_caution a:hover{
+			background-position:bottom left;
+		}
+
+	._parts_ui_ingameBtn_detail a{
+		width:450px;
+		height:44px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/parts/_parts_ui_ingameBtn_detail.jpg) no-repeat;
+	}
+		._parts_ui_ingameBtn_detail a:hover{
+			background-position:bottom left;
+		}
+
+
+	._parts_ui_ingameBtn_loginTime a{
+		width:450px;
+		height:44px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/parts/_parts_ui_ingameBtn_loginTime.jpg) no-repeat;
+	}
+		._parts_ui_ingameBtn_loginTime a:hover{
+			background-position:bottom left;
+		}
+
+
+	._parts_ui_ingameBtn_detail2 a{
+		width:450px;
+		height:44px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/parts/_parts_ui_ingameBtn_detail2.jpg) no-repeat;
+	}
+		._parts_ui_ingameBtn_detail2 a:hover{
+			background-position:bottom left;
+		}
+
+	._parts_ui_ingameBtn_lot a{
+		width:450px;
+		height:44px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/parts/_parts_ui_ingameBtn_lot.jpg) no-repeat;
+	}
+		._parts_ui_ingameBtn_lot a:hover{
+			background-position:bottom left;
+		}
+
+
+
+	._parts_ui_ingameBtn_read a{
+		width:450px;
+		height:44px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/parts/_parts_ui_ingameBtn_read.jpg) no-repeat;
+	}
+		._parts_ui_ingameBtn_read a:hover{
+			background-position:bottom left;
+		}
+
+	._parts_ui_ingameBtn_submit{
+		display:none;
+	}
+	._parts_ui_ingameBtn_submit a{
+		width:450px;
+		height:44px;
+		display:block;
+		text-indent:-9999px;
+		margin:5px 0 12px;
+		background:url(../img/parts/_parts_ui_ingameBtn_submit.jpg) no-repeat;
+	}
+		._parts_ui_ingameBtn_submit a:hover{
+			background-position:bottom left;
+		}
+
+	._parts_ui_ingameBtn_stoneList a{
+		width:450px;
+		height:44px;
+		display:block;
+		text-indent:-9999px;
+		margin:5px 0 8px;
+		background:url(../img/parts/_parts_ui_ingameBtn_stoneList.jpg) no-repeat;
+	}
+		._parts_ui_ingameBtn_stoneList a:hover{
+			background-position:bottom left;
+		}
+
+
+
+	._parts_ui_ingameBtn_detail_s a{
+		width:113px;
+		height:37px;
+		display:block;
+		text-indent:-9999px;
+		margin:5px 0 8px;
+		background:url(../img/parts/_parts_ui_ingameBtn_detail_s.jpg) no-repeat;
+	}
+		._parts_ui_ingameBtn_detail_s a:hover{
+			background-position:bottom left;
+		}
+
+
+
+
+/*
+ *
+ * $_parts_ui_ingamePanel
+ *
+ *
+*/
+._parts_ui_ingamePanel{
+
+}
+	._parts_ui_ingamePanel .ingamePanelHead{
+		position:relative;
+	}
+		._parts_ui_ingamePanel .ingamePanelHead h1{
+			text-align:left;
+			font-size:120%;
+			color:#a39a72;
+			padding:3px 0 0 65px;
+		}
+		._parts_ui_ingamePanel .ingamePanelHead h3{
+			padding:3px 0 0 65px;
+			min-height:27px;
+		}
+
+
+		._parts_ui_ingamePanel .ingamePanelHead img{
+			position:absolute;
+			top:0;
+			left:0;
+		}
+		._parts_ui_ingamePanel .ingamePanelHead ._parts_ui_ingameBtn_detail_s{
+			position:absolute;
+			top:2px;
+			right:0;
+		}
+
+	._parts_ui_ingamePanel .ingamePanelBody{
+		overflow:hidden;
+		position:relative;
+	}
+		._parts_ui_ingamePanel .ingamePanelBody img{
+			position:absolute;
+			top:0;
+			right:0;
+		}
+
+		._parts_ui_ingamePanel .ingamePanelBody p{
+			padding:0 235px 0 0;
+		}
+		._parts_ui_ingamePanel .ingamePanelBody p.noImage{
+			padding:0 0 0 0;
+		}
+
+
+
+/* 横幅 640px以下 */
+@media screen and (max-width: 639px) {
+	._parts_ui_ingamePanel{
+
+	}
+		._parts_ui_ingamePanel .ingamePanelHead ._parts_ui_ingameBtn_detail_s{
+			position:inherit;
+			margin:0 auto;
+		}
+
+		._parts_ui_ingamePanel .ingamePanelBody{
+			min-height:100px;
+			position:relative;
+		}
+			._parts_ui_ingamePanel .ingamePanelBody img{
+				width:100%;
+				position:relative;
+				top:0;
+				left:0;
+			}
+
+			._parts_ui_ingamePanel .ingamePanelBody p{
+				padding:10px 0;
+			}
+
+}
+
+
+
+
+
+
+
+.voiceImage{
+	width:100%;
+	min-height:207px;
+	position:relative;
+}
+
+	.voiceImage img{
+		position:absolute;
+		top:0;
+		left:0;
+	}
+	.voiceImage .voiceImageInr{
+		padding:0 0 0 50%;
+	}
+	.voiceImage .voiceImageInr p{
+		padding:0 0 0 10px;
+	}
+	.voiceImage .voiceImageInr .name{
+		font-size:160%;
+		line-height:100%;
+		font-weight:bold;
+	}
+
+
+
+#shopPcBody .voiceImage{
+	overflow:hidden;
+	min-height:inherit;
+}
+#shopPcBody .voiceImage img{
+	width:30%;
+	position:relative;
+	float:left;
+
+}
+	#shopPcBody .voiceImage .voiceImageInr{
+		box-sizing:border-box;
+		padding:0 0 0 10px;
+		width:70%;
+		float:right;
+	}
+
+
+
+.itemIcon{
+	max-width:43px !important;
+	vertical-align:middle;
+	margin:0 6px 0 0 !important;
+}
+
+
+/*
+ *
+ * タイトル
+ *
+ *
+*/
+.title_shop{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px 0;
+	background-size:250px auto;
+}
+.title_passport{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -20px;
+	background-size:250px auto;
+}
+.title_course{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -40px;
+	background-size:250px auto;
+}
+.title_lot{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -60px;
+	background-size:250px auto;
+}
+.title_others{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -80px;
+	background-size:250px auto;
+}
+.title_goods{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -100px;
+	background-size:250px auto;
+}
+.title_support{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -120px;
+	background-size:250px auto;
+}
+.title_characters{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -140px;
+	background-size:250px auto;
+}
+.title_battle{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -160px;
+	background-size:250px auto;
+}
+
+/*レトロ対応*/
+.isRetroBrowser .title_shop{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px 0;
+}
+.isRetroBrowser .title_passport{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -20px;
+}
+.isRetroBrowser .title_course{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -40px;
+}
+.isRetroBrowser .title_lot{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -60px;
+}
+.isRetroBrowser .title_others{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -80px;
+}
+.isRetroBrowser .title_goods{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -100px;
+}
+.isRetroBrowser .title_support{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -120px;
+}

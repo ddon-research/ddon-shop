@@ -1,0 +1,639 @@
+{
+  "shop": [
+    {
+      "type": "doc",
+      "id": "index",
+      "label": "トップ（黄金石とは）"
+    },
+    {
+      "type": "category",
+      "label": "冒険パスポート",
+      "collapsible": true,
+      "collapsed": false,
+      "className": "section sprite-head title_passport",
+      "items": [
+        {
+          "type": "doc",
+          "id": "payment/course/1",
+          "label": "冒険パスポート"
+        },
+        {
+          "type": "doc",
+          "id": "payment/course/9",
+          "label": "格納チェストパスポート"
+        },
+        {
+          "type": "doc",
+          "id": "payment/course/set1",
+          "label": "冒険+格納チェストパスポート1"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "オプションコース",
+      "collapsible": true,
+      "collapsed": false,
+      "className": "section sprite-head title_course",
+      "items": [
+        {
+          "type": "doc",
+          "id": "payment/course/3",
+          "label": "成長サポートコース"
+        },
+        {
+          "type": "doc",
+          "id": "payment/course/2",
+          "label": "報酬サポートコース"
+        },
+        {
+          "type": "doc",
+          "id": "payment/course/set2",
+          "label": "【即時発動】成長+報酬サポートコース"
+        },
+        {
+          "type": "doc",
+          "id": "payment/course/4",
+          "label": "安心アシストコース"
+        },
+        {
+          "type": "doc",
+          "id": "payment/course/beginner",
+          "label": "新人覚者応援コース"
+        },
+        {
+          "type": "doc",
+          "id": "payment/course/fabio_present",
+          "label": "ファビオからのプレゼント"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "トレジャーズロット",
+      "collapsible": true,
+      "collapsed": false,
+      "className": "section sprite-head title_lot",
+      "items": [
+        {
+          "type": "doc",
+          "id": "payment/lot/top",
+          "label": "トレジャーズロットとは"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "バトル",
+      "collapsible": true,
+      "collapsed": false,
+      "className": "section sprite-head title_battle",
+      "items": [
+        {
+          "type": "doc",
+          "id": "payment/battle/1",
+          "label": "ジョブエンブレム"
+        },
+        {
+          "type": "doc",
+          "id": "payment/battle/2",
+          "label": "リミット解除/極限合成"
+        },
+        {
+          "type": "doc",
+          "id": "payment/battle/3",
+          "label": "武具の資源分解 残り回数リセット"
+        },
+        {
+          "type": "doc",
+          "id": "payment/pawn/top",
+          "label": "クラフトマスターポーン"
+        },
+        {
+          "type": "doc",
+          "id": "payment/reset/2",
+          "label": "クラフトスキルリセット/即時完成"
+        },
+        {
+          "type": "doc",
+          "id": "payment/stone/retry",
+          "label": "黄金石復活"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "会話・キャラクター",
+      "collapsible": true,
+      "collapsed": false,
+      "className": "section sprite-head title_characters",
+      "items": [
+        {
+          "type": "doc",
+          "id": "payment/characters/3",
+          "label": "ボイス定型文セット"
+        },
+        {
+          "type": "doc",
+          "id": "payment/characters/2",
+          "label": "定型文ショートカット枠追加"
+        },
+        {
+          "type": "doc",
+          "id": "payment/characters/1",
+          "label": "美容院/転生"
+        },
+        {
+          "type": "doc",
+          "id": "payment/voice/top",
+          "label": "ポーンボイス"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "その他",
+      "collapsible": true,
+      "collapsed": false,
+      "className": "section sprite-head title_others",
+      "items": [
+        {
+          "type": "doc",
+          "id": "payment/other/7",
+          "label": "ジョブ修練全解放"
+        },
+        {
+          "type": "doc",
+          "id": "payment/other/0",
+          "label": "ボードクエスト一括クリア"
+        },
+        {
+          "type": "doc",
+          "id": "payment/other/4",
+          "label": "スペシャルクエストボード"
+        },
+        {
+          "type": "doc",
+          "id": "payment/other/1",
+          "label": "ポーン遠征隊"
+        },
+        {
+          "type": "doc",
+          "id": "payment/item/1",
+          "label": "装備品/消耗品"
+        },
+        {
+          "type": "doc",
+          "id": "payment/other/2",
+          "label": "マンドラゴラ即時育成"
+        },
+        {
+          "type": "doc",
+          "id": "payment/other/3",
+          "label": "DP倍加抽選"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "グッズ",
+      "collapsible": true,
+      "collapsed": true,
+      "className": "section sprite-head title_goods",
+      "items": [
+        {
+          "type": "doc",
+          "id": "payment/goods/accessories",
+          "label": "推奨アクセサリー"
+        },
+        {
+          "type": "doc",
+          "id": "payment/goods/books",
+          "label": "ドラゴンズドグマ オンライン(DDON) 公式メンバーサイト"
+        },
+        {
+          "type": "doc",
+          "id": "payment/goods/card",
+          "label": "提携クレジットカード"
+        },
+        {
+          "type": "doc",
+          "id": "payment/goods/cd",
+          "label": "ＣＤ"
+        },
+        {
+          "type": "doc",
+          "id": "payment/goods/etc",
+          "label": "その他の関連商品"
+        },
+        {
+          "type": "doc",
+          "id": "payment/goods/package",
+          "label": "パッケージ"
+        },
+        {
+          "type": "doc",
+          "id": "payment/goods/pc",
+          "label": "推奨パソコン"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "トレジャーズロット履歴",
+      "collapsible": true,
+      "collapsed": true,
+      "className": "section",
+      "items": [
+        {
+          "type": "doc",
+          "id": "payment/lot/1",
+          "label": "白竜の閃光"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/2",
+          "label": "邪印の戎具"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/5",
+          "label": "円環の竜脈"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/6",
+          "label": "放蕩覚者のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/7",
+          "label": "乙女のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/10",
+          "label": "退魔の真打【近接】"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/11",
+          "label": "退魔の真打【遠距離】"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/12",
+          "label": "円環の竜脈"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/13",
+          "label": "いにしえの鼓動"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/14",
+          "label": "古種族戦士の装い"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/15",
+          "label": "古種族少女の装い"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/19",
+          "label": "いにしえの鼓動"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/22",
+          "label": "聖浄の鉄槌"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/27",
+          "label": "豪傑の波動"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/37",
+          "label": "黒耀の剣閃"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/41",
+          "label": "遺宝の戦器"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/44",
+          "label": "紅蓮の護剣"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/45",
+          "label": "騎士団長のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/46",
+          "label": "副団長のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/48",
+          "label": "翠玉の輝刃"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/49",
+          "label": "真・古種族戦士のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/50",
+          "label": "真・古種族少女のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/51",
+          "label": "破光の暴君"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/52",
+          "label": "ジャスティス学園コラボロット"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/53",
+          "label": "魅惑の水着2017"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/54",
+          "label": "魅惑の水着2016"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/55",
+          "label": "蒼嵐の先駆者"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/61",
+          "label": "巨匠の戎衣"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/62",
+          "label": "蛇翼の闘争"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/63",
+          "label": "至高の神官見習い(男性用)"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/63_campaign",
+          "label": "【1回限定】S級品1種確定！至高の神官見習い(男性用)"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/64",
+          "label": "至高のおてんば覚者(女性用)"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/64_campaign",
+          "label": "【1回限定】S級品1種確定！至高のおてんば覚者(女性用)"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/65",
+          "label": "賢竜の智識"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/66",
+          "label": "若き智将のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/67",
+          "label": "赤き猛将のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/70",
+          "label": "【男性用】魅惑の水着2018"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/71",
+          "label": "【女性用】魅惑の水着2018"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/72",
+          "label": "忠誠の刃"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/73",
+          "label": "【男性用】白衛騎士団のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/74",
+          "label": "【女性用】白衛騎士団のお楽しみ袋"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/75",
+          "label": "滅竜の聖刃"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/76",
+          "label": "白銀の戦装"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "その他（Web）",
+      "collapsible": true,
+      "collapsed": true,
+      "className": "section",
+      "items": [
+        {
+          "type": "doc",
+          "id": "payment/course/7",
+          "label": "【即時発動】グランドミッションコース"
+        },
+        {
+          "type": "doc",
+          "id": "payment/salon/top",
+          "label": "美容院"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "インゲーム詳細ページ",
+      "collapsible": true,
+      "collapsed": true,
+      "className": "section",
+      "items": [
+        {
+          "type": "doc",
+          "id": "ingame/battle/1",
+          "label": "ジョブエンブレム"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/battle/2",
+          "label": "リミット解除 / 極限合成"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/battle/3",
+          "label": "武具の資源分解 残り回数リセット"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/characters/1",
+          "label": "美容院/転生"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/characters/2",
+          "label": "定型文ショートカット枠追加"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/characters/3",
+          "label": "ボイス定型文セット"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/course/1",
+          "label": "冒険パスポート"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/course/2",
+          "label": "報酬サポートコース"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/course/3",
+          "label": "成長サポートコース"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/course/4",
+          "label": "安心アシストコース"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/course/9",
+          "label": "格納チェストパスポート1～3"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/course/beginner",
+          "label": "新人覚者応援コース"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/course/fabio_present",
+          "label": "【新人覚者へ】ファビオからのプレゼント"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/course/set1",
+          "label": "冒険+格納チェストパスポート1"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/item/1",
+          "label": "装備品/消耗品"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/lot/top",
+          "label": "トレジャーズロット"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/other/0",
+          "label": "ボードクエスト一括クリア"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/other/1",
+          "label": "ポーン遠征隊"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/other/10",
+          "label": "Lv.100になる宝珠"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/other/2",
+          "label": "マンドラゴラ即時育成"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/other/3",
+          "label": "DP倍加抽選"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/other/4",
+          "label": "スペシャルクエストボード"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/other/7",
+          "label": "ジョブ修練全解放"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/other/8",
+          "label": "黒呪の迷宮"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/other/9",
+          "label": "Lv.100＆ジョブ修練セット"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/pawn/top",
+          "label": "クラフトマスターポーン"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/reset/2",
+          "label": "クラフトスキルリセット"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/stone/retry",
+          "label": "復活"
+        },
+        {
+          "type": "doc",
+          "id": "ingame/voice/top",
+          "label": "ポーンボイス"
+        }
+      ]
+    }
+  ]
+}

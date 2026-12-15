@@ -1,0 +1,20 @@
+{
+  "categories": {
+    "1": {
+      "1": "course/1/index.html",
+      "2": "course/2/index.html",
+      "3": "course/3/index.html",
+      "4": "course/4/index.html",
+      "9": "course/9/index.html"
+    },
+    "3": {
+      "default": "pawn/top/index.html"
+    },
+    "8": {
+      "default": "voice/top/index.html"
+    }
+  },
+  "lineups": {},
+  "fallback": "index.html",
+  "confirm_fallback": "confirm.html"
+}

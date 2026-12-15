@@ -1,0 +1,552 @@
+{
+  "ingame/battle/1": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918044921/https://members.dd-on.jp/shop/ingame/battle/1",
+    "origPath": "shop/ingame/battle/1"
+  },
+  "ingame/battle/2": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918051915/https://members.dd-on.jp/shop/ingame/battle/2",
+    "origPath": "shop/ingame/battle/2"
+  },
+  "ingame/battle/3": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918045052/https://members.dd-on.jp/shop/ingame/battle/3",
+    "origPath": "shop/ingame/battle/3"
+  },
+  "ingame/characters/1": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918045245/https://members.dd-on.jp/shop/ingame/characters/1",
+    "origPath": "shop/ingame/characters/1"
+  },
+  "ingame/characters/2": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225319/https://members.dd-on.jp/shop/ingame/characters/2",
+    "origPath": "shop/ingame/characters/2"
+  },
+  "ingame/characters/3": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225313/https://members.dd-on.jp/shop/ingame/characters/3",
+    "origPath": "shop/ingame/characters/3"
+  },
+  "ingame/course/1": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918053630/https://members.dd-on.jp/shop/ingame/course/1",
+    "origPath": "shop/ingame/course/1"
+  },
+  "ingame/course/2": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918050439/https://members.dd-on.jp/shop/ingame/course/2",
+    "origPath": "shop/ingame/course/2"
+  },
+  "ingame/course/3": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918044936/https://members.dd-on.jp/shop/ingame/course/3",
+    "origPath": "shop/ingame/course/3"
+  },
+  "ingame/course/4": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919232029/https://members.dd-on.jp/shop/ingame/course/4",
+    "origPath": "shop/ingame/course/4"
+  },
+  "ingame/course/9": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919232200/https://members.dd-on.jp/shop/ingame/course/9",
+    "origPath": "shop/ingame/course/9"
+  },
+  "ingame/course/beginner": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918045013/https://members.dd-on.jp/shop/ingame/course/beginner",
+    "origPath": "shop/ingame/course/beginner"
+  },
+  "ingame/course/fabio_present": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225935/https://members.dd-on.jp/shop/ingame/course/fabio_present",
+    "origPath": "shop/ingame/course/fabio_present"
+  },
+  "ingame/course/set1": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919230419/https://members.dd-on.jp/shop/ingame/course/set1",
+    "origPath": "shop/ingame/course/set1"
+  },
+  "ingame/item/1": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919234629/https://members.dd-on.jp/shop/ingame/item/1",
+    "origPath": "shop/ingame/item/1"
+  },
+  "ingame/lot/top": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918053928/https://members.dd-on.jp/shop/ingame/lot/top",
+    "origPath": "shop/ingame/lot/top"
+  },
+  "ingame/other/0": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919230238/https://members.dd-on.jp/shop/ingame/other/0",
+    "origPath": "shop/ingame/other/0"
+  },
+  "ingame/other/1": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918045022/https://members.dd-on.jp/shop/ingame/other/1",
+    "origPath": "shop/ingame/other/1"
+  },
+  "ingame/other/10": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225425/https://members.dd-on.jp/shop/ingame/other/10",
+    "origPath": "shop/ingame/other/10"
+  },
+  "ingame/other/2": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918054456/https://members.dd-on.jp/shop/ingame/other/2",
+    "origPath": "shop/ingame/other/2"
+  },
+  "ingame/other/3": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918052525/https://members.dd-on.jp/shop/ingame/other/3",
+    "origPath": "shop/ingame/other/3"
+  },
+  "ingame/other/4": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919230548/https://members.dd-on.jp/shop/ingame/other/4",
+    "origPath": "shop/ingame/other/4"
+  },
+  "ingame/other/7": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919232804/https://members.dd-on.jp/shop/ingame/other/7",
+    "origPath": "shop/ingame/other/7"
+  },
+  "ingame/other/8": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919230927/https://members.dd-on.jp/shop/ingame/other/8",
+    "origPath": "shop/ingame/other/8"
+  },
+  "ingame/other/9": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225304/https://members.dd-on.jp/shop/ingame/other/9",
+    "origPath": "shop/ingame/other/9"
+  },
+  "ingame/pawn/top": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919231039/https://members.dd-on.jp/shop/ingame/pawn/top",
+    "origPath": "shop/ingame/pawn/top"
+  },
+  "ingame/reset/2": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225141/https://members.dd-on.jp/shop/ingame/reset/2",
+    "origPath": "shop/ingame/reset/2"
+  },
+  "ingame/stone/retry": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225236/https://members.dd-on.jp/shop/ingame/stone/retry",
+    "origPath": "shop/ingame/stone/retry"
+  },
+  "ingame/voice/top": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918053626/https://members.dd-on.jp/shop/ingame/voice/top",
+    "origPath": "shop/ingame/voice/top"
+  },
+  "payment/battle/1": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225154/https://members.dd-on.jp/shop/payment/battle/1",
+    "origPath": "shop/payment/battle/1"
+  },
+  "payment/battle/2": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919233649/https://members.dd-on.jp/shop/payment/battle/2",
+    "origPath": "shop/payment/battle/2"
+  },
+  "payment/battle/3": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/battle/3",
+    "origPath": "shop/payment/battle/3"
+  },
+  "payment/characters/1": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225038/https://members.dd-on.jp/shop/payment/characters/1",
+    "origPath": "shop/payment/characters/1"
+  },
+  "payment/characters/2": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919234647/https://members.dd-on.jp/shop/payment/characters/2",
+    "origPath": "shop/payment/characters/2"
+  },
+  "payment/characters/3": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/characters/3",
+    "origPath": "shop/payment/characters/3"
+  },
+  "payment/course/1": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/course/1",
+    "origPath": "shop/payment/course/1"
+  },
+  "payment/course/2": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/course/2",
+    "origPath": "shop/payment/course/2"
+  },
+  "payment/course/3": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918054104/https://members.dd-on.jp/shop/payment/course/3",
+    "origPath": "shop/payment/course/3"
+  },
+  "payment/course/4": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919231800/https://members.dd-on.jp/shop/payment/course/4",
+    "origPath": "shop/payment/course/4"
+  },
+  "payment/course/7": {
+    "captured": "2019-11-16",
+    "url": "https://web.archive.org/web/20191116220402/https://members.dd-on.jp/shop/payment/course/7",
+    "origPath": "shop/payment/course/7"
+  },
+  "payment/course/9": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918045105/https://members.dd-on.jp/shop/payment/course/9",
+    "origPath": "shop/payment/course/9"
+  },
+  "payment/course/beginner": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/course/beginner",
+    "origPath": "shop/payment/course/beginner"
+  },
+  "payment/course/fabio_present": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225050/https://members.dd-on.jp/shop/payment/course/fabio_present",
+    "origPath": "shop/payment/course/fabio_present"
+  },
+  "payment/course/set1": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/course/set1",
+    "origPath": "shop/payment/course/set1"
+  },
+  "payment/course/set2": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/course/set2",
+    "origPath": "shop/payment/course/set2"
+  },
+  "payment/goods/accessories": {
+    "captured": "2018-10-12",
+    "url": "https://web.archive.org/web/20181012130450/https://members.dd-on.jp/shop/payment/goods/accessories",
+    "origPath": "shop/payment/goods/accessories"
+  },
+  "payment/goods/books": {
+    "captured": "2015-09-19",
+    "url": "https://web.archive.org/web/20150919011459/https://members.dd-on.jp/shop/payment/goods/books",
+    "origPath": "shop/payment/goods/books"
+  },
+  "payment/goods/card": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/goods/card",
+    "origPath": "shop/payment/goods/card"
+  },
+  "payment/goods/cd": {
+    "captured": "2018-10-12",
+    "url": "https://web.archive.org/web/20181012135815/https://members.dd-on.jp/shop/payment/goods/cd",
+    "origPath": "shop/payment/goods/cd"
+  },
+  "payment/goods/etc": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233817/https://members.dd-on.jp/shop/payment/goods/etc",
+    "origPath": "shop/payment/goods/etc"
+  },
+  "payment/goods/package": {
+    "captured": "2018-10-12",
+    "url": "https://web.archive.org/web/20181012075357/https://members.dd-on.jp/shop/payment/goods/package",
+    "origPath": "shop/payment/goods/package"
+  },
+  "payment/goods/pc": {
+    "captured": "2018-10-12",
+    "url": "https://web.archive.org/web/20181012171006/https://members.dd-on.jp/shop/payment/goods/pc",
+    "origPath": "shop/payment/goods/pc"
+  },
+  "payment/item/1": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/item/1",
+    "origPath": "shop/payment/item/1"
+  },
+  "payment/lot/1": {
+    "captured": "2019-11-14",
+    "url": "https://web.archive.org/web/20191114134510/https://members.dd-on.jp/shop/payment/lot/1",
+    "origPath": "shop/payment/lot/1"
+  },
+  "payment/lot/10": {
+    "captured": "2019-11-17",
+    "url": "https://web.archive.org/web/20191117053305/https://members.dd-on.jp/shop/payment/lot/10",
+    "origPath": "shop/payment/lot/10"
+  },
+  "payment/lot/11": {
+    "captured": "2019-11-14",
+    "url": "https://web.archive.org/web/20191114140433/https://members.dd-on.jp/shop/payment/lot/11",
+    "origPath": "shop/payment/lot/11"
+  },
+  "payment/lot/12": {
+    "captured": "2019-11-14",
+    "url": "https://web.archive.org/web/20191114160855/https://members.dd-on.jp/shop/payment/lot/12",
+    "origPath": "shop/payment/lot/12"
+  },
+  "payment/lot/13": {
+    "captured": "2017-03-13",
+    "url": "https://web.archive.org/web/20170313110641/https://members.dd-on.jp/shop/payment/lot/13",
+    "origPath": "shop/payment/lot/13"
+  },
+  "payment/lot/14": {
+    "captured": "2017-03-13",
+    "url": "https://web.archive.org/web/20170313110857/https://members.dd-on.jp/shop/payment/lot/14",
+    "origPath": "shop/payment/lot/14"
+  },
+  "payment/lot/15": {
+    "captured": "2017-03-13",
+    "url": "https://web.archive.org/web/20170313111540/https://members.dd-on.jp/shop/payment/lot/15",
+    "origPath": "shop/payment/lot/15"
+  },
+  "payment/lot/19": {
+    "captured": "2019-11-11",
+    "url": "https://web.archive.org/web/20191111201659/https://members.dd-on.jp/shop/payment/lot/19",
+    "origPath": "shop/payment/lot/19"
+  },
+  "payment/lot/2": {
+    "captured": "2019-11-11",
+    "url": "https://web.archive.org/web/20191111193414/https://members.dd-on.jp/shop/payment/lot/2",
+    "origPath": "shop/payment/lot/2"
+  },
+  "payment/lot/22": {
+    "captured": "2019-11-11",
+    "url": "https://web.archive.org/web/20191111192408/https://members.dd-on.jp/shop/payment/lot/22",
+    "origPath": "shop/payment/lot/22"
+  },
+  "payment/lot/27": {
+    "captured": "2019-11-22",
+    "url": "https://web.archive.org/web/20191122120023/https://members.dd-on.jp/shop/payment/lot/27",
+    "origPath": "shop/payment/lot/27"
+  },
+  "payment/lot/37": {
+    "captured": "2019-11-16",
+    "url": "https://web.archive.org/web/20191116222544/https://members.dd-on.jp/shop/payment/lot/37",
+    "origPath": "shop/payment/lot/37"
+  },
+  "payment/lot/41": {
+    "captured": "2019-11-19",
+    "url": "https://web.archive.org/web/20191119020736/https://members.dd-on.jp/shop/payment/lot/41",
+    "origPath": "shop/payment/lot/41"
+  },
+  "payment/lot/44": {
+    "captured": "2019-11-19",
+    "url": "https://web.archive.org/web/20191119024054/https://members.dd-on.jp/shop/payment/lot/44",
+    "origPath": "shop/payment/lot/44"
+  },
+  "payment/lot/45": {
+    "captured": "2019-11-15",
+    "url": "https://web.archive.org/web/20191115200734/https://members.dd-on.jp/shop/payment/lot/45",
+    "origPath": "shop/payment/lot/45"
+  },
+  "payment/lot/46": {
+    "captured": "2019-11-19",
+    "url": "https://web.archive.org/web/20191119222807/https://members.dd-on.jp/shop/payment/lot/46",
+    "origPath": "shop/payment/lot/46"
+  },
+  "payment/lot/48": {
+    "captured": "2019-11-19",
+    "url": "https://web.archive.org/web/20191119024653/https://members.dd-on.jp/shop/payment/lot/48",
+    "origPath": "shop/payment/lot/48"
+  },
+  "payment/lot/49": {
+    "captured": "2018-10-12",
+    "url": "https://web.archive.org/web/20181012075957/https://members.dd-on.jp/shop/payment/lot/49",
+    "origPath": "shop/payment/lot/49"
+  },
+  "payment/lot/5": {
+    "captured": "2019-11-13",
+    "url": "https://web.archive.org/web/20191113155416/https://members.dd-on.jp/shop/payment/lot/5",
+    "origPath": "shop/payment/lot/5"
+  },
+  "payment/lot/50": {
+    "captured": "2018-10-12",
+    "url": "https://web.archive.org/web/20181012071503/https://members.dd-on.jp/shop/payment/lot/50",
+    "origPath": "shop/payment/lot/50"
+  },
+  "payment/lot/51": {
+    "captured": "2019-11-13",
+    "url": "https://web.archive.org/web/20191113140916/https://members.dd-on.jp/shop/payment/lot/51",
+    "origPath": "shop/payment/lot/51"
+  },
+  "payment/lot/52": {
+    "captured": "2018-10-12",
+    "url": "https://web.archive.org/web/20181012142338/https://members.dd-on.jp/shop/payment/lot/52",
+    "origPath": "shop/payment/lot/52"
+  },
+  "payment/lot/53": {
+    "captured": "2019-11-19",
+    "url": "https://web.archive.org/web/20191119030116/https://members.dd-on.jp/shop/payment/lot/53",
+    "origPath": "shop/payment/lot/53"
+  },
+  "payment/lot/54": {
+    "captured": "2019-11-22",
+    "url": "https://web.archive.org/web/20191122123250/https://members.dd-on.jp/shop/payment/lot/54",
+    "origPath": "shop/payment/lot/54"
+  },
+  "payment/lot/55": {
+    "captured": "2019-11-16",
+    "url": "https://web.archive.org/web/20191116205353/https://members.dd-on.jp/shop/payment/lot/55",
+    "origPath": "shop/payment/lot/55"
+  },
+  "payment/lot/6": {
+    "captured": "2019-11-11",
+    "url": "https://web.archive.org/web/20191111204644/https://members.dd-on.jp/shop/payment/lot/6",
+    "origPath": "shop/payment/lot/6"
+  },
+  "payment/lot/61": {
+    "captured": "2019-11-15",
+    "url": "https://web.archive.org/web/20191115195237/https://members.dd-on.jp/shop/payment/lot/61",
+    "origPath": "shop/payment/lot/61"
+  },
+  "payment/lot/62": {
+    "captured": "2019-09-16",
+    "url": "https://web.archive.org/web/20190916044505/https://members.dd-on.jp/shop/payment/lot/62",
+    "origPath": "shop/payment/lot/62"
+  },
+  "payment/lot/63": {
+    "captured": "2019-10-22",
+    "url": "https://web.archive.org/web/20191022113359/https://members.dd-on.jp/shop/payment/lot/63",
+    "origPath": "shop/payment/lot/63"
+  },
+  "payment/lot/63_campaign": {
+    "captured": "2019-09-20",
+    "url": "https://web.archive.org/web/20190920011651/https://members.dd-on.jp/shop/payment/lot/63_campaign",
+    "origPath": "shop/payment/lot/63_campaign"
+  },
+  "payment/lot/64": {
+    "captured": "2019-10-22",
+    "url": "https://web.archive.org/web/20191022110305/https://members.dd-on.jp/shop/payment/lot/64",
+    "origPath": "shop/payment/lot/64"
+  },
+  "payment/lot/64_campaign": {
+    "captured": "2019-09-23",
+    "url": "https://web.archive.org/web/20190923105636/https://members.dd-on.jp/shop/payment/lot/64_campaign",
+    "origPath": "shop/payment/lot/64_campaign"
+  },
+  "payment/lot/65": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918045004/https://members.dd-on.jp/shop/payment/lot/65",
+    "origPath": "shop/payment/lot/65"
+  },
+  "payment/lot/66": {
+    "captured": "2019-11-20",
+    "url": "https://web.archive.org/web/20191120000233/https://members.dd-on.jp/shop/payment/lot/66",
+    "origPath": "shop/payment/lot/66"
+  },
+  "payment/lot/67": {
+    "captured": "2019-11-15",
+    "url": "https://web.archive.org/web/20191115204556/https://members.dd-on.jp/shop/payment/lot/67",
+    "origPath": "shop/payment/lot/67"
+  },
+  "payment/lot/7": {
+    "captured": "2019-11-11",
+    "url": "https://web.archive.org/web/20191111203322/https://members.dd-on.jp/shop/payment/lot/7",
+    "origPath": "shop/payment/lot/7"
+  },
+  "payment/lot/70": {
+    "captured": "2019-11-14",
+    "url": "https://web.archive.org/web/20191114155043/https://members.dd-on.jp/shop/payment/lot/70",
+    "origPath": "shop/payment/lot/70"
+  },
+  "payment/lot/71": {
+    "captured": "2019-11-19",
+    "url": "https://web.archive.org/web/20191119033910/https://members.dd-on.jp/shop/payment/lot/71",
+    "origPath": "shop/payment/lot/71"
+  },
+  "payment/lot/72": {
+    "captured": "2019-09-22",
+    "url": "https://web.archive.org/web/20190922225826/https://members.dd-on.jp/shop/payment/lot/72",
+    "origPath": "shop/payment/lot/72"
+  },
+  "payment/lot/73": {
+    "captured": "2019-11-15",
+    "url": "https://web.archive.org/web/20191115202736/https://members.dd-on.jp/shop/payment/lot/73",
+    "origPath": "shop/payment/lot/73"
+  },
+  "payment/lot/74": {
+    "captured": "2019-11-15",
+    "url": "https://web.archive.org/web/20191115195909/https://members.dd-on.jp/shop/payment/lot/74",
+    "origPath": "shop/payment/lot/74"
+  },
+  "payment/lot/75": {
+    "captured": "2019-08-23",
+    "url": "https://web.archive.org/web/20190823013429/https://members.dd-on.jp/shop/payment/lot/75",
+    "origPath": "shop/payment/lot/75"
+  },
+  "payment/lot/76": {
+    "captured": "2019-08-23",
+    "url": "https://web.archive.org/web/20190823010341/https://members.dd-on.jp/shop/payment/lot/76",
+    "origPath": "shop/payment/lot/76"
+  },
+  "payment/lot/top": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/lot/top",
+    "origPath": "shop/payment/lot/top"
+  },
+  "payment/other/0": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918050215/https://members.dd-on.jp/shop/payment/other/0",
+    "origPath": "shop/payment/other/0"
+  },
+  "payment/other/1": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/other/1",
+    "origPath": "shop/payment/other/1"
+  },
+  "payment/other/2": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918051833/https://members.dd-on.jp/shop/payment/other/2",
+    "origPath": "shop/payment/other/2"
+  },
+  "payment/other/3": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919225240/https://members.dd-on.jp/shop/payment/other/3",
+    "origPath": "shop/payment/other/3"
+  },
+  "payment/other/4": {
+    "captured": "2019-09-19",
+    "url": "https://web.archive.org/web/20190919233409/https://members.dd-on.jp/shop/payment/other/4",
+    "origPath": "shop/payment/other/4"
+  },
+  "payment/other/7": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918052012/https://members.dd-on.jp/shop/payment/other/7",
+    "origPath": "shop/payment/other/7"
+  },
+  "payment/pawn/top": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/pawn/top",
+    "origPath": "shop/payment/pawn/top"
+  },
+  "payment/reset/2": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/reset/2",
+    "origPath": "shop/payment/reset/2"
+  },
+  "payment/salon/top": {
+    "captured": "2018-10-12",
+    "url": "https://web.archive.org/web/20181012161600/https://members.dd-on.jp/shop/payment/salon/top",
+    "origPath": "shop/payment/salon/top"
+  },
+  "payment/stone/retry": {
+    "captured": "2019-09-18",
+    "url": "https://web.archive.org/web/20190918055122/https://members.dd-on.jp/shop/payment/stone/retry",
+    "origPath": "shop/payment/stone/retry"
+  },
+  "payment/stone/top": {
+    "captured": "2019-11-10",
+    "url": "https://web.archive.org/web/20191110015808/https://members.dd-on.jp/shop/payment/stone/top",
+    "origPath": "shop/payment/stone/top"
+  },
+  "payment/voice/top": {
+    "captured": "2019-10-23",
+    "url": "https://web.archive.org/web/20191023233818/https://members.dd-on.jp/shop/payment/voice/top",
+    "origPath": "shop/payment/voice/top"
+  },
+  "index": {
+    "captured": "2019-11-10",
+    "url": "https://web.archive.org/web/20191110015808/https://members.dd-on.jp/shop/payment/stone/top",
+    "origPath": "shop/payment/stone/top"
+  }
+}
