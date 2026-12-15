@@ -2,24 +2,12 @@
 
 Written by `npm run port` (`tools/port.mjs`); the archive never captured these assets or pages on Wayback Machine (`members.dd-on.jp` cut-off `2019-12-20`). In `static/ingame/`, missing images and scripts are omitted so NetFront 3.5 never stalls.
 
-## Missing images / assets (127)
+## Missing images / assets (89)
 
 | target | referenced by |
 | --- | --- |
-| `/common/img/item/bg/84.png` | payment/lot/1/index.html, payment/lot/2/index.html, payment/lot/51/index.html, payment/lot/6/index.html, payment/lot/7/index.html |
-| `/shop/common/img/icon/icon_circle.png` | common/css/parts.css |
-| `/shop/common/img/icon/icon_cross.png` | common/css/parts.css |
-| `/shop/common/img/icon/icon_lotRank.png` | common/css/parts.css |
-| `/shop/common/img/icon/icon_question.png` | common/css/parts.css |
-| `/shop/common/img/icon/icon_stone.png` | common/css/parts.css |
-| `/shop/common/img/parts/_parts_border.gif` | common/css/parts.css |
-| `/shop/common/img/parts/_parts_informationArticle_h2.jpg` | common/css/parts.css |
-| `/shop/common/img/parts/_parts_informationArticle_h2_pc.jpg` | common/css/parts.css |
-| `/shop/common/img/parts/_parts_informationArticle_h3.jpg` | common/css/parts.css |
-| `/shop/common/img/parts/_parts_informationArticle_h4.jpg` | common/css/parts.css |
-| `/shop/common/img/parts/_parts_informationArticle_h4_pc.jpg` | common/css/parts.css |
-| `/shop/common/img/parts/_parts_informationArticle_h4_sp.jpg` | common/css/parts.css |
-| `/shop/common/img/parts/_parts_ui_breadcrumb_next.png` | common/css/parts.css |
+| `/shop/img/payment/doubleline_red.gif` | /shop/css/shop.layout.css |
+| `/shop/img/payment/doubleline_white.gif` | /shop/css/shop.layout.css |
 | `/shop/img/payment/icon_lot10.png` | payment/lot/10/index.html, payment/lot/11/index.html |
 | `/shop/img/payment/icon_lot13.png` | payment/lot/13/index.html, payment/lot/19/index.html |
 | `/shop/img/payment/icon_lot14.png` | payment/lot/14/index.html |
@@ -27,26 +15,14 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/shop/img/payment/icon_lot2.png` | payment/lot/2/index.html |
 | `/shop/img/payment/icon_lot22.png` | payment/lot/22/index.html |
 | `/shop/img/payment/icon_lot27.png` | payment/lot/27/index.html |
-| `/shop/img/payment/icon_lot2_001.png` | payment/lot/2/index.html |
-| `/shop/img/payment/icon_lot2_002.png` | payment/lot/2/index.html |
-| `/shop/img/payment/icon_lot2_003.png` | payment/lot/2/index.html |
-| `/shop/img/payment/icon_lot2_004.png` | payment/lot/2/index.html |
-| `/shop/img/payment/icon_lot2_005.png` | payment/lot/2/index.html |
-| `/shop/img/payment/icon_lot2_006.png` | payment/lot/2/index.html |
-| `/shop/img/payment/icon_lot2_007.png` | payment/lot/2/index.html |
 | `/shop/img/payment/icon_lot37.png` | payment/lot/37/index.html |
 | `/shop/img/payment/icon_lot41.png` | payment/lot/41/index.html |
 | `/shop/img/payment/icon_lot5.png` | payment/lot/12/index.html, payment/lot/5/index.html |
 | `/shop/img/payment/icon_lot6.png` | payment/lot/6/index.html |
 | `/shop/img/payment/icon_lot61.jpg` | payment/lot/61/index.html |
-| `/shop/img/payment/icon_lot61_008.png` | payment/lot/61/index.html |
-| `/shop/img/payment/icon_lot6_001.png` | payment/lot/6/index.html |
-| `/shop/img/payment/icon_lot6_002.png` | payment/lot/6/index.html |
 | `/shop/img/payment/icon_lot7.png` | payment/lot/7/index.html |
 | `/shop/img/payment/icon_lot70.jpg` | payment/lot/70/index.html |
 | `/shop/img/payment/icon_lot71.jpg` | payment/lot/71/index.html |
-| `/shop/img/payment/icon_lot7_001.png` | payment/lot/7/index.html |
-| `/shop/img/payment/icon_lot7_002.png` | payment/lot/7/index.html |
 | `/shop/img/payment/image_kokuzyu.jpg` | ingame/other/8/index.html |
 | `/shop/img/payment/image_lot10.jpg` | payment/lot/10/index.html |
 | `/shop/img/payment/image_lot11.jpg` | payment/lot/11/index.html |
@@ -115,26 +91,12 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/shop/img/payment/image_retry.jpg` | ingame/stone/retry/index.html, payment/stone/retry/index.html |
 | `/shop/img/payment/image_specialBoardQuest.jpg` | ingame/other/4/index.html, payment/other/4/index.html |
 | `/shop/img/payment/image_war.jpg` | ingame/other/3/index.html, payment/other/3/index.html |
-| `/shop/shop/img/parts/_parts_ui_ingameBtn_caution.jpg` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_ingameBtn_detail.jpg` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_ingameBtn_detail2.jpg` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_ingameBtn_detail_s.jpg` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_ingameBtn_loginTime.jpg` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_ingameBtn_lot.jpg` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_ingameBtn_read.jpg` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_ingameBtn_stoneList.jpg` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_ingameBtn_submit.jpg` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_title.png` | shop/css/shop.layout.css |
-| `/shop/shop/img/parts/_parts_ui_title@2x.png` | shop/css/shop.layout.css |
-| `/shop/shop/img/payment/doubleline_red.gif` | shop/css/shop.layout.css |
-| `/shop/shop/img/payment/doubleline_white.gif` | shop/css/shop.layout.css |
-| `/shop/shop/img/payment/storne_number.jpg` | shop/css/shop.layout.css |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_161215_00.jpg` | payment/lot/44/index.html |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_161222_00.jpg` | payment/lot/45/index.html |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_161222_01.jpg` | payment/lot/46/index.html |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_170817_01.jpg` | payment/lot/55/index.html |
 
-## Missing pages (18)
+## Missing pages (15)
 
 | target | referenced by |
 | --- | --- |
@@ -152,9 +114,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/detail/4/68` | payment/goods/etc/index.html |
 | `/info/detail/4/945` | payment/goods/accessories/index.html |
 | `/info/special/app_companion/top.html` | ingame/course/1/index.html, payment/course/1/index.html |
-| `/manual/CustomMade.html` | ingame/battle/2/index.html, ingame/battle/3/index.html, payment/battle/2/index.html, payment/battle/3/index.html |
-| `/manual/EventCode.html` | payment/goods/card/index.html |
-| `/manual/Labyrinth.html` | ingame/other/8/index.html |
 | `/support/inquiry` | payment/goods/card/index.html |
 
 ## External links (kept as text, no request) (10)

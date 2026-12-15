@@ -5,6 +5,7 @@
 import { themes as prismThemes } from 'prism-react-renderer';
 
 const baseUrl = process.env.DDON_SHOP_BASE_URL || '/ddon-shop/';
+const manualHref = baseUrl === '/web/shop/' ? '/web/manual/' : 'https://ddon-research.github.io/ddon-manual/';
 const tab = (ja) => `<span class="gnavi-tab">${ja}</span>`;
 
 /** @type {import('@docusaurus/types').Config} */
@@ -52,8 +53,8 @@ const config = {
         items: [
           { type: 'html', position: 'left', value: tab('メンバーサイト') },
           { type: 'html', position: 'left', value: tab('レスタニアニュース') },
-          { type: 'html', position: 'left', value: tab('プレイマニュアル') },
-          { to: '/', label: 'ショップ＆グッズ', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
+          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + manualHref + '" target="_blank" rel="noopener noreferrer">プレイマニュアル</a>' },
+          { type: 'custom-shopDropdown', to: '/', label: 'ショップ＆グッズ', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
           { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + baseUrl + 'ingame/index.html" target="_self">インゲーム版</a>' },
         ],
       },

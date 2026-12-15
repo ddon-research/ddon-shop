@@ -5,16 +5,21 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import posixpath from 'node:path/posix';
-import { parse } from 'parse5';
+import { parse, parseFragment } from 'parse5';
+import { expandLotScript } from './lot-script.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 const archRoot = path.join(root, 'archive');
+const recoveredRoot = path.join(root, 'recovered');
 const shopRoot = path.join(archRoot, 'shop');
 const docsDir = path.join(root, 'docs');
 const staticImg = path.join(root, 'static', 'img');
 const ingameDir = path.join(root, 'static', 'ingame');
 const ingameImg = path.join(ingameDir, 'img');
 const ingameAssetBase = (process.env.DDON_SHOP_INGAME_BASE || '/ddon-shop/ingame/').replace(/\/?$/, '/');
+const isServerBuild = process.env.DDON_SHOP_BASE_URL === '/web/shop/' || ingameAssetBase === '/web/shop/';
+const manualWebBase = (process.env.DDON_MANUAL_WEB_BASE || (isServerBuild ? '/web/manual/' : 'https://ddon-research.github.io/ddon-manual/')).replace(/\/?$/, '/');
+const manualIngameBase = (process.env.DDON_MANUAL_INGAME_BASE || (ingameAssetBase === '/web/shop/' ? '/web/manual/nojs/' : '/ddon-manual/')).replace(/\/?$/, '/');
 
 const report = { pages: [], missingImages: new Map(), missingPages: new Map(), external: new Map() };
 const note = (map, key, page) => {
@@ -59,6 +64,13 @@ const urlDirOf = (rel) => {
   return posixpath.dirname('/shop/' + noIdx) + '/';
 };
 
+// ---- inline content fragments injected via document.write (common/js/notes.js) -------------
+const notesJsPath = path.join(archRoot, 'common', 'js', 'notes.js');
+const notesHtml = fs.existsSync(notesJsPath)
+  ? [...fs.readFileSync(notesJsPath, 'utf8').matchAll(/elm\s*\+=\s*'([^']*)'/g)].map((m) => m[1]).join('\n')
+  : '';
+const notesFragment = notesHtml ? parseFragment(notesHtml) : null;
+
 // ---- resolve links & images ---------------------------------------------------------------
 function resolveLink(href, fromRel) {
   if (!href) return { kind: 'none' };
@@ -66,9 +78,9 @@ function resolveLink(href, fromRel) {
   if (trimmed.startsWith('#')) return { kind: 'anchor', to: trimmed };
   if (trimmed.startsWith('javascript:')) return { kind: 'none' };
   if (/^(https?:)?\/\//.test(trimmed) || trimmed.startsWith('mailto:')) {
-    const m = /^https?:\/\/members\.dd-on\.jp(?::80)?(\/shop\/[^?#]*)(?:[?#](.*))?$/i.exec(trimmed);
+    const m = /^https?:\/\/members\.dd-on\.jp(?::80)?(\/(?:shop|manual)(?:\/[^?#]*)?)(?:[?#](.*))?$/i.exec(trimmed);
     if (!m) return { kind: 'external', to: trimmed };
-    // Rewrite members.dd-on.jp/shop/... links as local targets
+    // Rewrite members.dd-on.jp/shop/... or /manual/... links as local/manual targets
     return resolveLink(m[1] + (trimmed.includes('#') ? '#' + trimmed.split('#')[1] : ''), fromRel);
   }
   const [rawPath, frag] = trimmed.split('#');
@@ -76,6 +88,10 @@ function resolveLink(href, fromRel) {
   const resolved = cleanPath.startsWith('/') ? posixpath.normalize(cleanPath) : posixpath.resolve(urlDirOf(fromRel), cleanPath);
   if (resolved === '/shop' || resolved === '/shop/' || resolved === '/') {
     return { kind: 'page', to: '/', docId: 'index' };
+  }
+  if (resolved === '/manual' || resolved === '/manual/' || resolved.startsWith('/manual/')) {
+    const slug = resolved.replace(/^\/manual\/?/, '').replace(/\/?index\.html$/i, '').replace(/\.html$/i, '').replace(/\/$/, '');
+    return { kind: 'manual', slug, frag: frag ? '#' + frag : '' };
   }
   if (resolved.startsWith('/shop/')) {
     const id = resolved.slice('/shop/'.length).replace(/\/index\.html$/, '').replace(/\.html$/, '').replace(/\/$/, '');
@@ -89,14 +105,23 @@ function resolveArchiveAsset(ref, fromRel) {
   if (!ref) return null;
   const clean = ref.trim().split('#')[0].split('?')[0];
   if (!clean || clean.startsWith('data:') || /^(https?:)?\/\//.test(clean)) return { missing: clean };
-  const resolved = clean.startsWith('/') ? posixpath.normalize(clean) : posixpath.resolve(urlDirOf(fromRel), clean);
+  const resolved = clean.startsWith('/')
+    ? posixpath.normalize(clean)
+    : posixpath.resolve(fromRel.startsWith('/') ? posixpath.dirname(fromRel) + '/' : urlDirOf(fromRel), clean);
   if (!resolved.startsWith('/')) return { missing: clean };
   const diskRel = resolved.slice(1);
-  const from = path.join(archRoot, diskRel);
-  if (fs.existsSync(from) && fs.statSync(from).isFile()) {
+  const fromArch = path.join(archRoot, diskRel);
+  const fromRec = path.join(recoveredRoot, diskRel);
+  const from =
+    fs.existsSync(fromArch) && fs.statSync(fromArch).isFile()
+      ? fromArch
+      : fs.existsSync(fromRec) && fs.statSync(fromRec).isFile()
+        ? fromRec
+        : null;
+  if (from) {
     // static/img/<rel>: keep common/..., search/..., sp_ingame/..., and strip leading shop/img/ -> shop/...
     const outRel = diskRel.startsWith('shop/img/') ? 'shop/' + diskRel.slice('shop/img/'.length) : diskRel;
-    return { rel: outRel, from, diskRel };
+    return { rel: outRel, from, diskRel, recovered: from === fromRec };
   }
   return { missing: resolved };
 }
@@ -167,12 +192,31 @@ function jsx(n, fromRel) {
   if (n.nodeName === '#comment') return '';
   const tag = n.tagName;
   if (!tag) return (n.childNodes || []).map((c) => jsx(c, fromRel)).join('');
-  if (tag === 'script' || tag === 'noscript' || tag === 'style' || tag.includes(':')) return '';
+  if (tag === 'script') {
+    const s = (attr(n, 'src') || '').split('?')[0];
+    if (s.endsWith('/notes.js') && notesFragment) {
+      return (notesFragment.childNodes || []).map((c) => jsx(c, '/shop/')).join('');
+    }
+    if (!attr(n, 'src')) {
+      const lotHtml = expandLotScript(textOf(n));
+      if (lotHtml) {
+        return (parseFragment(lotHtml).childNodes || []).map((c) => jsx(c, fromRel)).join('');
+      }
+    }
+    return '';
+  }
+  if (tag === 'noscript' || tag === 'style' || tag.includes(':')) return '';
   const kids = () => (n.childNodes || []).map((c) => jsx(c, fromRel)).join('');
   if (tag === 'a') {
     const r = resolveLink(attr(n, 'href'), fromRel);
     const rest = attrs(n, ['href', 'target']);
     if (r.kind === 'page') return `<Link to=${JSON.stringify(r.to)}${rest}>${kids()}</Link>`;
+    if (r.kind === 'manual') {
+      const targetUrl = manualWebBase + r.slug + r.frag;
+      return manualWebBase.startsWith('/')
+        ? `<a href=${JSON.stringify(targetUrl)}${rest}>${kids()}</a>`
+        : `<a href=${JSON.stringify(targetUrl)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
+    }
     if (r.kind === 'anchor') return `<a href=${JSON.stringify(r.to)}${rest}>${kids()}</a>`;
     if (r.kind === 'missing') {
       note(report.missingPages, r.to, fromRel);
@@ -181,6 +225,11 @@ function jsx(n, fromRel) {
     if (r.kind === 'external') {
       note(report.external, r.to, fromRel);
       return `<span className="external-link">${kids()}</span>`;
+    }
+    const parentId = n.parentNode?.tagName === 'li' ? attr(n.parentNode, 'id') || '' : '';
+    if (r.kind === 'none' && /^tab\d/.test(parentId)) {
+      const targetId = '#' + parentId.replace(/^tab/, 'lotList');
+      return `<a href=${JSON.stringify(targetId)}${rest}>${kids()}</a>`;
     }
     return `<span${rest}>${kids()}</span>`;
   }
@@ -210,7 +259,20 @@ function htmlIngame(n, fromRel) {
   if (n.nodeName === '#comment') return '';
   const tag = n.tagName;
   if (!tag) return (n.childNodes || []).map((c) => htmlIngame(c, fromRel)).join('');
-  if (tag === 'script' || tag === 'noscript' || tag === 'style' || tag.includes(':')) return '';
+  if (tag === 'script') {
+    const s = (attr(n, 'src') || '').split('?')[0];
+    if (s.endsWith('/notes.js') && notesFragment) {
+      return (notesFragment.childNodes || []).map((c) => htmlIngame(c, '/shop/')).join('');
+    }
+    if (!attr(n, 'src')) {
+      const lotHtml = expandLotScript(textOf(n));
+      if (lotHtml) {
+        return (parseFragment(lotHtml).childNodes || []).map((c) => htmlIngame(c, fromRel)).join('');
+      }
+    }
+    return '';
+  }
+  if (tag === 'noscript' || tag === 'style' || tag.includes(':')) return '';
   const kids = () => (n.childNodes || []).map((c) => htmlIngame(c, fromRel)).join('');
   const at = (skip = []) => (n.attrs || [])
     .filter((a) => !skip.includes(a.name) && !SKIP_ATTR.has(a.name) && !a.name.startsWith('on') && !a.name.includes(':'))
@@ -219,10 +281,21 @@ function htmlIngame(n, fromRel) {
   if (tag === 'a') {
     const r = resolveLink(attr(n, 'href'), fromRel);
     if (r.kind === 'anchor') return `<a href="${r.to}"${at(['href', 'target'])}>${kids()}</a>`;
+    if (r.kind === 'manual') {
+      const targetUrl = manualIngameBase.endsWith('/nojs/')
+        ? manualIngameBase + (r.slug ? `${r.slug}/index.html` : 'index.html') + r.frag
+        : manualIngameBase + r.slug + r.frag;
+      return `<a href="${targetUrl}"${at(['href', 'target'])}>${kids()}</a>`;
+    }
     if (r.kind === 'page' && r.docId.startsWith('ingame/')) {
       const target = r.docId.slice('ingame/'.length) + '/index.html';
       const frag = r.to.includes('#') ? '#' + r.to.split('#')[1] : '';
       return `<a href="${ingameAssetBase}${target}${frag}"${at(['href', 'target'])}>${kids()}</a>`;
+    }
+    const parentId = n.parentNode?.tagName === 'li' ? attr(n.parentNode, 'id') || '' : '';
+    if (r.kind === 'none' && /^tab\d/.test(parentId)) {
+      const targetId = '#' + parentId.replace(/^tab/, 'lotList');
+      return `<a href="${targetId}"${at(['href', 'target'])}>${kids()}</a>`;
     }
     return `<span${at(['href', 'target'])}>${kids()}</span>`;
   }
@@ -473,14 +546,17 @@ const sliceBetween = (txt, startMarker, endMarker) => {
 };
 const partsSubset = [
   sliceBetween(partsCssRaw, '$_parts_informationArticle', '$_parts_informationBannerSlider'),
+  sliceBetween(partsCssRaw, '$_parts_icon_element', '$_parts_ui_maintenanceWindow'),
   sliceBetween(partsCssRaw, '$_parts_ui_noteBox', '$parts_ui_g_stoene_acqLogList'),
+  sliceBetween(partsCssRaw, '$_parts_ui_noteIcon', '$_parts_ui_cautionBox'),
+  sliceBetween(partsCssRaw, '$_parts_ui_statusList', '$_parts_ui_globalnavi'),
 ].join('\n');
 const shopLayoutRaw = fs.readFileSync(path.join(shopRoot, 'css', 'shop.layout.css'), 'utf8');
 
 const webCss = [
   '/* Generated by tools/port.mjs from archive/common/css/parts.css and archive/shop/css/shop.layout.css. */',
-  rewriteCssUrls(partsSubset, 'common/css/parts.css', '/img/', copyWebImage),
-  rewriteCssUrls(shopLayoutRaw, 'shop/css/shop.layout.css', '/img/', copyWebImage),
+  rewriteCssUrls(partsSubset, '/common/css/parts.css', '/img/', copyWebImage),
+  rewriteCssUrls(shopLayoutRaw, '/shop/css/shop.layout.css', '/img/', copyWebImage),
 ].join('\n');
 fs.writeFileSync(path.join(root, 'src', 'css', 'shop.generated.css'), webCss);
 
@@ -495,8 +571,8 @@ const ingameCssRaw = [
   '.consoleHide { display: none; }',
   '.shopIngameBody { width: 450px; margin: 0 auto; padding: 12px 10px 20px; }',
   '.shopAttentionBody { width: 450px; margin: 0 auto; padding: 12px 10px 20px; }',
-  rewriteCssUrls(partsSubset, 'common/css/parts.css', `${ingameAssetBase}img/`, copyIngameImage),
-  rewriteCssUrls(shopLayoutRaw, 'shop/css/shop.layout.css', `${ingameAssetBase}img/`, copyIngameImage),
+  rewriteCssUrls(partsSubset, '/common/css/parts.css', `${ingameAssetBase}img/`, copyIngameImage),
+  rewriteCssUrls(shopLayoutRaw, '/shop/css/shop.layout.css', `${ingameAssetBase}img/`, copyIngameImage),
   '._parts_informationArticle img { max-width: 450px; }',
   '#shopIngame ._parts_informationArticle img { max-width: 450px; }',
   '._parts_ui_noteBox { margin: 10px 0; padding: 10px; background: #3c0312; border: 2px solid #f40442; color: #fff; }',

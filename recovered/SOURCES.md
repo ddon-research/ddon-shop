@@ -1,0 +1,252 @@
+# Recovered Shop Assets (`D:\ddon-shop\recovered`)
+
+All files under `recovered/` are derived strictly from official Capcom Dragon's Dogma Online Season 3.4 PC client assets (`DDON_03040008/nativePC`), never from community sites.
+Original Wayback captures in `archive/` remain untouched.
+
+- Client build: `03040008`
+- Extractor: `ddon-client-explorer.exe`
+- Tables: `base.arc -> base/etc/itemlist.ipa` (v68), `ui/gui_cmn.arc -> ui/00_message/common/item_name.gmd`
+- Decoded item icons: **227**
+- Composited item backgrounds: **3**
+
+## Composited Item Background Tiles
+
+Derived from archived `archive/common/img/item/bg/80.png`, `82.png` (for exact silhouette, bevel, and drop-shadow alpha) and `ui/gui_cmn.arc -> ui/00_common/icon_item_ID.tex`:
+
+| File | Notes |
+| :--- | :--- |
+| `common/img/item/bg/83.png` | Silver/platinum grade tile (`82.png` curved highlight mask lifted to cool platinum-silver) |
+| `common/img/item/bg/84.png` | Gold/ivory grade tile (`82.png` curved mask + `icon_item_ID.png` tile (1,2) gold tint) |
+| `common/img/item/bg/85.png` | High gold grade tile (`80.png`/`82.png` mask + `icon_item_ID.png` tile (1,2) rich gold sheen) |
+
+## Recovered Item Icons
+
+| Shop Icon | Item Name | Matched Name ID | Icon No | Client Archive | Inner Texture | Source Page |
+| :--- | :--- | ---: | ---: | :--- | :--- | :--- |
+| `shop/img/payment/icon_lot1_007.png` | 退魔のソリッドスイング | 6851 | 884 | `ui/00_common/Item/ii000884.arc` | `ii000884/ui/00_common/Item/icon_wp302021_ID.tex` | `shop/payment/lot/10/index.html` |
+| `shop/img/payment/icon_lot1_008.png` | 退魔のソウルランペイジ | 6855 | 993 | `ui/00_common/Item/ii000993.arc` | `ii000993/ui/00_common/Item/icon_wp308005_ID.tex` | `shop/payment/lot/11/index.html` |
+| `shop/img/payment/icon_lot14_001.png` | 古種族戦士の鎧【雅】 | 20616 | 1172 | `ui/00_common/Item/ii001172.arc` | `ii001172/ui/00_common/Item/icon_ao270001_0_5_ID.tex` | `shop/payment/lot/14/index.html` |
+| `shop/img/payment/icon_lot14_002.png` | 古種族戦士の鎧【零】 | 20621 | 1171 | `ui/00_common/Item/ii001171.arc` | `ii001171/ui/00_common/Item/icon_ao270001_0_4_ID.tex` | `shop/payment/lot/14/index.html` |
+| `shop/img/payment/icon_lot14_003.png` | 執行者の聖鎧【紅蓮】 | 14179 | 1085 | `ui/00_common/Item/ii001085.arc` | `ii001085/ui/00_common/Item/icon_ab210072_0_04_ID.tex` | `shop/payment/lot/14/index.html` |
+| `shop/img/payment/icon_lot14_004.png` | 執行者の聖衣【紅蓮】 | 15561 | 1114 | `ui/00_common/Item/ii001114.arc` | `ii001114/ui/00_common/Item/icon_wb240072_0_04_ID.tex` | `shop/payment/lot/14/index.html` |
+| `shop/img/payment/icon_lot14_005.png` | 執行者のブーツ【紅蓮】 | 18241 | 1089 | `ui/00_common/Item/ii001089.arc` | `ii001089/ui/00_common/Item/icon_al230072_0_04_ID.tex` | `shop/payment/lot/14/index.html` |
+| `shop/img/payment/icon_lot14_006.png` | 執行者の脚衣【紅蓮】 | 19304 | 1118 | `ui/00_common/Item/ii001118.arc` | `ii001118/ui/00_common/Item/icon_wl250072_0_04_ID.tex` | `shop/payment/lot/14/index.html` |
+| `shop/img/payment/icon_lot15_001.png` | 古種族少女の服【雅】 | 20656 | 1182 | `ui/00_common/Item/ii001182.arc` | `ii001182/ui/00_common/Item/icon_ao270005_0_5_ID.tex` | `shop/payment/lot/15/index.html` |
+| `shop/img/payment/icon_lot15_002.png` | 古種族少女の服【零】 | 20661 | 1181 | `ui/00_common/Item/ii001181.arc` | `ii001181/ui/00_common/Item/icon_ao270005_0_4_ID.tex` | `shop/payment/lot/15/index.html` |
+| `shop/img/payment/icon_lot2_001.png` | 邪印のモーニングスター | 5626 | 838 | `ui/00_common/Item/ii000838.arc` | `ii000838/ui/00_common/Item/icon_wp300021_ID.tex` | `shop/payment/lot/2/index.html` |
+| `shop/img/payment/icon_lot2_002.png` | 邪印のヴァインストーク | 5716 | 960 | `ui/00_common/Item/ii000960.arc` | `ii000960/ui/00_common/Item/icon_wp306017_ID.tex` | `shop/payment/lot/2/index.html` |
+| `shop/img/payment/icon_lot2_003.png` | 邪印のカーストゥーム | 5681 | 892 | `ui/00_common/Item/ii000892.arc` | `ii000892/ui/00_common/Item/icon_wp303002_ID.tex` | `shop/payment/lot/2/index.html` |
+| `shop/img/payment/icon_lot2_004.png` | 邪印のブラッドスタッフ | 5751 | 1014 | `ui/00_common/Item/ii001014.arc` | `ii001014/ui/00_common/Item/icon_wp310005_ID.tex` | `shop/payment/lot/2/index.html` |
+| `shop/img/payment/icon_lot2_005.png` | 邪印のレラジェケーン | 5766 | 1032 | `ui/00_common/Item/ii001032.arc` | `ii001032/ui/00_common/Item/icon_wp311004_ID.tex` | `shop/payment/lot/2/index.html` |
+| `shop/img/payment/icon_lot2_006.png` | 邪印のスパートゥリア | 5696 | 925 | `ui/00_common/Item/ii000925.arc` | `ii000925/ui/00_common/Item/icon_wp305002_ID.tex` | `shop/payment/lot/2/index.html` |
+| `shop/img/payment/icon_lot2_007.png` | 邪印のソウルランペイジ | 5731 | 993 | `ui/00_common/Item/ii000993.arc` | `ii000993/ui/00_common/Item/icon_wp308005_ID.tex` | `shop/payment/lot/2/index.html` |
+| `shop/img/payment/icon_lot22_001.png` | サルヴェーションソード | 6888 | 1224 | `ui/00_common/Item/ii001224.arc` | `ii001224/ui/00_common/Item/icon_wp300044_ID.tex` | `shop/payment/lot/22/index.html` |
+| `shop/img/payment/icon_lot22_002.png` | サルヴェーションブレード | 6900 | 1228 | `ui/00_common/Item/ii001228.arc` | `ii001228/ui/00_common/Item/icon_wp302042_ID.tex` | `shop/payment/lot/22/index.html` |
+| `shop/img/payment/icon_lot22_003.png` | サルヴェーションガード | 6912 | 1236 | `ui/00_common/Item/ii001236.arc` | `ii001236/ui/00_common/Item/icon_wp303027_ID.tex` | `shop/payment/lot/22/index.html` |
+| `shop/img/payment/icon_lot22_004.png` | サルヴェーションダガー | 6924 | 1246 | `ui/00_common/Item/ii001246.arc` | `ii001246/ui/00_common/Item/icon_wp305025_ID.tex` | `shop/payment/lot/22/index.html` |
+| `shop/img/payment/icon_lot22_005.png` | サルヴェーションボウ | 6936 | 1254 | `ui/00_common/Item/ii001254.arc` | `ii001254/ui/00_common/Item/icon_wp306034_ID.tex` | `shop/payment/lot/22/index.html` |
+| `shop/img/payment/icon_lot22_006.png` | サルヴェーションガントレット | 6948 | 1256 | `ui/00_common/Item/ii001256.arc` | `ii001256/ui/00_common/Item/icon_wp307023_ID.tex` | `shop/payment/lot/22/index.html` |
+| `shop/img/payment/icon_lot22_007.png` | サルヴェーションスペル | 6960 | 1258 | `ui/00_common/Item/ii001258.arc` | `ii001258/ui/00_common/Item/icon_wp308026_ID.tex` | `shop/payment/lot/22/index.html` |
+| `shop/img/payment/icon_lot22_008.png` | サルヴェーションスタッフ | 6972 | 1260 | `ui/00_common/Item/ii001260.arc` | `ii001260/ui/00_common/Item/icon_wp310028_ID.tex` | `shop/payment/lot/22/index.html` |
+| `shop/img/payment/icon_lot22_009.png` | サルヴェーションワンズ | 6984 | 1262 | `ui/00_common/Item/ii001262.arc` | `ii001262/ui/00_common/Item/icon_wp311025_ID.tex` | `shop/payment/lot/22/index.html` |
+| `shop/img/payment/icon_lot25_001.png` | 銀灰の水着【上】 | 15624 | 1442 | `ui/00_common/Item/ii001442.arc` | `ii001442/ui/00_common/Item/icon_wb240022_0_04_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_002.png` | 銀灰の水着【下】 | 19365 | 1448 | `ui/00_common/Item/ii001448.arc` | `ii001448/ui/00_common/Item/icon_wl250022_04_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_003.png` | 紫紺の水着【上】 | 15622 | 1440 | `ui/00_common/Item/ii001440.arc` | `ii001440/ui/00_common/Item/icon_wb240022_0_02_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_004.png` | 紫紺の水着【下】 | 19363 | 1446 | `ui/00_common/Item/ii001446.arc` | `ii001446/ui/00_common/Item/icon_wl250022_02_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_005.png` | 翠緑の水着【上】 | 15620 | 1438 | `ui/00_common/Item/ii001438.arc` | `ii001438/ui/00_common/Item/icon_wb240022_0_00_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_006.png` | 翠緑の水着【下】 | 19361 | 1444 | `ui/00_common/Item/ii001444.arc` | `ii001444/ui/00_common/Item/icon_wl250022_00_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_007.png` | 夜闇の水着【上】 | 15623 | 1441 | `ui/00_common/Item/ii001441.arc` | `ii001441/ui/00_common/Item/icon_wb240022_0_03_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_008.png` | 夜闇の水着【下】 | 19364 | 1447 | `ui/00_common/Item/ii001447.arc` | `ii001447/ui/00_common/Item/icon_wl250022_03_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_009.png` | 夕陽の水着【上】 | 15625 | 1443 | `ui/00_common/Item/ii001443.arc` | `ii001443/ui/00_common/Item/icon_wb240022_0_05_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_010.png` | 夕陽の水着【下】 | 19366 | 1449 | `ui/00_common/Item/ii001449.arc` | `ii001449/ui/00_common/Item/icon_wl250022_05_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_011.png` | 藍青の水着【上】 | 15621 | 1439 | `ui/00_common/Item/ii001439.arc` | `ii001439/ui/00_common/Item/icon_wb240022_0_01_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot25_012.png` | 藍青の水着【下】 | 19362 | 1445 | `ui/00_common/Item/ii001445.arc` | `ii001445/ui/00_common/Item/icon_wl250022_01_ID.tex` | `shop/payment/lot/54/index.html` |
+| `shop/img/payment/icon_lot27_001.png` | 豪傑のチンクエディア | 6893 | 828 | `ui/00_common/Item/ii000828.arc` | `ii000828/ui/00_common/Item/icon_wp300011_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_002.png` | 豪傑のディナスティス | 6905 | 866 | `ui/00_common/Item/ii000866.arc` | `ii000866/ui/00_common/Item/icon_wp302003_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_003.png` | 豪傑のタワーシールド | 6917 | 907 | `ui/00_common/Item/ii000907.arc` | `ii000907/ui/00_common/Item/icon_wp303017_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_004.png` | 豪傑のスピアーダガー | 6929 | 932 | `ui/00_common/Item/ii000932.arc` | `ii000932/ui/00_common/Item/icon_wp305009_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_005.png` | 豪傑のスターディネス | 6941 | 957 | `ui/00_common/Item/ii000957.arc` | `ii000957/ui/00_common/Item/icon_wp306014_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_006.png` | 豪傑のデュアルハンズ | 6953 | 973 | `ui/00_common/Item/ii000973.arc` | `ii000973/ui/00_common/Item/icon_wp307006_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_007.png` | 豪傑のシャープストリング | 6965 | 996 | `ui/00_common/Item/ii000996.arc` | `ii000996/ui/00_common/Item/icon_wp308008_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_008.png` | 豪傑のコランダムケイン | 6977 | 1020 | `ui/00_common/Item/ii001020.arc` | `ii001020/ui/00_common/Item/icon_wp310011_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_009.png` | 豪傑のソートワンズ | 6989 | 1038 | `ui/00_common/Item/ii001038.arc` | `ii001038/ui/00_common/Item/icon_wp311010_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_010.png` | 執行者の聖鎧【月花】 | 14184 | 1083 | `ui/00_common/Item/ii001083.arc` | `ii001083/ui/00_common/Item/icon_ab210072_0_01_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_011.png` | 執行者の聖衣【月花】 | 15566 | 1112 | `ui/00_common/Item/ii001112.arc` | `ii001112/ui/00_common/Item/icon_wb240072_0_01_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_012.png` | 執行者のブーツ【月花】 | 18246 | 1087 | `ui/00_common/Item/ii001087.arc` | `ii001087/ui/00_common/Item/icon_al230072_0_01_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot27_013.png` | 執行者の脚衣【月花】 | 19309 | 1116 | `ui/00_common/Item/ii001116.arc` | `ii001116/ui/00_common/Item/icon_wl250072_0_01_ID.tex` | `shop/payment/lot/27/index.html` |
+| `shop/img/payment/icon_lot37_001.png` | オブシディアンセイヴァー | 6894 | 1224 | `ui/00_common/Item/ii001224.arc` | `ii001224/ui/00_common/Item/icon_wp300044_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_002.png` | オブシディアンシールド | 10762 | 1226 | `ui/00_common/Item/ii001226.arc` | `ii001226/ui/00_common/Item/icon_wp301024_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_003.png` | オブシディアンブレード | 6906 | 1228 | `ui/00_common/Item/ii001228.arc` | `ii001228/ui/00_common/Item/icon_wp302042_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_004.png` | オブシディアンガード | 6918 | 1236 | `ui/00_common/Item/ii001236.arc` | `ii001236/ui/00_common/Item/icon_wp303027_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_005.png` | オブシディアンロッド | 10772 | 1244 | `ui/00_common/Item/ii001244.arc` | `ii001244/ui/00_common/Item/icon_wp304024_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_006.png` | オブシディアンダガー | 6930 | 1246 | `ui/00_common/Item/ii001246.arc` | `ii001246/ui/00_common/Item/icon_wp305025_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_007.png` | オブシディアンボウ | 6942 | 1254 | `ui/00_common/Item/ii001254.arc` | `ii001254/ui/00_common/Item/icon_wp306034_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_008.png` | オブシディアンガントレット | 6954 | 1256 | `ui/00_common/Item/ii001256.arc` | `ii001256/ui/00_common/Item/icon_wp307023_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_009.png` | オブシディアンスペル | 6966 | 1258 | `ui/00_common/Item/ii001258.arc` | `ii001258/ui/00_common/Item/icon_wp308026_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_010.png` | オブシディアンスタッフ | 6978 | 1260 | `ui/00_common/Item/ii001260.arc` | `ii001260/ui/00_common/Item/icon_wp310028_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot37_011.png` | オブシディアンワンズ | 6990 | 1262 | `ui/00_common/Item/ii001262.arc` | `ii001262/ui/00_common/Item/icon_wp311025_ID.tex` | `shop/payment/lot/37/index.html` |
+| `shop/img/payment/icon_lot41_001.png` | 遺宝のレイスソード | 6899 | 825 | `ui/00_common/Item/ii000825.arc` | `ii000825/ui/00_common/Item/icon_wp300008_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_002.png` | 遺宝のセイビングソード | 6911 | 873 | `ui/00_common/Item/ii000873.arc` | `ii000873/ui/00_common/Item/icon_wp302010_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_003.png` | 遺宝のヘキサシールド | 6923 | 900 | `ui/00_common/Item/ii000900.arc` | `ii000900/ui/00_common/Item/icon_wp303010_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_004.png` | 遺宝のライジングダガー | 6935 | 942 | `ui/00_common/Item/ii000942.arc` | `ii000942/ui/00_common/Item/icon_wp305019_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_005.png` | 遺宝のウイングボウ | 6947 | 945 | `ui/00_common/Item/ii000945.arc` | `ii000945/ui/00_common/Item/icon_wp306002_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_006.png` | 遺宝のカバードアーム | 6959 | 972 | `ui/00_common/Item/ii000972.arc` | `ii000972/ui/00_common/Item/icon_wp307005_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_007.png` | 遺宝のツインスペル | 6971 | 1006 | `ui/00_common/Item/ii001006.arc` | `ii001006/ui/00_common/Item/icon_wp308018_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_008.png` | 遺宝のトライキャスター | 6983 | 1012 | `ui/00_common/Item/ii001012.arc` | `ii001012/ui/00_common/Item/icon_wp310003_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_009.png` | 遺宝のハートワンズ | 6995 | 1036 | `ui/00_common/Item/ii001036.arc` | `ii001036/ui/00_common/Item/icon_wp311008_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_010.png` | 執行者の聖鎧【闇夜】 | 14185 | 1084 | `ui/00_common/Item/ii001084.arc` | `ii001084/ui/00_common/Item/icon_ab210072_0_03_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_011.png` | 執行者の聖衣【闇夜】 | 15567 | 1113 | `ui/00_common/Item/ii001113.arc` | `ii001113/ui/00_common/Item/icon_wb240072_0_03_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_012.png` | 執行者のブーツ【闇夜】 | 18247 | 1088 | `ui/00_common/Item/ii001088.arc` | `ii001088/ui/00_common/Item/icon_al230072_0_03_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot41_013.png` | 執行者の脚衣【闇夜】 | 19310 | 1117 | `ui/00_common/Item/ii001117.arc` | `ii001117/ui/00_common/Item/icon_wl250072_0_03_ID.tex` | `shop/payment/lot/41/index.html` |
+| `shop/img/payment/icon_lot44_001.png` | アリズンズディフィーター | 7506 | 1613 | `ui/00_common/Item/ii001613.arc` | `ii001613/ui/00_common/Item/icon_wp300049_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_002.png` | アリズンズリペーラー | 10857 | 1621 | `ui/00_common/Item/ii001621.arc` | `ii001621/ui/00_common/Item/icon_wp301030_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_003.png` | アリズンズセイバー | 7526 | 1629 | `ui/00_common/Item/ii001629.arc` | `ii001629/ui/00_common/Item/icon_wp302047_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_004.png` | アリズンズアブソーバー | 7546 | 1637 | `ui/00_common/Item/ii001637.arc` | `ii001637/ui/00_common/Item/icon_wp303032_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_005.png` | アリズンズインダクター | 10867 | 1645 | `ui/00_common/Item/ii001645.arc` | `ii001645/ui/00_common/Item/icon_wp304029_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_006.png` | アリズンズクリーヴァー | 7566 | 1653 | `ui/00_common/Item/ii001653.arc` | `ii001653/ui/00_common/Item/icon_wp305032_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_007.png` | アリズンズピアサー | 7586 | 1661 | `ui/00_common/Item/ii001661.arc` | `ii001661/ui/00_common/Item/icon_wp306039_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_008.png` | アリズンズシーザー | 7606 | 1666 | `ui/00_common/Item/ii001666.arc` | `ii001666/ui/00_common/Item/icon_wp307028_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_009.png` | アリズンズディスターバー | 7626 | 1675 | `ui/00_common/Item/ii001675.arc` | `ii001675/ui/00_common/Item/icon_wp308032_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_010.png` | アリズンズディスペラー | 7646 | 1387 | `ui/00_common/Item/ii001387.arc` | `ii001387/ui/00_common/Item/icon_wp310033_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_011.png` | アリズンズアニヒレイター | 7666 | 1690 | `ui/00_common/Item/ii001690.arc` | `ii001690/ui/00_common/Item/icon_wp311031_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot44_012.png` | アリズンズペネトレイター | 7686 | 1707 | `ui/00_common/Item/ii001707.arc` | `ii001707/ui/00_common/Item/icon_wp312014_ID.tex` | `shop/payment/lot/44/index.html` |
+| `shop/img/payment/icon_lot45_001.png` | 騎士団長の鎧【零】 | 20753 | 1603 | `ui/00_common/Item/ii001603.arc` | `ii001603/ui/00_common/Item/icon_ao270014_m_0_3_ID.tex` | `shop/payment/lot/45/index.html` |
+| `shop/img/payment/icon_lot45_002.png` | 騎士団長の鎧【雅】 | 20748 | 1602 | `ui/00_common/Item/ii001602.arc` | `ii001602/ui/00_common/Item/icon_ao270014_m_0_1_ID.tex` | `shop/payment/lot/45/index.html` |
+| `shop/img/payment/icon_lot46_001.png` | 副団長の装束【零】 | 20763 | 1601 | `ui/00_common/Item/ii001601.arc` | `ii001601/ui/00_common/Item/icon_ao270014_f_0_3_ID.tex` | `shop/payment/lot/46/index.html` |
+| `shop/img/payment/icon_lot46_002.png` | 副団長の装束【雅】 | 20758 | 1600 | `ui/00_common/Item/ii001600.arc` | `ii001600/ui/00_common/Item/icon_ao270014_f_0_1_ID.tex` | `shop/payment/lot/46/index.html` |
+| `shop/img/payment/icon_lot48_001.png` | スピアオブラディアンス | 7691 | 1706 | `ui/00_common/Item/ii001706.arc` | `ii001706/ui/00_common/Item/icon_wp312013_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_002.png` | ソードオブラディアンス | 7511 | 1612 | `ui/00_common/Item/ii001612.arc` | `ii001612/ui/00_common/Item/icon_wp300048_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_003.png` | ブレードオブラディアンス | 7531 | 1628 | `ui/00_common/Item/ii001628.arc` | `ii001628/ui/00_common/Item/icon_wp302046_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_004.png` | ウォールオブラディアンス | 7551 | 1636 | `ui/00_common/Item/ii001636.arc` | `ii001636/ui/00_common/Item/icon_wp303031_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_005.png` | ダガーオブラディアンス | 7571 | 1652 | `ui/00_common/Item/ii001652.arc` | `ii001652/ui/00_common/Item/icon_wp305031_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_006.png` | ボウオブラディアンス | 7591 | 1660 | `ui/00_common/Item/ii001660.arc` | `ii001660/ui/00_common/Item/icon_wp306038_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_007.png` | ハンズオブラディアンス | 7611 | 1665 | `ui/00_common/Item/ii001665.arc` | `ii001665/ui/00_common/Item/icon_wp307027_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_008.png` | スペルオブラディアンス | 7631 | 1674 | `ui/00_common/Item/ii001674.arc` | `ii001674/ui/00_common/Item/icon_wp308031_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_009.png` | スタッフオブラディアンス | 7651 | 1682 | `ui/00_common/Item/ii001682.arc` | `ii001682/ui/00_common/Item/icon_wp310032_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_010.png` | ワンズオブラディアンス | 7671 | 1689 | `ui/00_common/Item/ii001689.arc` | `ii001689/ui/00_common/Item/icon_wp311030_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_011.png` | シールドオブラディアンス | 10862 | 1620 | `ui/00_common/Item/ii001620.arc` | `ii001620/ui/00_common/Item/icon_wp301029_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot48_012.png` | ロッドオブラディアンス | 10872 | 1644 | `ui/00_common/Item/ii001644.arc` | `ii001644/ui/00_common/Item/icon_wp304028_ID.tex` | `shop/payment/lot/48/index.html` |
+| `shop/img/payment/icon_lot49_001.png` | 古種族戦士の鎧 | 20780 | 1582 | `ui/00_common/Item/ii001582.arc` | `ii001582/ui/00_common/Item/icon_ao270001_0_20_ID.tex` | `shop/payment/lot/49/index.html` |
+| `shop/img/payment/icon_lot49_002.png` | 古種族戦士の鎧【麗】 | 20785 | 1583 | `ui/00_common/Item/ii001583.arc` | `ii001583/ui/00_common/Item/icon_ao270001_0_3_ID.tex` | `shop/payment/lot/49/index.html` |
+| `shop/img/payment/icon_lot5_001.png` | ドラゴンズドグマ | 5611 | 1120 | `ui/00_common/Item/ii001120.arc` | `ii001120/ui/00_common/Item/icon_wp300030_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_003.png` | ドラゴンズドグマギガ | 5661 | 1137 | `ui/00_common/Item/ii001137.arc` | `ii001137/ui/00_common/Item/icon_wp302028_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_004.png` | ドラゴンズスケイル | 5671 | 1138 | `ui/00_common/Item/ii001138.arc` | `ii001138/ui/00_common/Item/icon_wp303020_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_005.png` | クリスナーガアーテリー | 5686 | 1142 | `ui/00_common/Item/ii001142.arc` | `ii001142/ui/00_common/Item/icon_wp305021_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_006.png` | ドラゴンズボウ | 5706 | 1143 | `ui/00_common/Item/ii001143.arc` | `ii001143/ui/00_common/Item/icon_wp306024_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_007.png` | ドラゴンズスペル | 5726 | 1146 | `ui/00_common/Item/ii001146.arc` | `ii001146/ui/00_common/Item/icon_wp308022_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_008.png` | ドラゴンズスタッフ | 5741 | 1147 | `ui/00_common/Item/ii001147.arc` | `ii001147/ui/00_common/Item/icon_wp310020_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_009.png` | ドラゴンズワンズ | 5756 | 1155 | `ui/00_common/Item/ii001155.arc` | `ii001155/ui/00_common/Item/icon_wp311020_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_010.png` | ドラゴンズトール | 5616 | 1121 | `ui/00_common/Item/ii001121.arc` | `ii001121/ui/00_common/Item/icon_wp300036_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_011.png` | ドラゴンズシールド | 10536 | 1129 | `ui/00_common/Item/ii001129.arc` | `ii001129/ui/00_common/Item/icon_wp301016_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_012.png` | ドラゴンズハウル | 10586 | 1140 | `ui/00_common/Item/ii001140.arc` | `ii001140/ui/00_common/Item/icon_wp304016_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_013.png` | ドラゴンズヘッド | 5802 | 1168 | `ui/00_common/Item/ii001168.arc` | `ii001168/ui/00_common/Item/icon_wp302034_ID.tex` | `shop/payment/lot/12/index.html` |
+| `shop/img/payment/icon_lot5_014.png` | アルケミーシーザー | 6271 | 1145 | `ui/00_common/Item/ii001145.arc` | `ii001145/ui/00_common/Item/icon_wp307022_ID.tex` | `shop/payment/lot/13/index.html` |
+| `shop/img/payment/icon_lot50_001.png` | 古種族少女の服 | 20790 | 1585 | `ui/00_common/Item/ii001585.arc` | `ii001585/ui/00_common/Item/icon_ao270005_0_20_ID.tex` | `shop/payment/lot/50/index.html` |
+| `shop/img/payment/icon_lot50_002.png` | 古種族少女の服【麗】 | 20795 | 1586 | `ui/00_common/Item/ii001586.arc` | `ii001586/ui/00_common/Item/icon_ao270005_0_3_ID.tex` | `shop/payment/lot/50/index.html` |
+| `shop/img/payment/icon_lot52_armor0.png` | ジャスティス学園 一文字伐A | 20810 | 1834 | `ui/00_common/Item/ii001834.arc` | `ii001834/ui/00_common/Item/icon_ao270029_0_ID.tex` | `shop/payment/lot/52/index.html` |
+| `shop/img/payment/icon_lot52_armor1.png` | ジャスティス学園 一文字伐B | 20815 | 1841 | `ui/00_common/Item/ii001841.arc` | `ii001841/ui/00_common/Item/icon_ao270029_1_ID.tex` | `shop/payment/lot/52/index.html` |
+| `shop/img/payment/icon_lot52_armor2.png` | ジャスティス学園 若葉ひなたA | 20820 | 1835 | `ui/00_common/Item/ii001835.arc` | `ii001835/ui/00_common/Item/icon_ao270030_0_ID.tex` | `shop/payment/lot/52/index.html` |
+| `shop/img/payment/icon_lot52_armor3.png` | ジャスティス学園 若葉ひなたB | 20825 | 1842 | `ui/00_common/Item/ii001842.arc` | `ii001842/ui/00_common/Item/icon_ao270030_1_ID.tex` | `shop/payment/lot/52/index.html` |
+| `shop/img/payment/icon_lot53_001.png` | 魅惑の水着・上【銀灰】 | 15716 | 2066 | `ui/00_common/Item/ii002066.arc` | `ii002066/ui/00_common/Item/icon_wb240023_0_04_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_002.png` | 魅惑の水着・下【銀灰】 | 19457 | 2073 | `ui/00_common/Item/ii002073.arc` | `ii002073/ui/00_common/Item/icon_wl250023_0_04_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_003.png` | 魅惑の水着・上【紫紺】 | 15714 | 2064 | `ui/00_common/Item/ii002064.arc` | `ii002064/ui/00_common/Item/icon_wb240023_0_02_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_004.png` | 魅惑の水着・下【紫紺】 | 19455 | 2071 | `ui/00_common/Item/ii002071.arc` | `ii002071/ui/00_common/Item/icon_wl250023_0_02_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_005.png` | 魅惑の水着・下【翠緑】 | 19453 | 2069 | `ui/00_common/Item/ii002069.arc` | `ii002069/ui/00_common/Item/icon_wl250023_0_00_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_006.png` | 魅惑の水着・上【翠緑】 | 15712 | 2062 | `ui/00_common/Item/ii002062.arc` | `ii002062/ui/00_common/Item/icon_wb240023_0_00_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_007.png` | 魅惑の水着・上【夜闇】 | 15715 | 2065 | `ui/00_common/Item/ii002065.arc` | `ii002065/ui/00_common/Item/icon_wb240023_0_03_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_008.png` | 魅惑の水着・下【夜闇】 | 19456 | 2072 | `ui/00_common/Item/ii002072.arc` | `ii002072/ui/00_common/Item/icon_wl250023_0_03_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_009.png` | 魅惑の水着・上【夕陽】 | 15717 | 2067 | `ui/00_common/Item/ii002067.arc` | `ii002067/ui/00_common/Item/icon_wb240023_0_05_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_010.png` | 魅惑の水着・下【夕陽】 | 19458 | 2074 | `ui/00_common/Item/ii002074.arc` | `ii002074/ui/00_common/Item/icon_wl250023_0_05_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_011.png` | 魅惑の水着・上【藍青】 | 15713 | 2063 | `ui/00_common/Item/ii002063.arc` | `ii002063/ui/00_common/Item/icon_wb240023_0_01_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot53_012.png` | 魅惑の水着・下【藍青】 | 19454 | 2070 | `ui/00_common/Item/ii002070.arc` | `ii002070/ui/00_common/Item/icon_wl250023_0_01_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_lot55_001.png` | エッジオブバンガード | 8789 | 2122 | `ui/00_common/Item/ii002122.arc` | `ii002122/ui/00_common/Item/icon_wp300060_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_002.png` | アロウオブバンガード | 8790 | 2152 | `ui/00_common/Item/ii002152.arc` | `ii002152/ui/00_common/Item/icon_wp306049_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_003.png` | ウォールオブバンガード | 8791 | 2137 | `ui/00_common/Item/ii002137.arc` | `ii002137/ui/00_common/Item/icon_wp303044_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_004.png` | スタッフオブバンガード | 8792 | 2161 | `ui/00_common/Item/ii002161.arc` | `ii002161/ui/00_common/Item/icon_wp310043_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_005.png` | ダガーオブバンガード | 8793 | 2151 | `ui/00_common/Item/ii002151.arc` | `ii002151/ui/00_common/Item/icon_wp305045_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_006.png` | ワンズオブバンガード | 8794 | 2168 | `ui/00_common/Item/ii002168.arc` | `ii002168/ui/00_common/Item/icon_wp311042_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_007.png` | スペルオブバンガード | 8795 | 2160 | `ui/00_common/Item/ii002160.arc` | `ii002160/ui/00_common/Item/icon_wp308043_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_008.png` | ブレイドオブバンガード | 8796 | 2136 | `ui/00_common/Item/ii002136.arc` | `ii002136/ui/00_common/Item/icon_wp302059_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_009.png` | ハンズオブバンガード | 8797 | 2159 | `ui/00_common/Item/ii002159.arc` | `ii002159/ui/00_common/Item/icon_wp307040_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_010.png` | ランスオブバンガード | 8798 | 2169 | `ui/00_common/Item/ii002169.arc` | `ii002169/ui/00_common/Item/icon_wp312024_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_011.png` | シールドオブバンガード | 11024 | 2129 | `ui/00_common/Item/ii002129.arc` | `ii002129/ui/00_common/Item/icon_wp301040_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot55_012.png` | ロッドオブバンガード | 11026 | 2144 | `ui/00_common/Item/ii002144.arc` | `ii002144/ui/00_common/Item/icon_wp304041_ID.tex` | `shop/payment/lot/55/index.html` |
+| `shop/img/payment/icon_lot6_001.png` | 放蕩覚者の服【雅】 | 20606 | 1170 | `ui/00_common/Item/ii001170.arc` | `ii001170/ui/00_common/Item/icon_ao270000_0_5_ID.tex` | `shop/payment/lot/6/index.html` |
+| `shop/img/payment/icon_lot6_002.png` | 放蕩覚者の服【零】 | 20611 | 1169 | `ui/00_common/Item/ii001169.arc` | `ii001169/ui/00_common/Item/icon_ao270000_0_4_ID.tex` | `shop/payment/lot/6/index.html` |
+| `shop/img/payment/icon_lot61_001.png` | ヴィルトゥオーソアーマー | 15076 | 1921 | `ui/00_common/Item/ii001921.arc` | `ii001921/ui/00_common/Item/icon_ab210097_1_01_ID.tex` | `shop/payment/lot/61/index.html` |
+| `shop/img/payment/icon_lot61_002.png` | ヴィルトゥオーソウェア | 15776 | 2016 | `ui/00_common/Item/ii002016.arc` | `ii002016/ui/00_common/Item/icon_wb240097_0_01_ID.tex` | `shop/payment/lot/61/index.html` |
+| `shop/img/payment/icon_lot61_003.png` | ヴィルトゥオーソグローブ | 17216 | 1908 | `ui/00_common/Item/ii001908.arc` | `ii001908/ui/00_common/Item/icon_aa200097_1_01_ID.tex` | `shop/payment/lot/61/index.html` |
+| `shop/img/payment/icon_lot61_004.png` | ヴィルトゥオーソキュイス | 18825 | 1955 | `ui/00_common/Item/ii001955.arc` | `ii001955/ui/00_common/Item/icon_al230097_0_01_ID.tex` | `shop/payment/lot/61/index.html` |
+| `shop/img/payment/icon_lot61_005.png` | ヴィルトゥオーソレッグス | 19520 | 2023 | `ui/00_common/Item/ii002023.arc` | `ii002023/ui/00_common/Item/icon_wl250097_0_01_ID.tex` | `shop/payment/lot/61/index.html` |
+| `shop/img/payment/icon_lot61_006.png` | ヴィルトゥオーソヘルム | 12804 | 2372 | `ui/00_common/Item/ii002372.arc` | `ii002372/ui/00_common/Item/icon_ah220066_0_01_ID.tex` | `shop/payment/lot/61/index.html` |
+| `shop/img/payment/icon_lot61_007.png` | ヴィルトゥオーソマント | 20182 | 2371 | `ui/00_common/Item/ii002371.arc` | `ii002371/ui/00_common/Item/icon_ac260103_0_01_ID.tex` | `shop/payment/lot/61/index.html` |
+| `shop/img/payment/icon_lot61_008.png` | カスタムメイドサービス券 | 428 | 2092 | `ui/00_common/Item/ii002092.arc` | `ii002092/ui/00_common/Item/icon_item000019_ID.tex` | `shop/payment/lot/61/index.html` |
+| `shop/img/payment/icon_lot62_001.png` | ソードオブストライフ | 8829 | 1610 | `ui/00_common/Item/ii001610.arc` | `ii001610/ui/00_common/Item/icon_wp300034_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot62_002.png` | ボウオブストライフ | 8830 | 1658 | `ui/00_common/Item/ii001658.arc` | `ii001658/ui/00_common/Item/icon_wp306030_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot62_003.png` | ウォールオブストライフ | 8831 | 1634 | `ui/00_common/Item/ii001634.arc` | `ii001634/ui/00_common/Item/icon_wp303023_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot62_004.png` | スタッフオブストライフ | 8832 | 1680 | `ui/00_common/Item/ii001680.arc` | `ii001680/ui/00_common/Item/icon_wp310024_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot62_005.png` | クロウオブストライフ | 8833 | 1649 | `ui/00_common/Item/ii001649.arc` | `ii001649/ui/00_common/Item/icon_wp305023_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot62_006.png` | ワンズオブストライフ | 8834 | 1686 | `ui/00_common/Item/ii001686.arc` | `ii001686/ui/00_common/Item/icon_wp311023_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot62_007.png` | スペルオブストライフ | 8835 | 1672 | `ui/00_common/Item/ii001672.arc` | `ii001672/ui/00_common/Item/icon_wp308024_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot62_008.png` | ブレイドオブストライフ | 8836 | 1626 | `ui/00_common/Item/ii001626.arc` | `ii001626/ui/00_common/Item/icon_wp302032_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot62_009.png` | アームオブストライフ | 8837 | 981 | `ui/00_common/Item/ii000981.arc` | `ii000981/ui/00_common/Item/icon_wp307014_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot62_010.png` | ランスオブストライフ | 8838 | 1705 | `ui/00_common/Item/ii001705.arc` | `ii001705/ui/00_common/Item/icon_wp312012_ID.tex` | `shop/payment/lot/62/index.html` |
+| `shop/img/payment/icon_lot63_001.png` | 至高・神官見習いの服【華】 | 20894 | 1966 | `ui/00_common/Item/ii001966.arc` | `ii001966/ui/00_common/Item/icon_ao270012_0_0_ID.tex` | `shop/payment/lot/63/index.html` |
+| `shop/img/payment/icon_lot63_002.png` | 至高・神官見習いの服【源】 | 20893 | 1967 | `ui/00_common/Item/ii001967.arc` | `ii001967/ui/00_common/Item/icon_ao270012_0_20_ID.tex` | `shop/payment/lot/63/index.html` |
+| `shop/img/payment/icon_lot64_001.png` | 至高・おてんば覚者の服【華】 | 20896 | 1968 | `ui/00_common/Item/ii001968.arc` | `ii001968/ui/00_common/Item/icon_ao270013_0_0_ID.tex` | `shop/payment/lot/64/index.html` |
+| `shop/img/payment/icon_lot64_002.png` | 至高・おてんば覚者の服【源】 | 20895 | 1969 | `ui/00_common/Item/ii001969.arc` | `ii001969/ui/00_common/Item/icon_ao270013_0_20_ID.tex` | `shop/payment/lot/64/index.html` |
+| `shop/img/payment/icon_lot65_001.png` | エッジオブケントニス | 8946 | 2298 | `ui/00_common/Item/ii002298.arc` | `ii002298/ui/00_common/Item/icon_wp300061_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_002.png` | ボウオブケントニス | 9166 | 2323 | `ui/00_common/Item/ii002323.arc` | `ii002323/ui/00_common/Item/icon_wp306050_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_003.png` | ウォールオブケントニス | 9056 | 2311 | `ui/00_common/Item/ii002311.arc` | `ii002311/ui/00_common/Item/icon_wp303045_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_004.png` | スタッフオブケントニス | 9331 | 2335 | `ui/00_common/Item/ii002335.arc` | `ii002335/ui/00_common/Item/icon_wp310044_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_005.png` | クロウオブケントニス | 9111 | 2319 | `ui/00_common/Item/ii002319.arc` | `ii002319/ui/00_common/Item/icon_wp305046_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_006.png` | ワンズオブケントニス | 9386 | 2339 | `ui/00_common/Item/ii002339.arc` | `ii002339/ui/00_common/Item/icon_wp311043_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_007.png` | スペルオブケントニス | 9276 | 2331 | `ui/00_common/Item/ii002331.arc` | `ii002331/ui/00_common/Item/icon_wp308044_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_008.png` | セイバーオブケントニス | 9001 | 2306 | `ui/00_common/Item/ii002306.arc` | `ii002306/ui/00_common/Item/icon_wp302060_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_009.png` | ハンズオブケントニス | 9221 | 2327 | `ui/00_common/Item/ii002327.arc` | `ii002327/ui/00_common/Item/icon_wp307041_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_010.png` | ランスオブケントニス | 9441 | 2344 | `ui/00_common/Item/ii002344.arc` | `ii002344/ui/00_common/Item/icon_wp312025_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_011.png` | サイフオブケントニス | 9539 | 2361 | `ui/00_common/Item/ii002361.arc` | `ii002361/ui/00_common/Item/icon_wp314013_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_012.png` | シールドオブケントニス | 11055 | 2302 | `ui/00_common/Item/ii002302.arc` | `ii002302/ui/00_common/Item/icon_wp301041_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot65_013.png` | ロッドオブケントニス | 11106 | 2315 | `ui/00_common/Item/ii002315.arc` | `ii002315/ui/00_common/Item/icon_wp304042_ID.tex` | `shop/payment/lot/65/index.html` |
+| `shop/img/payment/icon_lot66_001.png` | 至高・若き智将の戦装束【零】 | 20897 | 2272 | `ui/00_common/Item/ii002272.arc` | `ii002272/ui/00_common/Item/icon_ao270017_0_3_ID.tex` | `shop/payment/lot/66/index.html` |
+| `shop/img/payment/icon_lot66_002.png` | 至高・若き智将の戦装束【闇】 | 20898 | 2273 | `ui/00_common/Item/ii002273.arc` | `ii002273/ui/00_common/Item/icon_ao270017_0_4_ID.tex` | `shop/payment/lot/66/index.html` |
+| `shop/img/payment/icon_lot67_001.png` | 至高・赤き猛将の戦鎧【零】 | 20899 | 2274 | `ui/00_common/Item/ii002274.arc` | `ii002274/ui/00_common/Item/icon_ao270018_0_3_ID.tex` | `shop/payment/lot/67/index.html` |
+| `shop/img/payment/icon_lot67_002.png` | 至高・赤き猛将の戦鎧【闇】 | 20900 | 2275 | `ui/00_common/Item/ii002275.arc` | `ii002275/ui/00_common/Item/icon_ao270018_0_4_ID.tex` | `shop/payment/lot/67/index.html` |
+| `shop/img/payment/icon_lot7_001.png` | 乙女の戦装束【雅】 | 20646 | 1179 | `ui/00_common/Item/ii001179.arc` | `ii001179/ui/00_common/Item/icon_ao270004_0_3_ID.tex` | `shop/payment/lot/7/index.html` |
+| `shop/img/payment/icon_lot7_002.png` | 乙女の戦装束【零】 | 20651 | 1180 | `ui/00_common/Item/ii001180.arc` | `ii001180/ui/00_common/Item/icon_ao270004_0_5_ID.tex` | `shop/payment/lot/7/index.html` |
+| `shop/img/payment/icon_lot72_001.png` | エッジオブフェデルタ | 8970 | 2298 | `ui/00_common/Item/ii002298.arc` | `ii002298/ui/00_common/Item/icon_wp300061_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_002.png` | ボウオブフェデルタ | 9190 | 2323 | `ui/00_common/Item/ii002323.arc` | `ii002323/ui/00_common/Item/icon_wp306050_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_003.png` | ウォールオブフェデルタ | 9080 | 2311 | `ui/00_common/Item/ii002311.arc` | `ii002311/ui/00_common/Item/icon_wp303045_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_004.png` | スタッフオブフェデルタ | 9355 | 2335 | `ui/00_common/Item/ii002335.arc` | `ii002335/ui/00_common/Item/icon_wp310044_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_005.png` | ダガーオブフェデルタ | 9135 | 2319 | `ui/00_common/Item/ii002319.arc` | `ii002319/ui/00_common/Item/icon_wp305046_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_006.png` | ワンズオブフェデルタ | 9410 | 2339 | `ui/00_common/Item/ii002339.arc` | `ii002339/ui/00_common/Item/icon_wp311043_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_007.png` | スペルオブフェデルタ | 9300 | 2331 | `ui/00_common/Item/ii002331.arc` | `ii002331/ui/00_common/Item/icon_wp308044_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_008.png` | セイバーオブフェデルタ | 9025 | 2306 | `ui/00_common/Item/ii002306.arc` | `ii002306/ui/00_common/Item/icon_wp302060_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_009.png` | アームズオブフェデルタ | 9245 | 2327 | `ui/00_common/Item/ii002327.arc` | `ii002327/ui/00_common/Item/icon_wp307041_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_010.png` | ランスオブフェデルタ | 9465 | 2344 | `ui/00_common/Item/ii002344.arc` | `ii002344/ui/00_common/Item/icon_wp312025_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_011.png` | シミターオブフェデルタ | 9563 | 2361 | `ui/00_common/Item/ii002361.arc` | `ii002361/ui/00_common/Item/icon_wp314013_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_012.png` | シールドオブフェデルタ | 11077 | 2302 | `ui/00_common/Item/ii002302.arc` | `ii002302/ui/00_common/Item/icon_wp301041_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot72_013.png` | トーチオブフェデルタ | 11128 | 2315 | `ui/00_common/Item/ii002315.arc` | `ii002315/ui/00_common/Item/icon_wp304042_ID.tex` | `shop/payment/lot/72/index.html` |
+| `shop/img/payment/icon_lot73_001.png` | 至高・白衛騎士団の男性甲冑【源】 | 20901 | 2270 | `ui/00_common/Item/ii002270.arc` | `ii002270/ui/00_common/Item/icon_ao270014_m_0_20_ID.tex` | `shop/payment/lot/73/index.html` |
+| `shop/img/payment/icon_lot73_002.png` | 至高・白衛騎士団の男性甲冑【華】 | 20902 | 2271 | `ui/00_common/Item/ii002271.arc` | `ii002271/ui/00_common/Item/icon_ao270014_m_0_4_ID.tex` | `shop/payment/lot/73/index.html` |
+| `shop/img/payment/icon_lot74_001.png` | 至高・白衛騎士団の女性甲冑【源】 | 20903 | 2268 | `ui/00_common/Item/ii002268.arc` | `ii002268/ui/00_common/Item/icon_ao270014_f_0_20_ID.tex` | `shop/payment/lot/74/index.html` |
+| `shop/img/payment/icon_lot74_002.png` | 至高・白衛騎士団の女性甲冑【華】 | 20904 | 2269 | `ui/00_common/Item/ii002269.arc` | `ii002269/ui/00_common/Item/icon_ao270014_f_0_4_ID.tex` | `shop/payment/lot/74/index.html` |
+| `shop/img/payment/icon_lot75_001.png` | ソードオブヴァンクール | 8972 | 1613 | `ui/00_common/Item/ii001613.arc` | `ii001613/ui/00_common/Item/icon_wp300049_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_002.png` | アロウオブヴァンクール | 9192 | 1661 | `ui/00_common/Item/ii001661.arc` | `ii001661/ui/00_common/Item/icon_wp306039_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_003.png` | ウォールオブヴァンクール | 9082 | 1637 | `ui/00_common/Item/ii001637.arc` | `ii001637/ui/00_common/Item/icon_wp303032_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_004.png` | スタッフオブヴァンクール | 9357 | 1387 | `ui/00_common/Item/ii001387.arc` | `ii001387/ui/00_common/Item/icon_wp310033_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_005.png` | クロウオブヴァンクール | 9137 | 1653 | `ui/00_common/Item/ii001653.arc` | `ii001653/ui/00_common/Item/icon_wp305032_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_006.png` | ワンズオブヴァンクール | 9412 | 1690 | `ui/00_common/Item/ii001690.arc` | `ii001690/ui/00_common/Item/icon_wp311031_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_007.png` | スペルオブヴァンクール | 9302 | 1675 | `ui/00_common/Item/ii001675.arc` | `ii001675/ui/00_common/Item/icon_wp308032_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_008.png` | ブレイドオブヴァンクール | 9027 | 1629 | `ui/00_common/Item/ii001629.arc` | `ii001629/ui/00_common/Item/icon_wp302047_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_009.png` | ハンズオブヴァンクール | 9247 | 1666 | `ui/00_common/Item/ii001666.arc` | `ii001666/ui/00_common/Item/icon_wp307028_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_010.png` | スピアオブヴァンクール | 9467 | 1707 | `ui/00_common/Item/ii001707.arc` | `ii001707/ui/00_common/Item/icon_wp312014_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot75_011.png` | サーベルオブヴァンクール | 9565 | 2366 | `ui/00_common/Item/ii002366.arc` | `ii002366/ui/00_common/Item/icon_wp314018_ID.tex` | `shop/payment/lot/75/index.html` |
+| `shop/img/payment/icon_lot76_001.png` | セレナイトレザーコート | 15078 | 2224 | `ui/00_common/Item/ii002224.arc` | `ii002224/ui/00_common/Item/icon_ab210098_0_02_ID.tex` | `shop/payment/lot/76/index.html` |
+| `shop/img/payment/icon_lot76_002.png` | セレナイトレザースーツ | 15778 | 2286 | `ui/00_common/Item/ii002286.arc` | `ii002286/ui/00_common/Item/icon_wb240098_0_02_ID.tex` | `shop/payment/lot/76/index.html` |
+| `shop/img/payment/icon_lot76_003.png` | セレナイトレザーブーツ | 18827 | 2257 | `ui/00_common/Item/ii002257.arc` | `ii002257/ui/00_common/Item/icon_al230098_0_02_ID.tex` | `shop/payment/lot/76/index.html` |
+| `shop/img/payment/icon_lot76_004.png` | セレナイトレザーボトム | 19522 | 2293 | `ui/00_common/Item/ii002293.arc` | `ii002293/ui/00_common/Item/icon_wl250098_0_02_ID.tex` | `shop/payment/lot/76/index.html` |
+| `shop/img/payment/icon_mukei-arm.png` | 無形のグローブ | 16670 | 1294 | `ui/00_common/Item/ii001294.arc` | `ii001294/ui/00_common/Item/icon_item200085_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_mukei-bodyarmor.png` | 無形のコート | 14299 | 1293 | `ui/00_common/Item/ii001293.arc` | `ii001293/ui/00_common/Item/icon_item200084_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_mukei-legsarmor.png` | 無形のブーツ | 18273 | 1295 | `ui/00_common/Item/ii001295.arc` | `ii001295/ui/00_common/Item/icon_item200086_ID.tex` | `shop/payment/lot/53/index.html` |
+| `shop/img/payment/icon_mukei-overware.png` | 無形のマント | 19957 | 1298 | `ui/00_common/Item/ii001298.arc` | `ii001298/ui/00_common/Item/icon_item200089_ID.tex` | `shop/payment/lot/53/index.html` |

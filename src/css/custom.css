@@ -80,6 +80,67 @@ body { background: transparent; }
 }
 .navbar__link.gnavi-simple { font-size: 13px; color: #c9c09a; background: none; }
 .navbar__link.gnavi-simple:hover { color: #fff; text-decoration: none; }
+a.gnavi-tab, a.gnavi-tab:hover { text-decoration: none; }
+a.gnavi-tab:hover { color: #fffaf0; }
+
+/* ---- shop global nav dropdown (2-level) ---- */
+.pm-gnavi-shop { position: relative; }
+.pm-gnavi-shop-menu,
+.pm-gnavi-shop-sub {
+  display: none;
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 230px;
+  background: #191919;
+  border: 1px solid #343334;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.75);
+  z-index: 50;
+}
+.pm-gnavi-shop-menu { left: 0; top: 48px; }
+.pm-gnavi-shop.is-open > .pm-gnavi-shop-menu,
+.pm-gnavi-shop:hover > .pm-gnavi-shop-menu { display: block; }
+.pm-gnavi-shop-item {
+  position: relative;
+  border-bottom: 1px solid #2b2a28;
+}
+.pm-gnavi-shop-item:last-child { border-bottom: 0; }
+.pm-gnavi-shop-label,
+.pm-gnavi-shop-menu a {
+  display: block;
+  padding: 10px 28px 10px 18px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #dad7d7;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.pm-gnavi-shop-item.has-children > .pm-gnavi-shop-label {
+  background: url(/img/common/img/parts/_parts_ui_breadcrumb_next.png) no-repeat right 14px center;
+}
+.pm-gnavi-shop-item:hover > .pm-gnavi-shop-label,
+.pm-gnavi-shop-menu a:hover {
+  background-color: #2f2e2b;
+  color: #fff;
+  text-decoration: none;
+}
+.pm-gnavi-shop-item.has-children:hover > .pm-gnavi-shop-label {
+  background-image: url(/img/common/img/parts/_parts_ui_breadcrumb_next.png);
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+.pm-gnavi-shop-sub {
+  left: 100%;
+  top: -1px;
+  min-width: 250px;
+  max-height: 75vh;
+  overflow-y: auto;
+}
+.pm-gnavi-shop-item.has-children:hover > .pm-gnavi-shop-sub { display: block; }
+.pm-gnavi-shop-sub li { border-bottom: 1px solid #2b2a28; }
+.pm-gnavi-shop-sub li:last-child { border-bottom: 0; }
 
 /* ---- breadcrumbs ---- */
 .pm-crumbs {
@@ -243,6 +304,7 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   color: var(--pm-gold);
 }
 .theme-doc-sidebar-container .menu__list .menu__list { margin: 0; padding-left: 0; }
+.theme-doc-sidebar-container .menu__list-item.section { background: none !important; }
 .menu__list-item.section > .menu__list-item-collapsible {
   border-top: 1px solid #343334;
   border-radius: 0;
@@ -316,8 +378,8 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   border-radius: 6px;
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
 }
-.pm-panel-head { color: #e5e3e3; }
-.pm-panel-title {
+.pm-panel .pm-panel-head { color: #e5e3e3; position: relative; z-index: 2; }
+.pm-panel .pm-panel-head .pm-panel-title {
   height: 40px;
   margin: 0 -8px;
   padding: 10px 0;
@@ -326,6 +388,7 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   background: url(/img/common/img/parts/_parts_border.gif) repeat-x bottom left #212021;
   border-top: 1px solid #343334;
   border-radius: 6px 6px 0 0;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
 }
 .pm-panel-title::before {
   content: '';
@@ -354,7 +417,17 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
 .pm-main .contents h1,
 .pm-main .contents h2,
 .pm-main .contents h3,
-.pm-main .contents h4 { --ifm-h2-font-size: inherit; --ifm-h3-font-size: inherit; }
+.pm-main .contents h4 {
+  --ifm-h1-font-size: inherit;
+  --ifm-h2-font-size: inherit;
+  --ifm-h3-font-size: inherit;
+  --ifm-h4-font-size: inherit;
+  --ifm-heading-margin-bottom: 0;
+}
+.pm-main .contents { --ifm-paragraph-margin-bottom: 0; }
+.pm-main .contents ._parts_informationArticle hr { background-color: transparent; }
+.pm-main .contents ._parts_informationArticle p a,
+.pm-main .contents ._parts_informationArticle p a:hover { text-decoration: none; }
 
 /* ---- footer ---- */
 .pm-panel-footer {
@@ -415,9 +488,63 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
 /* ---- shop article defaults (against Infima) ---- */
 .markdown > .contents { margin: 0; }
 .contents ul { padding-left: 0; list-style: none; }
-.contents table { display: table; width: auto; max-width: 100%; overflow: visible; border-collapse: collapse; }
+.contents table { display: table; max-width: 100%; overflow: visible; border-collapse: collapse; }
 .contents table tr { background: none; border: 0; }
-.contents .consoleHide { display: none; }
+.pm-main .contents ._parts_informationArticle table:not(.layout) {
+  width: 100%;
+  margin: 0 auto 10px;
+  border: 1px solid #464444;
+  border-collapse: collapse;
+}
+.pm-main .contents ._parts_informationArticle table:not(.layout) th {
+  background: #181818;
+  border: 1px solid #464444;
+  color: #d5d4d4;
+  font-weight: bold;
+  text-align: center;
+  padding: 5px;
+}
+.pm-main .contents ._parts_informationArticle table:not(.layout) th.gray { background: #262626; }
+.pm-main .contents ._parts_informationArticle table:not(.layout) td:not(.gray):not(.black):not(.white):not(.yellow):not(.orange):not(.red):not(.blue):not(.green) {
+  background: #262626;
+  color: #d5d4d4;
+}
+.pm-main .contents ._parts_informationArticle table:not(.layout) td {
+  border: 1px solid #464444;
+  text-align: left;
+  padding: 10px;
+  vertical-align: middle;
+}
+.contents.shop-pc-doc .ingameOnly { display: none; }
+.contents.shop-ingame-doc .consoleHide { display: none; }
+.pm-main .contents .gold { color: #a39a72; }
+.pm-main .contents .darkgreen { color: #2e5c30; }
+.pm-main .contents .green { color: #6a9934; }
+.pm-main .contents .blue { color: #61a5f1; }
+.pm-main .contents .purple { color: #8c6b9b; }
+.pm-main .contents .purple-green { color: #478c82; }
+.pm-main .contents .red { color: #F90206; }
+.pm-main .contents .ligthgray { color: #d9d6d6; }
+.pm-main .contents .mays { color: #c0a182 !important; }
+.pm-main .contents .note3 { color: #03c1f1; }
+.pm-main .contents .purpose:has(._parts_icon_lotRank) { padding-left: 58px; }
+.pm-main .contents ._parts_ui_defultTab ul { margin: 0; padding: 0; list-style: none; }
+.pm-main .contents ._parts_ui_defultTab li,
+.pm-main .contents ._parts_ui_defultTab li + li { margin-top: 0; }
+.pm-main .contents ._parts_ui_defultTab li a,
+.pm-main .contents ._parts_ui_defultTab li a:hover { text-decoration: none; text-align: center; cursor: pointer; }
+.pm-main .contents ._parts_ui_item_date .detail_itemIcon { overflow: hidden; border: 1px solid #464444; background: #181818; }
+.pm-main .contents ._parts_ui_item_date .detail_itemIcon .missing-img { display: none; }
+.pm-main .contents ._parts_ui_item_date dl,
+.pm-main .contents ._parts_ui_item_date dt,
+.pm-main .contents ._parts_ui_item_date dd,
+.pm-main .contents ._parts_ui_statusList dl,
+.pm-main .contents ._parts_ui_statusList dt,
+.pm-main .contents ._parts_ui_statusList dd { margin: 0; }
+.pm-main .contents ._parts_ui_item_date > ul,
+.pm-main .contents ._parts_ui_item_date .detail_date_area > ul,
+.pm-main .contents ._parts_ui_statusList > ul { margin: 0; }
+.pm-main .contents ._parts_lotList::after { content: ''; display: block; clear: both; }
 .missing-img { display: inline-block; color: #9c9586; font-size: 85%; border: 1px dashed #555; padding: 1px 6px; margin: 2px 0; }
 .missing-link { text-decoration: underline dotted; color: #9c9586; }
 .external-link { color: #a39a72; }

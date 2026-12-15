@@ -14,6 +14,7 @@ const NOT_REQUESTS = [
   /^https:\/\/schema\.org$/,
   /^https:\/\/web\.archive\.org\/web\/(?:\d{14}|\*)\/https?:\/\/members\.dd-on\.jp(?::80)?\/shop\//,
   /^https:\/\/web\.archive\.org\/web\/\*\/https:\/\/(?:twitter\.com\/DDO_official_JP|www\.facebook\.com\/ddo\.capcom)$/,
+  /^https:\/\/ddon-research\.github\.io\/ddon-manual(?:\/|$)/,
   /^https:\/\/docusaurus\.io\/docs\/docusaurus\.config\.js\/#baseUrl$/,
 ];
 

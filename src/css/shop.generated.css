@@ -16,13 +16,13 @@
 ._parts_informationArticle .informationBody{width:640px;padding:15px 0;margin:0 auto;text-align:center;}
 ._parts_informationArticle .informationBody.pdm0{padding-bottom:0;}
 ._parts_informationArticle .informationBody.pdt0{padding-top:0;}
-._parts_informationArticle hr{border: 0;width:100%;height:2px;margin:15px 0;background:none repeat-x;	}
-._parts_informationArticle h2{font-size:110%;font-weight:bold;color:#a39a72;text-align:center;padding:24px 10px 24px;margin:20px 0;line-height:140%;background:none no-repeat center bottom;}
-._parts_informationArticle h3{font-size:110%;padding:0 0 0 15px;line-height:130%;text-align:left;color:#a39a72;font-weight:bold;margin:0 0 10px;background:none repeat-y left top;}
-._parts_informationArticle h3.purpose{width:100%;color:#cac8c8;padding:10px 10px 10px 20px;margin:0;font-weight:normal;box-sizing:border-box;background:none repeat-x left bottom #262626;border:1px solid #0e0e0e;border-width:1px 0 0;text-align:center;position:relative;}
+._parts_informationArticle hr{border: 0;width:100%;height:2px;margin:15px 0;background:url(/img/common/img/parts/_parts_border.gif) repeat-x;	}
+._parts_informationArticle h2{font-size:110%;font-weight:bold;color:#a39a72;text-align:center;padding:24px 10px 24px;margin:20px 0;line-height:140%;background:url(/img/common/img/parts/_parts_informationArticle_h2_pc.jpg) no-repeat center bottom;}
+._parts_informationArticle h3{font-size:110%;padding:0 0 0 15px;line-height:130%;text-align:left;color:#a39a72;font-weight:bold;margin:0 0 10px;background:url(/img/common/img/parts/_parts_informationArticle_h3.jpg) repeat-y left top;}
+._parts_informationArticle h3.purpose{width:100%;color:#cac8c8;padding:10px 10px 10px 20px;margin:0;font-weight:normal;box-sizing:border-box;background:url(/img/common/img/parts/_parts_border.gif) repeat-x left bottom #262626;border:1px solid #0e0e0e;border-width:1px 0 0;text-align:center;position:relative;}
 ._parts_informationArticle h3.rank_purpose{
 	width:100%;color:#cac8c8;padding:10px 10px 10px 60px;margin:0;font-weight:normal;box-sizing:border-box;
-	background:none repeat-x left bottom #262626;border:1px solid #0e0e0e;border-width:1px 0 0;
+	background:url(/img/common/img/parts/_parts_border.gif) repeat-x left bottom #262626;border:1px solid #0e0e0e;border-width:1px 0 0;
 	position:relative;text-align:left;
 }
 ._parts_informationArticle h3.rank_purpose.rankS:before,
@@ -31,7 +31,7 @@
 ._parts_informationArticle h3.rank_purpose.rankC:before{
 	content:'';display:inline-block;
 	width:48px;height:50px;position:absolute;top:-5px;left:10px;
-	background:none no-repeat;background-size:191px 50px;
+	background:url(/img/common/img/icon/icon_lotRank.png) no-repeat;background-size:191px 50px;
 }
 ._parts_informationArticle h3.rank_purpose.rankS:before{background-position:0 0;}
 ._parts_informationArticle h3.rank_purpose.rankA:before{background-position:-48px 0;}
@@ -41,11 +41,11 @@
 ._parts_informationArticle h3.purpose.left{text-align:left;}
 ._parts_informationArticle h3.purpose.right{text-align:right;}
 ._parts_informationArticle h3.purpose.s{font-size:90%;}
-._parts_informationArticle h3.purpose .g_stone{width:15px;height:23px;background:none no-repeat left top;background-size:15px 23px;float:left;margin:0 7px 0 0;position:relative;top:-5px;left:0;}
-._parts_informationArticle h4{font-size:110%;padding:0 0 0 20px;line-height:130%;text-align:left;color:#ededed;font-weight:bold;margin:0 0 10px;background:none no-repeat left top;}
+._parts_informationArticle h3.purpose .g_stone{width:15px;height:23px;background:url(/img/common/img/icon/icon_stone.png) no-repeat left top;background-size:15px 23px;float:left;margin:0 7px 0 0;position:relative;top:-5px;left:0;}
+._parts_informationArticle h4{font-size:110%;padding:0 0 0 20px;line-height:130%;text-align:left;color:#ededed;font-weight:bold;margin:0 0 10px;background:url(/img/common/img/parts/_parts_informationArticle_h4.jpg) no-repeat left top;}
 ._parts_informationArticle .ttl_gray{font-size:85%;color:#b2b2b2;border:1px solid #b2b2b2;border-width:0 0 0 2px;padding:0 0 0 6px;line-height:100%;}
-._parts_informationArticle .subttl_gray{font-size:85%;color:#dedcdc;padding:2px 0 0 20px;line-height:110%;background:none no-repeat left center;}
-._parts_informationArticle .ttl_gold{padding:0 0 3px 0;font-size:85%;color:#736d51;text-align:left;font-weight:bold;background:none repeat-x left bottom;}
+._parts_informationArticle .subttl_gray{font-size:85%;color:#dedcdc;padding:2px 0 0 20px;line-height:110%;background:url(/img/common/img/parts/_parts_informationArticle_h4.jpg) no-repeat left center;}
+._parts_informationArticle .ttl_gold{padding:0 0 3px 0;font-size:85%;color:#736d51;text-align:left;font-weight:bold;background:url(/img/common/img/parts/_parts_border.gif) repeat-x left bottom;}
 ._parts_informationArticle .att {padding-left: 1em;text-indent: -1em;}
 ._parts_informationArticle .att2 {padding-left: 2em;text-indent: -1em;}
 ._parts_informationArticle img{max-width:590px;margin:0 auto 10px;}
@@ -61,10 +61,10 @@
 ._parts_informationArticle .textC{text-align:center;}
 ._parts_informationArticle p a{color:#a39a72;border:1px dotted #a39a72;border-width:0 0 1px;}
 ._parts_informationArticle p a:hover{color:#d5d4d4;border:1px dotted #d5d4d4;border-width:0 0 1px;}
-._parts_informationArticle p.arrow{padding:0 0 0px 15px;line-height:150%;background:none no-repeat left center;}
-._parts_informationArticle p.circle{padding:7px 0 5px 35px;min-height:24px;vertical-align:middle;color:#a39a72;background:none no-repeat left center;}
-._parts_informationArticle p.cross{padding:7px 0 5px 35px;min-height:24px;display:table-cell;vertical-align:middle;color:#a39a72;background:none no-repeat left center;}
-._parts_informationArticle p.question{padding:7px 0 5px 35px;min-height:24px;display:table-cell;vertical-align:middle;color:#a39a72;background:none no-repeat left center;}
+._parts_informationArticle p.arrow{padding:0 0 0px 15px;line-height:150%;background:url(/img/common/img/parts/_parts_ui_breadcrumb_next.png) no-repeat left center;}
+._parts_informationArticle p.circle{padding:7px 0 5px 35px;min-height:24px;vertical-align:middle;color:#a39a72;background:url(/img/common/img/icon/icon_circle.png) no-repeat left center;}
+._parts_informationArticle p.cross{padding:7px 0 5px 35px;min-height:24px;display:table-cell;vertical-align:middle;color:#a39a72;background:url(/img/common/img/icon/icon_cross.png) no-repeat left center;}
+._parts_informationArticle p.question{padding:7px 0 5px 35px;min-height:24px;display:table-cell;vertical-align:middle;color:#a39a72;background:url(/img/common/img/icon/icon_question.png) no-repeat left center;}
 .b{font-weight:bold;}
 .s{font-size:85%;}
 .m{font-size:100%;}
@@ -101,7 +101,7 @@
 ._parts_informationArticle table.layout,
 ._parts_informationArticle table.layout th,
 ._parts_informationArticle td{border:none;background:none;color:#2f0101;}
-._parts_informationArticle .subTitle{background:none no-repeat center center; height:35px; padding:25px 0px 0px 0px; font-weight:bold; font-size:18px; color:#cccccc; }
+._parts_informationArticle .subTitle{background:url(/img/common/img/parts/_parts_informationArticle_h4_pc.jpg) no-repeat center center; height:35px; padding:25px 0px 0px 0px; font-weight:bold; font-size:18px; color:#cccccc; }
 ._parts_informationArticle .inBox{margin:30px 0px 0px 0px; }
 
 /* お知らせSNS用 */
@@ -113,8 +113,8 @@
 /* 横幅 680px以下 */
 @media screen and (max-width: 679px) {
 	._parts_informationArticle{}
-	._parts_informationArticle h2{font-size:120%;line-height:130%;padding-top:12px;background:none no-repeat center bottom;}
-	._parts_informationArticle .subTitle{background:none no-repeat center top;}
+	._parts_informationArticle h2{font-size:120%;line-height:130%;padding-top:12px;background:url(/img/common/img/parts/_parts_informationArticle_h2.jpg) no-repeat center bottom;}
+	._parts_informationArticle .subTitle{background:url(/img/common/img/parts/_parts_informationArticle_h4_sp.jpg) no-repeat center top;}
 	/* お知らせタイトル用 */
 	._parts_informationArticle .informationTitle{}
 	._parts_informationArticle .informationTitle .informationTitleInr{width:90%;padding:15px 0 10px;margin:0 auto;}
@@ -135,6 +135,31 @@
 	._parts_informationArticle .iframeWrap iframe{position: absolute;top: 0;left: 0;width: 100%;height: 100%;}
 	._parts_informationArticle h3.purpose{padding: 10px;}
 }
+
+/*
+ *
+ * $_parts_icon_element
+ *
+*/
+._parts_icon_element{width:18px;height:18px;background:url(/img/common/img/item/element/icon_element.png) no-repeat;background-size:144px 18px;background-position:0 18px;}
+	._parts_icon_element.element0{background-position:0 0;}
+	._parts_icon_element.element1{background-position:-18px 0;}
+	._parts_icon_element.element2{background-position:-36px 0;}
+	._parts_icon_element.element3{background-position:-54px 0;}
+	._parts_icon_element.element4{background-position:-72px 0;}
+	._parts_icon_element.element5{background-position:-90px 0;}
+	._parts_icon_element.element6{background-position:-108px 0;}
+	._parts_icon_element.element7{background-position:-126px 0;}
+/*
+ *
+ * $_parts_icon_lotRank
+ *
+*/
+._parts_icon_lotRank{width:48px;height:50px;background:url(/img/common/img/icon/icon_lotRank.png) no-repeat;background-size:191px 50px;}
+._parts_icon_lotRank.rankS{background-position:0 0;}
+._parts_icon_lotRank.rankA{background-position:-48px 0;}
+._parts_icon_lotRank.rankB{background-position:-96px 0;}
+._parts_icon_lotRank.rankC{background-position:-146px 0;}
 
 /*
  *
@@ -171,6 +196,99 @@
 .exObi{text-align:left;padding:7px 10px;width:100%;background:#24345f;color:#6d7281;box-sizing:border-box;}
 .exObi span{color:#b4bdd5;}
 .job_name{width:100%;padding:7px 0;text-align:left;color:#cac8c8;font-size:100%;}
+
+
+/*
+ *
+ * $_parts_ui_noteIcon
+ *
+*/
+._parts_ui_noteIcon{width:35px;height:31px;background:url(/img/common/img/icon/icon_note@2x.png) no-repeat;}
+/*
+ *
+ * $_parts_ui_noteIcon_s
+ *
+*/
+._parts_ui_noteIcon_s{width:17px;height:15px;background:url(/img/common/img/icon/icon_note.png) no-repeat;background-size:17px 15px;}
+
+/*
+ *
+ * $_parts_ui_statusList
+ *
+*/
+._parts_ui_statusList{width:100%;padding:5px 0 0;overflow:hidden;}
+._parts_ui_statusList li{width:50%;float:left;}
+._parts_ui_statusList li.single{width:100%;float:left;}
+._parts_ui_statusList dl{width:100%;display:table;overflow:hidden;}
+._parts_ui_statusList dt{font-size:90%;color:#b2b0b0;text-align:left;width:70%;display:table-cell;padding:1px 20px 1px 0;}
+._parts_ui_statusList dd{font-size:90%;color:#b2b0b0;text-align:right;width:30%;display:table-cell;padding:1px 20px 1px 0;}
+/* 横幅 680px以下 */
+@media screen and (max-width: 679px) {
+	._parts_ui_statusList li{width:100%;}
+	._parts_ui_statusList dd,
+	._parts_ui_statusList dt{padding:0;}
+}
+
+/*
+ *
+ * $_parts_ui_defultTab
+ *
+*/
+._parts_ui_defultTab{width:100%;}
+._parts_ui_defultTab ul{width:100%;overflow:hidden;}
+._parts_ui_defultTab li{display:table;box-sizing:border-box;padding:2px 2px 0 0;float:left;}
+._parts_ui_defultTab.tab6 li{width:16.666%;}
+._parts_ui_defultTab.tab5 li{width:20%;}
+._parts_ui_defultTab.tab4 li{width:25%;}
+._parts_ui_defultTab.tab3 li{width:33.333%;}
+._parts_ui_defultTab.tab2 li{width:50%;}
+._parts_ui_defultTab li a{
+	width:95%;
+	display:table-cell;
+	vertical-align:middle;
+	font-size:80%;
+	color:#d5d4d4;
+	background:#2e2e2e;
+	background: rgb(69,69,69);
+	background: -moz-linear-gradient(top,  rgba(69,69,69,1) 0%, rgba(22,22,22,1) 100%);
+	background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgba(69,69,69,1)), color-stop(100%,rgba(22,22,22,1)));
+	background: -webkit-linear-gradient(top,  rgba(69,69,69,1) 0%,rgba(22,22,22,1) 100%);
+	background: -o-linear-gradient(top,  rgba(69,69,69,1) 0%,rgba(22,22,22,1) 100%);
+	background: -ms-linear-gradient(top,  rgba(69,69,69,1) 0%,rgba(22,22,22,1) 100%);
+	background: linear-gradient(to bottom,  rgba(69,69,69,1) 0%,rgba(22,22,22,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#454545', endColorstr='#161616',GradientType=0 );
+	height:32px;
+	border-radius:2px;
+	box-shadow:rgba(0, 0, 0, 0.6) -1px 0px 4px 3px;
+	-webkit-box-shadow:rgba(0, 0, 0, 0.6) -1px 0px 4px 3px;
+	-moz-box-shadow:rgba(0, 0, 0, 0.6) -1px 0px 4px 3px;
+	box-shadow:rgba(250, 247, 250, 0.07) 2px 2px 2px 1px inset;
+	-webkit-box-shadow:rgba(250, 247, 250, 0.07) 2px 2px 2px 1px inset;
+	-moz-box-shadow:rgba(250, 247, 250, 0.07) 2px 2px 2px 1px inset;
+}
+._parts_ui_defultTab.tab2 li a{font-size:110%;}
+._parts_ui_defultTab li a:hover{
+	background: rgb(45,45,45);
+	background: -moz-linear-gradient(top,  rgba(45,45,45,1) 0%, rgba(22,22,22,1) 99%);
+	background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgba(45,45,45,1)), color-stop(99%,rgba(22,22,22,1)));
+	background: -webkit-linear-gradient(top,  rgba(45,45,45,1) 0%,rgba(22,22,22,1) 99%);
+	background: -o-linear-gradient(top,  rgba(45,45,45,1) 0%,rgba(22,22,22,1) 99%);
+	background: -ms-linear-gradient(top,  rgba(45,45,45,1) 0%,rgba(22,22,22,1) 99%);
+	background: linear-gradient(to bottom,  rgba(45,45,45,1) 0%,rgba(22,22,22,1) 99%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#2d2d2d', endColorstr='#161616',GradientType=0 );
+}
+._parts_ui_defultTab li a.active{
+	color:#fff;
+	background: rgb(136,136,136);
+	background: -moz-linear-gradient(top,  rgba(136,136,136,1) 0%, rgba(80,80,80,1) 99%);
+	background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgba(136,136,136,1)), color-stop(99%,rgba(80,80,80,1)));
+	background: -webkit-linear-gradient(top,  rgba(136,136,136,1) 0%,rgba(80,80,80,1) 99%);
+	background: -o-linear-gradient(top,  rgba(136,136,136,1) 0%,rgba(80,80,80,1) 99%);
+	background: -ms-linear-gradient(top,  rgba(136,136,136,1) 0%,rgba(80,80,80,1) 99%);
+	background: linear-gradient(to bottom,  rgba(136,136,136,1) 0%,rgba(80,80,80,1) 99%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#888888', endColorstr='#505050',GradientType=0 );
+
+}
 
 
 @charset "UTF-8";
@@ -440,7 +558,7 @@
 	.itemheader .storne_number{
 		width:59px;
 		height:23px;
-		background:none no-repeat;
+		background:url(/img/shop/payment/storne_number.jpg) no-repeat;
 		margin:8px 0 6px;
 		text-align:right;
 		padding:8px 10px 0;
@@ -493,7 +611,7 @@
 		height:44px;
 		display:block;
 		text-indent:-9999px;
-		background:none no-repeat;
+		background:url(/img/shop/parts/_parts_ui_ingameBtn_caution.jpg) no-repeat;
 	}
 		._parts_ui_ingameBtn_caution a:hover{
 			background-position:bottom left;
@@ -504,7 +622,7 @@
 		height:44px;
 		display:block;
 		text-indent:-9999px;
-		background:none no-repeat;
+		background:url(/img/shop/parts/_parts_ui_ingameBtn_detail.jpg) no-repeat;
 	}
 		._parts_ui_ingameBtn_detail a:hover{
 			background-position:bottom left;
@@ -516,7 +634,7 @@
 		height:44px;
 		display:block;
 		text-indent:-9999px;
-		background:none no-repeat;
+		background:url(/img/shop/parts/_parts_ui_ingameBtn_loginTime.jpg) no-repeat;
 	}
 		._parts_ui_ingameBtn_loginTime a:hover{
 			background-position:bottom left;
@@ -528,7 +646,7 @@
 		height:44px;
 		display:block;
 		text-indent:-9999px;
-		background:none no-repeat;
+		background:url(/img/shop/parts/_parts_ui_ingameBtn_detail2.jpg) no-repeat;
 	}
 		._parts_ui_ingameBtn_detail2 a:hover{
 			background-position:bottom left;
@@ -539,7 +657,7 @@
 		height:44px;
 		display:block;
 		text-indent:-9999px;
-		background:none no-repeat;
+		background:url(/img/shop/parts/_parts_ui_ingameBtn_lot.jpg) no-repeat;
 	}
 		._parts_ui_ingameBtn_lot a:hover{
 			background-position:bottom left;
@@ -552,7 +670,7 @@
 		height:44px;
 		display:block;
 		text-indent:-9999px;
-		background:none no-repeat;
+		background:url(/img/shop/parts/_parts_ui_ingameBtn_read.jpg) no-repeat;
 	}
 		._parts_ui_ingameBtn_read a:hover{
 			background-position:bottom left;
@@ -567,7 +685,7 @@
 		display:block;
 		text-indent:-9999px;
 		margin:5px 0 12px;
-		background:none no-repeat;
+		background:url(/img/shop/parts/_parts_ui_ingameBtn_submit.jpg) no-repeat;
 	}
 		._parts_ui_ingameBtn_submit a:hover{
 			background-position:bottom left;
@@ -579,7 +697,7 @@
 		display:block;
 		text-indent:-9999px;
 		margin:5px 0 8px;
-		background:none no-repeat;
+		background:url(/img/shop/parts/_parts_ui_ingameBtn_stoneList.jpg) no-repeat;
 	}
 		._parts_ui_ingameBtn_stoneList a:hover{
 			background-position:bottom left;
@@ -593,7 +711,7 @@
 		display:block;
 		text-indent:-9999px;
 		margin:5px 0 8px;
-		background:none no-repeat;
+		background:url(/img/shop/parts/_parts_ui_ingameBtn_detail_s.jpg) no-repeat;
 	}
 		._parts_ui_ingameBtn_detail_s a:hover{
 			background-position:bottom left;
@@ -747,77 +865,77 @@
  *
 */
 .title_shop{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title@2x.png) no-repeat;
 	background-position:15px 0;
 	background-size:250px auto;
 }
 .title_passport{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title@2x.png) no-repeat;
 	background-position:15px -20px;
 	background-size:250px auto;
 }
 .title_course{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title@2x.png) no-repeat;
 	background-position:15px -40px;
 	background-size:250px auto;
 }
 .title_lot{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title@2x.png) no-repeat;
 	background-position:15px -60px;
 	background-size:250px auto;
 }
 .title_others{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title@2x.png) no-repeat;
 	background-position:15px -80px;
 	background-size:250px auto;
 }
 .title_goods{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title@2x.png) no-repeat;
 	background-position:15px -100px;
 	background-size:250px auto;
 }
 .title_support{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title@2x.png) no-repeat;
 	background-position:15px -120px;
 	background-size:250px auto;
 }
 .title_characters{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title@2x.png) no-repeat;
 	background-position:15px -140px;
 	background-size:250px auto;
 }
 .title_battle{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title@2x.png) no-repeat;
 	background-position:15px -160px;
 	background-size:250px auto;
 }
 
 /*レトロ対応*/
 .isRetroBrowser .title_shop{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title.png) no-repeat;
 	background-position:15px 0;
 }
 .isRetroBrowser .title_passport{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title.png) no-repeat;
 	background-position:15px -20px;
 }
 .isRetroBrowser .title_course{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title.png) no-repeat;
 	background-position:15px -40px;
 }
 .isRetroBrowser .title_lot{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title.png) no-repeat;
 	background-position:15px -60px;
 }
 .isRetroBrowser .title_others{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title.png) no-repeat;
 	background-position:15px -80px;
 }
 .isRetroBrowser .title_goods{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title.png) no-repeat;
 	background-position:15px -100px;
 }
 .isRetroBrowser .title_support{
-	background:none no-repeat;
+	background:url(/img/shop/parts/_parts_ui_title.png) no-repeat;
 	background-position:15px -120px;
 }

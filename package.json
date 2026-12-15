@@ -5,6 +5,7 @@
   "license": "MIT",
   "scripts": {
     "port": "node tools/port.mjs",
+    "extract:items": "node tools/extract-client-items.mjs",
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
     "build": "docusaurus build && node tools/check-external.mjs build && node tools/check-text.mjs build",
