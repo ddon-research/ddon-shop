@@ -1,6 +1,6 @@
 # Recovered Shop Assets (`D:\ddon-shop\recovered`)
 
-All files under `recovered/` are derived strictly from official Capcom Dragon's Dogma Online Season 3.4 PC client assets (`DDON_03040008/nativePC`), never from community sites.
+Files under `recovered/` are derived strictly from official Capcom assets: (1) Dragon's Dogma Online Season 3.4 PC client textures (`DDON_03040008/nativePC`), and (2) exact original Capcom shop banners and icons recovered verbatim by filename from archived wiki mirrors (`wikidot.7z`, `h1g-dd-on.7z`).
 Original Wayback captures in `archive/` remain untouched.
 
 - Client build: `03040008`
@@ -250,3 +250,67 @@ Derived from archived `archive/common/img/item/bg/80.png`, `82.png` (for exact s
 | `shop/img/payment/icon_mukei-bodyarmor.png` | 無形のコート | 14299 | 1293 | `ui/00_common/Item/ii001293.arc` | `ii001293/ui/00_common/Item/icon_item200084_ID.tex` | `shop/payment/lot/53/index.html` |
 | `shop/img/payment/icon_mukei-legsarmor.png` | 無形のブーツ | 18273 | 1295 | `ui/00_common/Item/ii001295.arc` | `ii001295/ui/00_common/Item/icon_item200086_ID.tex` | `shop/payment/lot/53/index.html` |
 | `shop/img/payment/icon_mukei-overware.png` | 無形のマント | 19957 | 1298 | `ui/00_common/Item/ii001298.arc` | `ii001298/ui/00_common/Item/icon_item200089_ID.tex` | `shop/payment/lot/53/index.html` |
+
+## Recovered Lot Banners & Icons from Wiki Backups
+
+Exact original Capcom shop files recovered by filename: **30**
+
+| Shop Path | Dimensions | Bytes | SHA-256 (prefix) | Source Archive | Archived URL |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| `shop/img/payment/icon_lot10.png` | 160x160 | 73476 | `11dce7bfa4b6` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot10.png |
+| `shop/img/payment/icon_lot13.png` | 160x160 | 72558 | `f3d94fae3dc8` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot13.png |
+| `shop/img/payment/icon_lot14.png` | 160x160 | 71233 | `39efb380a4a2` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot14.png |
+| `shop/img/payment/icon_lot15.png` | 160x160 | 69914 | `2fff6ef688f9` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot15.png |
+| `shop/img/payment/icon_lot2.png` | 160x160 | 51197 | `fc99d9792e82` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot2.png |
+| `shop/img/payment/icon_lot22.png` | 160x160 | 63411 | `9d7d7fd0cd6d` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot22.png |
+| `shop/img/payment/icon_lot27.png` | 160x160 | 63924 | `8b8bea26ecc6` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot27.png |
+| `shop/img/payment/icon_lot37.png` | 160x160 | 69741 | `439e0b5b4bbf` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot37.png |
+| `shop/img/payment/icon_lot41.png` | 160x160 | 63120 | `f4a2b74b82a4` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot41.png |
+| `shop/img/payment/icon_lot5.png` | 160x160 | 65569 | `5dcc32fd47f4` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot5.png |
+| `shop/img/payment/icon_lot6.png` | 160x160 | 68074 | `65338533177f` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot6.png |
+| `shop/img/payment/icon_lot7.png` | 160x160 | 67891 | `7c6113c5ea93` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot7.png |
+| `shop/img/payment/image_lot13.jpg` | 640x280 | 102325 | `20255e0e3af3` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot13/image_lot13.jpg |
+| `shop/img/payment/image_lot14.jpg` | 640x280 | 110837 | `68099850d04f` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot14/image_lot14.jpg |
+| `shop/img/payment/image_lot14_02.jpg` | 640x540 | 81865 | `41d3e203450b` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot14/image_lot14_02.jpg |
+| `shop/img/payment/image_lot14_03.jpg` | 640x506 | 74514 | `ec1b37460df5` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot14/image_lot14_03.jpg |
+| `shop/img/payment/image_lot15_02.jpg` | 640x560 | 74866 | `e4a718e1bba3` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot15/image_lot15_02.jpg |
+| `shop/img/payment/image_lot22.jpg` | 640x280 | 106438 | `ec3ffee02a4a` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot22/image_lot22.jpg |
+| `shop/img/payment/image_lot25_03.jpg` | 640x300 | 68404 | `d9dd60b51b1e` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot25/image_lot25_03.jpg |
+| `shop/img/payment/image_lot27_01.jpg` | 640x280 | 124122 | `23a5932344ba` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot27/image_lot27_01.jpg |
+| `shop/img/payment/image_lot37_01.jpg` | 640x280 | 102004 | `202cbc92a69d` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot37/image_lot37_01.jpg |
+| `shop/img/payment/image_lot41_01.jpg` | 640x280 | 88999 | `989607279436` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot41/image_lot41_01.jpg |
+| `shop/img/payment/image_lot44_01.jpg` | 640x280 | 131254 | `cb31c5d8be3e` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot44/image_lot44_01.jpg |
+| `shop/img/payment/image_lot45_01.jpg` | 640x280 | 127108 | `2ea4bdadd54c` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot45/image_lot45_01.jpg |
+| `shop/img/payment/image_lot45_02.jpg` | 640x540 | 90218 | `d71604f6ed0e` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot45/image_lot45_02.jpg |
+| `shop/img/payment/image_lot46_01.jpg` | 640x280 | 123058 | `8de5497d986f` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot46/image_lot46_01.jpg |
+| `shop/img/payment/image_lot46_02.jpg` | 640x540 | 84839 | `7d2810508d5e` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot46/image_lot46_02.jpg |
+| `shop/img/payment/image_lot53_02.jpg` | 640x540 | 52238 | `e8b94c00f37f` | `h1g-dd-on.7z` | https://h1g.jp/dd-on/?plugin=ref&page=%E9%AD%85%E6%83%91%E3%81%AE%E6%B0%B4%E7%9D%802017&src=image_lot53_02.jpg |
+| `shop/img/payment/image_lot70_02.jpg` | 640x540 | 116452 | `07b588070d65` | `h1g-dd-on.7z` | https://h1g.jp/dd-on/?plugin=ref&page=%E3%80%90%E7%94%B7%E6%80%A7%E7%94%A8%E3%80%91%E9%AD%85%E6%83%91%E3%81%AE%E6%B0%B4%E7%9D%802018&src=image_lot70_02.jpg |
+| `shop/img/payment/image_lot71_02.jpg` | 640x540 | 87076 | `991a8ca52eeb` | `h1g-dd-on.7z` | https://h1g.jp/dd-on/?plugin=ref&page=%E3%80%90%E5%A5%B3%E6%80%A7%E7%94%A8%E3%80%91%E9%AD%85%E6%83%91%E3%81%AE%E6%B0%B4%E7%9D%802018&src=image_lot71_02.jpg |
+
+## Approved Candidate & Earlier-Edition Lot Images
+
+User-approved promotional/earlier-edition candidates saved to `shop/img/payment/`: **20**
+
+| Shop Path | Dimensions | Bytes | SHA-256 (prefix) | Source Archive | Source URL / Notes |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| `shop/img/payment/image_lot5.jpg` | 464x307 | 46194 | `9634fd2a7ac3` | `4gamer-ddon.7z` | Composite #09 + #08 (https://www.4gamer.net/games/289/G028968/20151216022/TN/004.jpg + https://www.4gamer.net/games/289/G028968/20151216022/TN/008.jpg) |
+| `shop/img/payment/image_lot12.jpg` | 464x307 | 46194 | `9634fd2a7ac3` | `4gamer-ddon.7z` | Composite #09 + #08 (https://www.4gamer.net/games/289/G028968/20151216022/TN/004.jpg + https://www.4gamer.net/games/289/G028968/20151216022/TN/008.jpg) |
+| `shop/img/payment/image_lot19.jpg` | 640x280 | 102325 | `20255e0e3af3` | `wikidot.7z` | Earlier edition equivalent: http://ddon.wdfiles.com/local--files/treasurelots:lot13/image_lot13.jpg |
+| `shop/img/payment/image_lot54_00.jpg` | 160x160 | 20006 | `5c8d6d09fca3` | `wikidot.7z` | Earlier edition lot25 icon: http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot25.png |
+| `shop/img/payment/image_lot54_01.jpg` | 512x156 | 43980 | `d5cbfd2712ac` | `4gamer-ddon.7z` | #08 (https://www.4gamer.net/games/289/G028968/20190530115/TN/001.jpg) |
+| `shop/img/payment/image_lot54_02.jpg` | 512x562 | 77309 | `d1e49cf63903` | `4gamer-ddon.7z` | Composite #09 + #10 (https://www.4gamer.net/games/289/G028968/20190530115/TN/002.jpg + https://www.4gamer.net/games/289/G028968/20190530115/TN/003.jpg) |
+| `shop/img/payment/image_lot61_02.jpg` | 496x406 | 39691 | `e2da4591a5d7` | `mystrikingly-ddon.7z` | #05 converted WebP->JPG (https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/1173478/picture568_c4j0bs.jpg) |
+| `shop/img/payment/image_lot62_01.jpg` | 396x118 | 30118 | `9191d2a99ce0` | `mystrikingly-ddon.7z` | #06 converted WebP->JPG (https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/1173478/picture531_xxckk8.jpg) |
+| `shop/img/payment/image_lot63.jpg` | 80x80 | 6070 | `5774eb419509` | `wikidot.7z` | Earlier edition lot23 icon: http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot23.png |
+| `shop/img/payment/image_lot63_01.jpg` | 640x280 | 128214 | `e65e0ef3af16` | `wikidot.7z` | Earlier edition lot23 banner: http://ddon.wdfiles.com/local--files/treasurelots:lot23/image_lot23_01.jpg |
+| `shop/img/payment/image_lot63_01_campaign.jpg` | 640x280 | 128214 | `e65e0ef3af16` | `wikidot.7z` | Earlier edition lot23 banner (campaign): http://ddon.wdfiles.com/local--files/treasurelots:lot23/image_lot23_01.jpg |
+| `shop/img/payment/image_lot63_02.jpg` | 640x540 | 122813 | `e6332c19b8f8` | `wikidot.7z` | Earlier edition lot23 showcase: http://ddon.wdfiles.com/local--files/treasurelots:lot23/image_lot23_02.jpg |
+| `shop/img/payment/image_lot64.jpg` | 80x80 | 6058 | `a166e35c149e` | `wikidot.7z` | Earlier edition lot24 icon: http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot24.png |
+| `shop/img/payment/image_lot64_01.jpg` | 640x280 | 108040 | `f830963e4fa6` | `wikidot.7z` | Earlier edition lot24 banner: http://ddon.wdfiles.com/local--files/treasurelots:lot24/image_lot24_01.jpg |
+| `shop/img/payment/image_lot64_01_campaign.jpg` | 640x280 | 108040 | `f830963e4fa6` | `wikidot.7z` | Earlier edition lot24 banner (campaign): http://ddon.wdfiles.com/local--files/treasurelots:lot24/image_lot24_01.jpg |
+| `shop/img/payment/image_lot64_02.jpg` | 640x560 | 86202 | `568b7e8e9f10` | `wikidot.7z` | Earlier edition lot24 showcase: http://ddon.wdfiles.com/local--files/treasurelots:lot24/image_lot24_02.jpg |
+| `shop/img/payment/image_lot75_01.jpg` | 512x156 | 48365 | `3089b32bd40f` | `4gamer-ddon.7z` | #04 (https://www.4gamer.net/games/289/G028968/20181011048/TN/006.jpg) |
+| `shop/img/payment/image_lot75_02.jpg` | 512x224 | 77945 | `4fa71d9911dd` | `4gamer-ddon.7z` | #05 (https://www.4gamer.net/games/289/G028968/20181011048/TN/004.jpg) |
+| `shop/img/payment/image_lot76_01.jpg` | 512x156 | 48365 | `3089b32bd40f` | `4gamer-ddon.7z` | #04 (https://www.4gamer.net/games/289/G028968/20181011048/TN/006.jpg) |
+| `shop/img/payment/image_lot76_02.jpg` | 512x224 | 71534 | `b2b99c41e073` | `4gamer-ddon.7z` | #06 (https://www.4gamer.net/games/289/G028968/20181011048/TN/005.jpg) |
