@@ -34,25 +34,18 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/shop/img/payment/image_war.jpg` | payment/other/3/index.html |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_170817_01.jpg` | payment/lot/55/index.html |
 
-## Missing pages (15)
+## Missing pages (8)
 
 | target | referenced by |
 | --- | --- |
-| `/info/detail/2/1110` | payment/lot/37/index.html |
 | `/info/detail/2/122` | payment/goods/pc/index.html |
 | `/info/detail/2/1268` | payment/other/1/index.html |
 | `/info/detail/2/1269` | payment/lot/44/index.html |
-| `/info/detail/2/1433` | payment/lot/48/index.html |
-| `/info/detail/2/1712` | payment/lot/55/index.html |
-| `/info/detail/2/2131` | payment/lot/65/index.html |
 | `/info/detail/4/174` | payment/goods/books/index.html |
 | `/info/detail/4/195` | payment/goods/accessories/index.html |
 | `/info/detail/4/2139` | payment/goods/pc/index.html |
-| `/info/detail/4/451` | payment/goods/cd/index.html |
 | `/info/detail/4/68` | payment/goods/etc/index.html |
 | `/info/detail/4/945` | payment/goods/accessories/index.html |
-| `/info/special/app_companion/top.html` | payment/course/1/index.html |
-| `/support/inquiry` | payment/goods/card/index.html |
 
 ## External links (kept as text, no request) (10)
 

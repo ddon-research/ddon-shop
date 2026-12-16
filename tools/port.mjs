@@ -28,6 +28,17 @@ const manualWebBase = (process.env.DDON_MANUAL_WEB_BASE || (isServerBuild ? '/we
 const manualEnWebBase = (process.env.DDON_MANUAL_EN_WEB_BASE || (isServerBuild ? '/web/manual/en/' : 'https://ddon-research.github.io/ddon-manual/en/')).replace(/\/?$/, '/');
 const manualIngameBase = (process.env.DDON_MANUAL_INGAME_BASE || (ingameAssetBase === '/web/shop/' ? '/web/manual/nojs/' : '/ddon-manual/')).replace(/\/?$/, '/');
 const manualEnIngameBase = (process.env.DDON_MANUAL_EN_INGAME_BASE || (ingameAssetBase === '/web/shop/' ? '/web/manual/nojs-en/' : '/ddon-manual/nojs-en/')).replace(/\/?$/, '/');
+const membersWebBase = (process.env.DDON_MEMBERS_WEB_BASE || 'https://ddon-research.github.io/ddon-members/').replace(/\/?$/, '/');
+const membersEnWebBase = (process.env.DDON_MEMBERS_EN_WEB_BASE || 'https://ddon-research.github.io/ddon-members/en/').replace(/\/?$/, '/');
+const LIVE_MEMBERS_ROUTES = new Set([
+  'info/detail/2/1110',
+  'info/detail/2/1433',
+  'info/detail/2/1712',
+  'info/detail/2/2131',
+  'info/detail/4/451',
+  'support/inquiry',
+  'info/special/app_companion/top',
+]);
 
 const ytStatusPath = path.join(root, 'src', 'data', 'youtube-status.json');
 const ytStatus = fs.existsSync(ytStatusPath)
@@ -135,9 +146,9 @@ function resolveLink(href, fromRel) {
   if (trimmed.startsWith('#')) return { kind: 'anchor', to: trimmed };
   if (trimmed.startsWith('javascript:')) return { kind: 'none' };
   if (/^(https?:)?\/\//.test(trimmed) || trimmed.startsWith('mailto:')) {
-    const m = /^https?:\/\/members\.dd-on\.jp(?::80)?(\/(?:shop|manual)(?:\/[^?#]*)?)(?:[?#](.*))?$/i.exec(trimmed);
+    const m = /^https?:\/\/members\.dd-on\.jp(?::80)?(\/(?:shop|manual|info|support)(?:\/[^?#]*)?)(?:[?#](.*))?$/i.exec(trimmed);
     if (!m) return { kind: 'external', to: trimmed };
-    // Rewrite members.dd-on.jp/shop/... or /manual/... links as local/manual targets
+    // Rewrite members.dd-on.jp/shop/... or /manual/... or live /info|support/... links
     return resolveLink(m[1] + (trimmed.includes('#') ? '#' + trimmed.split('#')[1] : ''), fromRel);
   }
   const [rawPath, frag] = trimmed.split('#');
@@ -149,6 +160,13 @@ function resolveLink(href, fromRel) {
   if (resolved === '/manual' || resolved === '/manual/' || resolved.startsWith('/manual/')) {
     const slug = resolved.replace(/^\/manual\/?/, '').replace(/\/?index\.html$/i, '').replace(/\.html$/i, '').replace(/\/$/, '');
     return { kind: 'manual', slug, frag: frag ? '#' + frag : '' };
+  }
+  if (resolved.startsWith('/info/') || resolved.startsWith('/support/')) {
+    const subPath = resolved.slice(1).replace(/\/index\.html$/i, '').replace(/\.html$/i, '').replace(/\/$/, '');
+    if (LIVE_MEMBERS_ROUTES.has(subPath)) {
+      return { kind: 'members', subPath, frag: frag ? '#' + frag : '' };
+    }
+    return { kind: 'missing', to: resolved };
   }
   if (resolved.startsWith('/shop/')) {
     const id = resolved.slice('/shop/'.length).replace(/\/index\.html$/, '').replace(/\.html$/, '').replace(/\/$/, '');
@@ -405,6 +423,10 @@ function jsx(n, fromRel, override) {
       return mBase.startsWith('/')
         ? `<a href=${JSON.stringify(targetUrl)}${rest}>${kids()}</a>`
         : `<a href=${JSON.stringify(targetUrl)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
+    }
+    if (r.kind === 'members') {
+      const mBase = CTX ? membersEnWebBase : membersWebBase;
+      return `<a href=${JSON.stringify(mBase + r.subPath + r.frag)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
     }
     if (r.kind === 'anchor') return `<a href=${JSON.stringify(r.to)}${rest}>${kids()}</a>`;
     if (r.kind === 'missing') {
