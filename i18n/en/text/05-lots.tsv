@@ -84,7 +84,7 @@
 1742d34e	Max HP +20 / Max Stamina +20
 17a9e308	Crest of Dwindled Magick Defense+ x3
 18948c10	<1>Young Maiden's Battle Attire (Plain)</1>
-1903cf49	- Weapons obtained from True Hit: Warding Evil [Melee] are equipment exclusively for Fighter, Shield Sage, Seeker, or Warrior, and equipment for other vocations cannot be obtained. Please be careful when purchasing. In addition, returns, refunds, or exchanges cannot be made even if purchased by mistake.
+1903cf49	- Weapons obtained from True Hit: Warding Evil [Melee] are equipment exclusively for Fighter, Shield Sage, Seeker, or Warrior, and equipment for other vocations cannot be obtained. Please double-check before purchasing. In addition, returns, refunds, or exchanges cannot be made even if purchased by mistake.
 1973dc39	Recovers a portion of the user's health (Effect amount 2000)<1/>Furthermore, clears status ailments "Poison/Skills Stifled/Petrification/Sleep/Stun/Delay/Drenched/Tarred/Burning/Frozen/Shocked/Dark Mist/Physical Attack Down/Physical Defense Down/Magick Attack Down/Magick Defense Down"
 1ab0c337	Rapier of Serpent Wings (Sword)
 1b0e3306	<1>Resist Frozen</1>
@@ -121,7 +121,7 @@
 256c53a9	- Utilizing the Treasure Lot "White Guard Knight's Goodie Bag [Woman]" requires the in-game currency "Golden Gemstones".<1/> It cannot be used with "Silver Tickets".
 25c31ace	Maestro Helm (IR92)
 264c87d5	S-Rank Items (Total 7 types / Obtain rate: 5%)
-2670b366	Target: Main Weapon. High great success rate, and combining during weapon production increases the Mount Crest slot count by 2 (or 3 upon a great success).
+2670b366	Target: Main Weapon. Offers a high Great Success rate: crafting with this increases Mount Crest slots by 2 (or 3 on a Great Success).
 267368cd	Grants Physical Attack Up and Physical Defense Up to the user. <1/> Also restores health (Recovery amount: 600).
 267d8815	Please note that the data for obtainable items, such as performance and raw materials, may be adjusted due to in-game balance updates. Due to the nature of the product, returns and refunds are not accepted in such cases.<1/>Please be aware of this in advance.
 27241091	The "Crimson Guard Sword" is a Treasure Lot where you can obtain various crests and weapons that can be equipped from Level 1, boast performance equivalent to LV72, and come with Beast Slayer / Demon Slayer. <1/> Weapons with Beast Slayer / Demon Slayer grant the effect of increasing damage dealt to monsters of species called "Beasts" like Chimeras, as well as demons like Zuhl.
@@ -139,7 +139,7 @@
 296cf27e	<1>The drop slot increase effect only activates for characters equipped with the target armor. Please note that even if you party up with an equipped character, the effect will not activate unless you yourself are equipped with it.</1>
 29aa2c2a	Required when felling fallen trees. Lower breakage rate than normal.
 2a2a0077	<1>Ogrekin Slayer</1>
-2a44c504	- "Supreme Apprentice Priest Robes [Bloom]" and "Supreme Apprentice Priest Robes [Origin]" are equipment for male Arisen and male pawns, so please be careful when purchasing. Also, even if purchased by mistake, returns, refunds, and exchanges cannot be handled.
+2a44c504	- "Supreme Apprentice Priest Robes [Bloom]" and "Supreme Apprentice Priest Robes [Origin]" are equipment for male Arisen and male pawns, so please double-check before purchasing. Also, even if purchased by mistake, returns, refunds, and exchanges cannot be handled.
 2add92d3	<1>Rank</1>
 2b003789	July 5, 2018 (Thu) After maintenance until August 16 (Thu) Maintenance starts
 2b32bcdf	<1>The effect is activated even when equipped as "Dress Equipment". If equipped as both "Performance Equipment" and "Dress Equipment", each will exert the effect of increasing the number of acquisition slots.<2/> Since the effect is only exerted for 1 slot each for "Performance Equipment" and "Dress Equipment", equipping multiple items will not stack the effects. The increase in acquisition slots is also limited to a maximum of 2 slots.</1>
@@ -212,7 +212,7 @@
 3ef973d9	<1>▼When Obtained</1>
 408348b2	- 2 types of Full-Body Armor for female Arisen and female Pawns<1/> - 4 types of Crests that can be equipped on armor
 40945b69	- "Pure Series" which can be equipped from level 1 and has IR112 performance (Spirit Slayer +10)
-411c27f5	Please note that "Supreme Tomboy Arisen's Clothes (Bloom)", "Supreme Tomboy Arisen's Clothes (Origin)", "Tomboy Arisen's Clothes (Bloom)", and "Tomboy Arisen's Clothes (Origin)" are equipment for female Arisen and female Pawns, so please be careful when purchasing. Also, please note that returns, refunds, and exchanges cannot be accepted even if purchased by mistake.
+411c27f5	Please note that "Supreme Tomboy Arisen's Clothes (Bloom)", "Supreme Tomboy Arisen's Clothes (Origin)", "Tomboy Arisen's Clothes (Bloom)", and "Tomboy Arisen's Clothes (Origin)" are equipment for female Arisen and female Pawns, so please double-check before purchasing. Also, please note that returns, refunds, and exchanges cannot be accepted even if purchased by mistake.
 417bf1f5	"[Female] White Knights Lucky Bag" Contents
 421e37bc	Virtuoso Gloves (IR95)
 421f6259	S Rank: Swimwear Equipment (Unisex) <Alluring Swimwear 2017>
@@ -266,7 +266,7 @@
 4ef4e314	B Rank: Usable Item
 4f668096	Additionally, playing 13 plays will yield "Relief Coin (Vivid Violet) x60".<1/> Collecting "Relief Coins (Vivid Violet)" allows you to exchange them for items such as "Kentonis Series" weapons of your preferred Vocation or "Unappraised Flight Trinkets (Emperor)".<2/> "Relief Coin (Vivid Violet)" can also be obtained by playing the Silver Ticket-exclusive "Wise Dragon's Wisdom".
 4f7c92be	The "True Ancient Folk Warrior's Lucky Bag" is a great Treasure Lot where you are guaranteed to get 1 type of Full-Body Armor for male Arisen and male Pawns, 4 types of Crests, and a convenient Usable set.
-4fb18316	In the 11-play Treasure Lot, you are guaranteed to obtain 1 weapon. The type of weapon obtained is random.<1/> Even if you play 1-play Treasure Lot 11 times with Golden Gemstones, it does not guarantee that you will obtain a weapon. Please be careful.
+4fb18316	In the 11-play Treasure Lot, you are guaranteed to obtain 1 weapon. The type of weapon obtained is random.<1/> Even if you play 1-play Treasure Lot 11 times with Golden Gemstones, it does not guarantee that you will obtain a weapon. Please keep this in mind.
 50268f98	A-Rank Items (Total 6 types / Drop rate: 5%)
 50296d95	Box Treasure Lots are lottery draws with a fixed upper limit on the number of available items.<1/> You can obtain items from the box at random (one type per play), and by challenging it as many times as the acquisition limit, you will eventually obtain all items.
 5044208e	<1>A Grade: Rare crests for enhancing armor</1>
@@ -276,7 +276,7 @@
 50efa9a6	- Acquired items will be sent to your Item Post, so please claim them from your Item Post.
 51195ceb	The Treasure Lot "Wise Young General's Lucky Bag" is a lottery that can be drawn by consuming Golden Gemstones.
 512adb06	"Cursed Insignia Gear" is a Treasure Lot where you can obtain weapons imbued with the Attribute: Dark and Chance Attack, as well as various Mount Crests.<1/> Weapons imbued with the Attribute: Dark can inflict the Status: "Dark Mist" by continuously attacking enemies, making it difficult for enemies afflicted with "Dark Mist" to survey their surroundings.
-5166f17b	<1>In the 11-Consecutive Treasure Lot, you are guaranteed to obtain 1 weapon.</1>The type of weapon obtained is random.<2/> Even if you play 1-play Treasure Lot 11 times with Golden Gemstones or Silver Tickets, it does not guarantee that you will obtain a weapon. Please be careful.
+5166f17b	<1>In the 11-Consecutive Treasure Lot, you are guaranteed to obtain 1 weapon.</1>The type of weapon obtained is random.<2/> Even if you play 1-play Treasure Lot 11 times with Golden Gemstones or Silver Tickets, it does not guarantee that you will obtain a weapon. Please keep this in mind.
 51f14c54	Curse Shooter of Serpent Wings (Magick Bow)
 525c3bb7	In the Treasure Lot True Hit: Warding Evil [Ranged], you can obtain weapons imbued with Fiend Slayer or Freeze accumulation values. <1/> Equipping Warding Evil series weapons allows you to gain an advantage in combat against Zuhl who appears in the Grand Mission The Lost Order. <2/> Furthermore, since Warding Evil series weapons are <3>acquired in fully enhanced condition</3>, you can challenge Zuhl immediately after obtaining them.
 52d0a490	- Recovery items that grant high effects!<1/>- Crests with status ailment effects!
@@ -315,7 +315,7 @@
 5ce5b35c	- In the 11x Consecutive +1 Treasure Lot, the 2 guaranteed weapons may occasionally be the same item due to probability. <1/> Furthermore, the 2 guaranteed weapons and the 1 additionally obtained new weapon may also occasionally be the same item due to probability.
 5d32522b	Restores Stamina. (Effect amount: 1500)
 5e55d427	Get Dominion Points in the 8-player War Missions!
-5f1d7524	- Young Maiden's Battle Attire (Refined) and Young Maiden's Battle Attire (Plain) are equipment for female Arisen and female Pawns, so please be careful when purchasing.<1/>Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
+5f1d7524	- Young Maiden's Battle Attire (Refined) and Young Maiden's Battle Attire (Plain) are equipment for female Arisen and female Pawns, so please double-check before purchasing.<1/>Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
 5f4eeff7	(1 play: 7 Golden Gemstones)<1/>(12 plays: 30 Golden Gemstones)<2/><3>( * This product cannot be played with Silver Tickets. )</3>
 5f610300	Deals damage when thrown. Inflicts the [Burning] status ailment on the target.
 5f6ea825	<1>* This item cannot be played with Silver Tickets.</1>
@@ -345,7 +345,7 @@
 6659fb16	Limit Break Service Ticket x1
 6745d186	Crest of Dwindled Strength+ ×3
 6753b98d	All appearing weapons are already fully enhanced (★4) upon acquisition.
-67953e82	- "Deputy Knight Commander's Armor (Refined)" and "Deputy Knight Commander's Armor (Plain)" are equipment for female Arisen and female Pawns, so please be careful when purchasing. Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
+67953e82	- "Deputy Knight Commander's Armor (Refined)" and "Deputy Knight Commander's Armor (Plain)" are equipment for female Arisen and female Pawns, so please double-check before purchasing. Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
 67c6678b	C-Rank Items (Total 7 types)
 68d02e5f	Play Content
 68f7447a	Magic Attack 7<1/>Inflict Holy Drain 15
@@ -394,7 +394,7 @@
 7864dbcb	The Box Treasure Lot "Charming Swimwear 2018 (Men's)" is a lottery that can be drawn by consuming Golden Gemstones.<1/>You can obtain equipment that can attractively coordinate your character and usable items useful for adventure as prizes.<2/>The swimwear equipment obtainable in the Box Treasure Lot "Charming Swimwear 2018 (Men's)" consists of torso clothing and leg armor for male Arisen and male Pawns.<3/>In addition, it is equippable by all vocations.
 7894806d	What is the "Glaring Blade" Treasure Lot? It's a lottery you can draw by consuming Golden Gemstones.
 78a0bcc6	Slot 9
-79152afb	- "Supreme Apprentice Priest Robes [Bloom]", "Supreme Apprentice Priest Robes [Origin]", "Apprentice Priest Robes [Bloom]", and "Apprentice Priest Robes [Origin]" are equipment for male Arisen and male pawns, so please be careful when purchasing. Also, even if purchased by mistake, returns, refunds, and exchanges cannot be handled.
+79152afb	- "Supreme Apprentice Priest Robes [Bloom]", "Supreme Apprentice Priest Robes [Origin]", "Apprentice Priest Robes [Bloom]", and "Apprentice Priest Robes [Origin]" are equipment for male Arisen and male pawns, so please double-check before purchasing. Also, even if purchased by mistake, returns, refunds, and exchanges cannot be handled.
 793b6ea1	"Supreme Novice Priest (for Men)" is a great-value Treasure Lot where you are guaranteed to obtain 1 type of Full-Body Armor for male Arisen and male Pawns, 4 crests, and various useful usable items.
 79a9ce3d	* The equipment obtainable in each draw is random, so it is not guaranteed that you will receive your desired equipment.
 79e8388a	Heavy Fort of Serpent Wings (Greatshield)
@@ -451,7 +451,7 @@
 8bb73f19	Increases weapon attack power against beasts (wolves, direwolves, etc.) (Large effect)
 8bbe85c5	<1>[Campaign Details]</1>
 8c1a12bd	The "True Ancient Folk Warrior's Lucky Bag" is
-8c645a5f	Please note that "Supreme Tomboy Arisen's Clothes (Bloom)" and "Supreme Tomboy Arisen's Clothes (Origin)" are equipment for female Arisen and female Pawns, so please be careful when purchasing. Also, please note that returns, refunds, and exchanges cannot be accepted even if purchased by mistake.
+8c645a5f	Please note that "Supreme Tomboy Arisen's Clothes (Bloom)" and "Supreme Tomboy Arisen's Clothes (Origin)" are equipment for female Arisen and female Pawns, so please double-check before purchasing. Also, please note that returns, refunds, and exchanges cannot be accepted even if purchased by mistake.
 8c6ad7b8	<1>S Grade: Supreme Series (IR105)</1>
 8c723409	<1>- Crests: 2 slots out of 10 types of crests</1>
 8cde73de	Available at max enhancement (★4)<1/>Large bonus to Max HP and Durability<2/>Resist Frozen +10<3/>Resist Shocked +10
@@ -477,7 +477,7 @@
 92b5e3fd	Swimwear equipment is specialized coordination armor essential for becoming a cheerful summer Arisen.
 92f07d33	- Only during the "Guaranteed 3 Weapons Campaign" period, you can acquire 3 guaranteed weapons of any "S Rank" in the "10-Consecutive +1 Treasure Lot".<1/> Since the weapons obtained are random, you may not necessarily obtain your desired weapon.<2/> During the "Guaranteed 3 Weapons Campaign", 11 draws are performed in the "10-Consecutive +1 Treasure Lot" as follows:<3/> o Draw from all 37 items of S Rank to B Rank x 8 times<4/> o Draw from 9 S-Rank weapons x 2 times<5/> o Draw from campaign benefits weapons x 1 time
 9323d1dc	"Wise Young General's Lucky Bag" Contents
-93970d4f	- "Ancient Folk Warrior's Clothes" and "Ancient Folk Warrior's Clothes (Dazzling)" are equipment for male Arisen and male Pawns, so please be careful when purchasing.<1/> Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
+93970d4f	- "Ancient Folk Warrior's Clothes" and "Ancient Folk Warrior's Clothes (Dazzling)" are equipment for male Arisen and male Pawns, so please double-check before purchasing.<1/> Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
 93a4e18c	(1 play: 30 Golden Gemstones)<1/><2>(*This item cannot be played with Silver Tickets.)</2>
 9440830f	You can acquire diverse equipment, crests to enhance armor, etc., as prizes.<1/> The "White Knights Goodie Bag [Man]" is a Treasure Lot where you can guaranteedly acquire Full-Body Armor of IR112 or higher for male Arisen and male Pawns that is equippable by all vocations, and crests for enhancing armor.<2/> You can acquire "IR115" or "IR112" Full-Body Armor by probability.<3/> Resist Frozen and Resist Shocked performances are granted to the Full-Body Armor of the "White Knights Goodie Bag [Man]", and damage received from target attribute attacks is reduced compared to a state where resistances are not granted.<4/> Note that all appearing armor is at maximum enhancement (★4) status from the moment of acquisition.
 94912fd1	B-Rank Items (Total 16 types / Obtain rate: 88%)
@@ -523,19 +523,19 @@
 9e9a390a	Supreme Wise Young General's Battle Attire (Dark) (IR105)
 9f07022b	"Supreme Tomboy Arisen (Female)" is
 9f12996a	Inflict Physical Def. Down 30
-9f20d880	Even if you play "1 Plays" 13 times with Golden Gemstones, it does not guarantee that weapons will be acquired. Please be careful.<1/> All appearing weapons are at maximum enhancement (★4) status from the moment of acquisition.
+9f20d880	Even if you play "1 Plays" 13 times with Golden Gemstones, it does not guarantee that weapons will be acquired. Please keep this in mind.<1/> All appearing weapons are at maximum enhancement (★4) status from the moment of acquisition.
 9fb10620	Increases weapon attack power against demi-humans (goblins, forest goblins, etc.) (Large effect)
 9fe1c46d	* Using the Treasure Lot "Master's Vestments" requires the in-game currency "Golden Gemstones".<1/> It cannot be used with "Silver Tickets".
 a0af6879	- Only during the Guaranteed 3 Weapons! Campaign period, you are guaranteed to obtain a total of 3 weapons in the 11x Consecutive +1 Treasure Lot: 2 S-Rank weapons and 1 of the 4 S-Rank weapons added starting February 18 (Thu). <1/> Note that since the weapon types obtained are random, you may not necessarily obtain your desired weapon.
 a18d2911	<1>※All featured weapons come at maximum enhancement (★4) from the time of acquisition.</1>
 a1aafd2c	Slot 1
-a1fe1b75	- "Ancient Folk Maiden's Clothes" and "Ancient Folk Maiden's Clothes (Dazzling)" are equipment for female Arisen and female Pawns, so please be careful when purchasing.<1/> Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
+a1fe1b75	- "Ancient Folk Maiden's Clothes" and "Ancient Folk Maiden's Clothes (Dazzling)" are equipment for female Arisen and female Pawns, so please double-check before purchasing.<1/> Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
 a20e7f0a	Condition achievement will be judged at each of the above maintenances.<1/>You will also be eligible for presents even if you achieve conditions across respective maintenances.<2/>Each condition can only be achieved once, so you cannot receive rewards redundantly.
 a27d63cd	A-Rank Items (Total 2 types / Acquisition rate: 5%)
 a30c812b	During the Guaranteed 3 Weapons! Campaign, 12 draws will take place in the 11x Consecutive +1 Treasure Lot as follows:
 a39aea0a	<1>S Grade: Main Weapon</1>
 a39dd476	Adds a "Poison" status ailment effect to weapons (Large effect)
-a4038bd5	- Prodigal Arisen's Clothes (Refined) and Prodigal Arisen's Clothes (Plain) are equipment for male Arisen and male pawns, so please be careful when purchasing.<1/> Also, returns, refunds, and exchanges cannot be accepted even if purchased by mistake.
+a4038bd5	- Prodigal Arisen's Clothes (Refined) and Prodigal Arisen's Clothes (Plain) are equipment for male Arisen and male pawns, so please double-check before purchasing.<1/> Also, returns, refunds, and exchanges cannot be accepted even if purchased by mistake.
 a48c3712	<1>[Campaign Benefits Weapons]</1><2/> Alchemy Shatter (Sword: Strike)<3/> Alchemy Repeller (Shield)<4/> Alchemy Smasher (Greatsword: Strike)<5/> Alchemy Inductor (Rod)
 a4d40b27	S Grade Items "White Knights Series" (Total 2 types: Drop rate: 40%)
 a54d3e06	A-Rank Items "Apprentice Priest Series" (Total 2 types: Drop rate: 50%)
@@ -576,9 +576,9 @@ acabfa00	(1 time: 3 Golden Gemstones or 30 Silver Tickets)<1/>(11 consecutive: 3
 ad176924	In the 10+1 Consecutive Treasure Lot, you are guaranteed to obtain 1 weapon. The type of weapon obtained will be random.<1/> Even if you play the single-play Treasure Lot 11 times with Golden Gemstones or Silver Tickets, weapons are not guaranteed. Please be aware of this.
 ad6d8068	<1>Silver Ticket-exclusive "Pioneer of Azure Storm"</1>
 ae0da231	- Durable gathering items!
-ae292eef	<1>* Please note that playing a 1-play Treasure Lot 11 times with "Golden Gemstones" or "Silver Tickets" does not guarantee acquiring a weapon. Please be careful.</1>
+ae292eef	<1>* Please note that playing a 1-play Treasure Lot 11 times with "Golden Gemstones" or "Silver Tickets" does not guarantee acquiring a weapon. Please keep this in mind.</1>
 ae82598e	What is Swimwear Equipment?
-aeb0d1a8	Target: Head Armor, Torso Armor, Arm Armor, Leg Armor. High great success rate, and combining during armor production increases the Mount Crest slot count by 2 (or 3 upon a great success).
+aeb0d1a8	Target: Head Armor, Torso Armor, Arm Armor, Leg Armor. Offers a high Great Success rate: crafting with this increases Mount Crest slots by 2 (or 3 on a Great Success).
 b046e007	Lv. 85 Male Only
 b062ebf2	- All weapons and armor appearing are at maximum enhancement (star 4) status from the time of acquisition.
 b06e4b77	(1 Play: 1 Golden Gemstone)<1/>(11 Plays: 10 Golden Gemstones)
@@ -598,12 +598,12 @@ b2ca359e	Supreme White Knights Female Armor (Bloom) (IR115)
 b328218d	- Full-Body Armor: 1 type random from the following
 b35529f2	Grants [Max Health Up] to the user
 b3e27e35	Force Stock Value
-b441f2af	Target: Head Armor, Torso Armor, Arm Armor, Leg Armor.<1/> High great success rate, and combining during armor production increases the Mount Crest slot count by 2 (or 3 upon a great success).
+b441f2af	Target: Head Armor, Torso Armor, Arm Armor, Leg Armor.<1/> Offers a high Great Success rate: crafting with this increases Mount Crest slots by 2 (or 3 on a Great Success).
 b456c64c	White Knights Female Armor (Bloom) (IR112)
 b4b98a18	This is transparent equipment displayed as if "nothing is equipped" on the equipped slot.<1/> Equipping it as dress equipment allows for even freer coordination.
 b4cbed16	Restores health. (Effect amount: 3000)
 b5b9de49	- "Fedelta Series" which can be equipped from level 1 and has IR115 performance (Spirit Slayer +40)
-b5d11322	- Weapons obtained from True Hit: Warding Evil [Ranged] are equipment exclusively for Hunter, Priest, Sorcerer, or Element Archer, and equipment for other vocations cannot be obtained. Please be careful when purchasing. In addition, returns, refunds, or exchanges cannot be made even if purchased by mistake.
+b5d11322	- Weapons obtained from True Hit: Warding Evil [Ranged] are equipment exclusively for Hunter, Priest, Sorcerer, or Element Archer, and equipment for other vocations cannot be obtained. Please double-check before purchasing. In addition, returns, refunds, or exchanges cannot be made even if purchased by mistake.
 b5d78f54	* Rewards will arrive via in-game mail when conditions are met.
 b5ec2d4a	- Purchasing a Treasure Lot multiple times may result in obtaining duplicate in-game items you have already acquired.
 b6785396	"Vanguard Series" equippable from Level 1 with performance equivalent to IR83
@@ -692,7 +692,7 @@ cd05204f	- Equippable from Level 1! Fire Resist 100! Performance equivalent to L
 ce2f0326	Slot 7
 ce6109e4	Restores Health Points. (Effect amount: 2000)
 ce74208a	If you purchase a Treasure Lot multiple times, you may reacquire in-game items that you have already obtained.<1/> Also, in "12 Plays", you may acquire the same in-game item multiple times.
-ced47a25	Target: Main Weapon.<1/> High great success rate, and combining during weapon production increases the Mount Crest slot count by 2 (or 3 upon a great success).
+ced47a25	Target: Main Weapon.<1/> Offers a high Great Success rate: crafting with this increases Mount Crest slots by 2 (or 3 on a Great Success).
 cf5ae9e6	- If you purchase Treasure Lots multiple times, you may re-acquire in-game items identical to ones you have already obtained.<1/> Also, in "11 Plays", you may acquire identical in-game items multiple times.
 d0252c8d	<1>* Since Circle of Dragon Veins features weapons that follow the weapon designs of the previous Dragon s Dogma series, images feature the dragon symbolizing it. <2/> Please note that the dragon appearing in the images does not currently appear in Dragon s Dogma Online.</1>
 d045fc5d	Equippable from Level 1! Modern Arisen fashion to spend the hot season coolly!<1/>Torso Clothing: "Drenched" Resist 100!<2/>Leg Clothing: "Tarred" Resist 100!
@@ -801,7 +801,7 @@ eb4f3f15	(13 Plays: 30 Golden Gemstones)
 ebd67285	S-Rank Items (Total 13 types / Obtain rate: 10%)
 ec65b869	- 1 type of Full-Body Armor for male Arisen and male Pawns<1/> - 4 types of Crests that can be attached to armor<2/> - Plus various Consumable sets
 ecc56d6a	<1>S-Grade: White Knights Series (IR112)</1>
-ecda10ad	- "Knight Commander's Armor (Refined)" and "Knight Commander's Armor (Plain)" are equipment for male Arisen and male Pawns, so please be careful when purchasing. Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
+ecda10ad	- "Knight Commander's Armor (Refined)" and "Knight Commander's Armor (Plain)" are equipment for male Arisen and male Pawns, so please double-check before purchasing. Also, even if purchased by mistake, returns, refunds, and exchanges cannot be accepted.
 ecebcd9b	- The armor obtainable in this Box Treasure Lot ("Midsummer Glamorous Bikini [○]", "Midsummer Glamorous Pants [○]", "Intangible __") is equipment that cannot be enhanced.
 ed0c31bc	<1>- Full-Body Armor (for men): 1 type random from the following</1>
 ed3ec005	Slots 5 and 6
