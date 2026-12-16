@@ -99,6 +99,33 @@ workflow dispatch.
 `ddon-s2-server`'s `[web] shop` serves `build-server/ingame/` under `/web/shop/` (mapping
 client shop URL types via `mapping.json` and linking manual references to `/web/manual/nojs/`).
 
+Run `npm run build:server` and use the following values in the existing sections
+of the server's active `data/entry.toml`. Copy `build-server/ingame/banner.html`
+to that data directory's `web/banner.html` after building. Its images and CSS
+load from the mounted shop. The example uses an unused local URL ID of 100.
+
+```toml
+[web]
+shop = "D:/ddon-shop/build-server/ingame"
+
+[web.pages]
+100 = "banner.html"
+
+[online_shop.display_types.1]
+name = "Online Shop"
+in_game_url_id = 100
+```
+
+Restart and log in again. The category opens a 134 × 520 strip. Selecting
+Buy Golden Gemstones opens the 480 × 500 overview (type 2). The game menu
+uses the separate horizontal `event-banner.html` (type 17). Both banners are
+local designs using recovered course art. The native item list depends on
+server data. These pages do not populate it or perform purchases.
+
+The server build includes English pages under `/web/shop/en/`. Run
+`npm run port` after a server build to return the tracked static copies to
+their public site URLs. This leaves `build-server` intact.
+
 ## Licence
 
 The shop pages, text, and game textures are Capcom's (© CAPCOM CO., LTD.), kept here for

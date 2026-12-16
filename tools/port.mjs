@@ -484,7 +484,7 @@ function htmlIngame(n, fromRel, override) {
     if (r.kind === 'manual') {
       const mBase = CTX ? manualEnIngameBase : manualIngameBase;
       const targetUrl = mBase.endsWith('/nojs/') || mBase.endsWith('/nojs-en/')
-        ? mBase + (r.slug ? `${r.slug}/index.html` : 'index.html') + r.frag
+        ? mBase + (r.slug ? `${r.slug}.html` : 'index.html') + r.frag
         : mBase + r.slug + r.frag;
       return `<a href="${targetUrl}"${at(['href', 'target'])}>${kids()}</a>`;
     }
@@ -800,12 +800,9 @@ const ingameCssRaw = [
   'ul, ol { margin: 0 0 8px 18px; padding: 0; }',
   'hr { border: 0; height: 1px; background: #464444; margin: 12px 0; }',
   '.consoleHide { display: none; }',
-  '.shopIngameBody { width: 450px; margin: 0 auto; padding: 12px 10px 20px; }',
-  '.shopAttentionBody { width: 450px; margin: 0 auto; padding: 12px 10px 20px; }',
   rewriteCssUrls(partsSubset, '/common/css/parts.css', `${ingameAssetBase}img/`, copyIngameImage),
   rewriteCssUrls(shopLayoutRaw, '/shop/css/shop.layout.css', `${ingameAssetBase}img/`, copyIngameImage),
-  '._parts_informationArticle img { max-width: 450px; }',
-  '#shopIngame ._parts_informationArticle img { max-width: 450px; }',
+  fs.readFileSync(path.join(root, 'tools', 'ingame.css'), 'utf8'),
 ].join('\n');
 fs.writeFileSync(path.join(ingameDir, 'ingame.css'), ingameCssRaw);
 
@@ -891,17 +888,26 @@ function renderIngameSet(locale) {
     }));
     fs.writeFileSync(path.join(outRoot, 'cog.html'), renderIngamePage(locale, cogTitle, `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopIngameBody">${cogHtml}</div></div></div>`));
 
-    const lotIcon = resolveArchiveAsset('/shop/img/payment/icon_lot.png', 'index.html');
-    if (lotIcon && !lotIcon.missing) copyIngameImage(lotIcon);
     const { bannerTitle } = withCtx('_labels', () => ({ bannerTitle: trStr('カテゴリ') }));
-    const bannerBody = `<div style="width:130px;padding:8px 2px;text-align:center;">${lotIcon && !lotIcon.missing ? `<img src="${ingameAssetBase}img/${lotIcon.rel}" width="64" height="64" alt=""><br>` : ''}<strong style="color:#a39a72;font-size:12px;">Online Shop</strong></div>`;
+    const courses = [
+      [1, 'Adventure Pass', '冒険パスポート'],
+      [2, 'Reward Support', '報酬サポート'],
+      [3, 'Growth Support', '成長サポート'],
+    ];
+    const cards = courses.map(([id, en, ja]) => {
+      const icon = resolveArchiveAsset(`/shop/img/payment/icon_course${id}.png`, 'index.html');
+      copyIngameImage(icon);
+      return `<a href="${pageBase}course/${id}/index.html"><img src="${ingameAssetBase}img/${icon.rel}" width="78" height="78" alt=""><br>${isEn ? en : ja}</a>`;
+    });
+    const bannerBody = `<div class="campaign"><strong>Online Shop</strong>${cards.join('')}</div>`;
     fs.writeFileSync(path.join(outRoot, 'banner.html'), renderIngamePage(locale, bannerTitle, bannerBody));
 
     const { eventTitle, eventLead } = withCtx('_labels', () => ({
       eventTitle: trStr('イベント情報'),
       eventLead: trStr('レスタニアへようこそ'),
     }));
-    const eventBody = `<div style="padding:12px;text-align:center;"><h2 style="color:#a39a72;font-size:16px;margin:0 0 6px;">Dragon's Dogma Online</h2><p style="margin:0;color:#dad7d7;font-size:13px;">${escHtml(eventLead)}</p></div>`;
+    const eventBody = `<div class="event"><a href="${pageBase}course/1/index.html"><img src="${ingameAssetBase}img/shop/payment/icon_course1.png" width="80" height="80" alt="">
+      <strong>${isEn ? 'Adventure Pass' : '冒険パスポート'}</strong><br>${escHtml(eventLead)}</a></div>`;
     fs.writeFileSync(path.join(outRoot, 'event-banner.html'), renderIngamePage(locale, eventTitle, eventBody));
   }
   return missingCount;
@@ -910,6 +916,10 @@ function renderIngameSet(locale) {
 renderIngameSet('ja');
 // Extract any remaining English segments from ingame/ pages, and write ingame-en/ if complete.
 const ingameMissing = renderIngameSet('en');
+if (isServerBuild && !ingameMissing) {
+  // The download role mounts only ingame/. English pages share its CSS and images.
+  fs.cpSync(ingameEnDir, path.join(ingameDir, 'en'), { recursive: true });
+}
 if (ingameMissing > 0) {
   fs.rmSync(ingameEnDir, { recursive: true, force: true });
 }

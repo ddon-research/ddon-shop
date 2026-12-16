@@ -1,0 +1,19 @@
+/* NetFront has no dependable media queries. Keep 450px button art inside the
+   480px detail pane, allowing space for the scrollbar and body padding. */
+body { word-wrap:break-word; }
+#shopIngame .shopIngameBody, #shopIngame .shopAttentionBody {
+  width:auto; max-width:450px; margin:0 auto; padding:10px 8px;
+}
+#shopIngame ._parts_informationArticle .informationBody,
+#shopIngame ._parts_informationArticle .informationTitleInr {
+  width:auto; margin:0; padding:0; text-align:left;
+}
+#shopIngame ._parts_informationArticle img { max-width:100%; height:auto; }
+#shopIngame #shopPcBody ._parts_ui_noteBox p { color:#fff; }
+#shopIngame .itemheader .itemheaderInr { padding-left:90px; min-height:82px; }
+#shopIngame .itemheader .noimage { padding-left:0; min-height:0; }
+.campaign { text-align:center; color:#f9dd92; padding-top:10px; }
+.campaign a { display:block; margin:8px 4px; padding:10px 0; background:#282317; color:#fff1b7; border:1px solid #8d7747; font-size:12px; }
+.event a { display:block; padding:14px; background:#292317; border:2px solid #b99b61; color:#fff; line-height:2; min-height:82px; }
+.event img { float:left; margin-right:14px; }
+.event strong { color:#ffdf91; font-size:20px; }
