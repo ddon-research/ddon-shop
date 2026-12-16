@@ -1,7 +1,12 @@
 import ComponentTypes from '@theme-original/NavbarItem/ComponentTypes';
+import React from 'react';
 import ShopDropdown from '@site/src/theme/NavbarItem/ShopDropdown';
+import CrossSiteDropdown from '@site/src/theme/NavbarItem/CrossSiteDropdown';
 
 export default {
   ...ComponentTypes,
+  'custom-membersDropdown': (props) => <CrossSiteDropdown site="members" {...props} />,
+  'custom-manualPlatformDropdown': (props) => <CrossSiteDropdown site="manual" {...props} />,
   'custom-shopDropdown': ShopDropdown,
+  'custom-startingDropdown': (props) => <CrossSiteDropdown site="starting" {...props} />,
 };

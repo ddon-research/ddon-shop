@@ -8,6 +8,7 @@ const baseUrl = process.env.DDON_SHOP_BASE_URL || '/ddon-shop/';
 const english = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
 const membersHref = 'https://ddon-research.github.io/ddon-members/' + (english ? 'en/' : '');
 const manualHref = (baseUrl === '/web/shop/' ? '/web/manual/' : 'https://ddon-research.github.io/ddon-manual/') + (english ? 'en/' : '');
+const startingHref = 'https://ddon-research.github.io/ddon-starting/' + (english ? 'en/' : '');
 const ingameHref = baseUrl + (english ? 'ingame-en/' : 'ingame/');
 const tab = (ja, en) => `<span class="gnavi-tab">${english ? en : ja}</span>`;
 
@@ -55,9 +56,9 @@ const config = {
           tagName: 'script',
           attributes: { type: 'text/javascript' },
           innerHTML:
-            "(function(){try{if(localStorage.getItem('ddon-shop-locale')==='ja')return;var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var i=0;i<ls.length;i++){if(/^ja\\b/i.test(ls[i]||''))return;}var b=" +
+            "(function(){try{var p=localStorage.getItem('ddon-locale');if(p==='ja')return;if(p!=='en'){var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(/^ja\\b/i.test(l))return;}var b=" +
             JSON.stringify(baseUrl) +
-            ",p=location.pathname;if(p===b.slice(0,-1))p=b;if(p.indexOf(b)!==0)return;var r=p.slice(b.length);if(r==='en'||r.indexOf('en/')===0||r==='ingame'||r.indexOf('ingame/')===0||r==='ingame-en'||r.indexOf('ingame-en/')===0)return;location.replace(b+'en/'+r+location.search+location.hash);}catch(e){}})();",
+            ",q=location.pathname;if(q===b.slice(0,-1))q=b;if(q.indexOf(b)!==0)return;var r=q.slice(b.length);if(r==='en'||r.indexOf('en/')===0||r==='ingame'||r.indexOf('ingame/')===0||r==='ingame-en'||r.indexOf('ingame-en/')===0)return;location.replace(b+'en/'+r+location.search+location.hash);}catch(e){}})();",
         },
       ],
   themeConfig:
@@ -66,10 +67,11 @@ const config = {
       colorMode: { defaultMode: 'light', disableSwitch: true, respectPrefersColorScheme: false },
       navbar: {
         items: [
-          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + membersHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Members Site' : 'メンバーサイト') + '</a>' },
+          { type: 'custom-membersDropdown', href: membersHref, label: english ? 'Members Site' : 'メンバーサイト', position: 'left', className: 'gnavi-tab' },
           { type: 'html', position: 'left', value: tab('レスタニアニュース', 'Lestania News') },
-          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + manualHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Play Manual' : 'プレイマニュアル') + '</a>' },
+          { type: 'custom-manualPlatformDropdown', href: manualHref, label: english ? 'Play Manual' : 'プレイマニュアル', position: 'left', className: 'gnavi-tab' },
           { type: 'custom-shopDropdown', to: '/', label: english ? 'Shop & Goods' : 'ショップ＆グッズ', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
+          { type: 'custom-startingDropdown', href: startingHref, label: english ? 'Starting Guide' : 'ゲームの始め方', position: 'left', className: 'gnavi-tab' },
           { type: 'localeDropdown', position: 'right', className: 'gnavi-tab gnavi-simple' },
           { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + ingameHref + '" target="_self">' + (english ? 'In-game' : 'インゲーム版') + '</a>' },
         ],
