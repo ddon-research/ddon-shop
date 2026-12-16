@@ -314,3 +314,6 @@ User-approved promotional/earlier-edition candidates saved to `shop/img/payment/
 | `shop/img/payment/image_lot75_02.jpg` | 512x224 | 77945 | `4fa71d9911dd` | `4gamer-ddon.7z` | #05 (https://www.4gamer.net/games/289/G028968/20181011048/TN/004.jpg) |
 | `shop/img/payment/image_lot76_01.jpg` | 512x156 | 48365 | `3089b32bd40f` | `4gamer-ddon.7z` | #04 (https://www.4gamer.net/games/289/G028968/20181011048/TN/006.jpg) |
 | `shop/img/payment/image_lot76_02.jpg` | 512x224 | 71534 | `b2b99c41e073` | `4gamer-ddon.7z` | #06 (https://www.4gamer.net/games/289/G028968/20181011048/TN/005.jpg) |
+| `sp_ingame/campaign/bnr/lotto/lot_icon_161215_00.jpg` | 128x128 | 13110 | `c3a5d68426dd` | `wikidot.7z` | Index icon `lot44.jpg`: http://ddon.wdfiles.com/local--files/treasurelots:home/lot44.jpg |
+| `sp_ingame/campaign/bnr/lotto/lot_icon_161222_00.jpg` | 128x128 | 13681 | `4b964718f39e` | `wikidot.7z` | Index icon `lot45.jpg`: http://ddon.wdfiles.com/local--files/treasurelots:home/lot45.jpg |
+| `sp_ingame/campaign/bnr/lotto/lot_icon_161222_01.jpg` | 128x128 | 12818 | `75400353ec78` | `wikidot.7z` | Index icon `lot46.jpg`: http://ddon.wdfiles.com/local--files/treasurelots:home/lot46.jpg |

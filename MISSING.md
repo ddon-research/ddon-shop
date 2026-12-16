@@ -2,7 +2,7 @@
 
 Written by `npm run port` (`tools/port.mjs`); the archive never captured these assets or pages on Wayback Machine (`members.dd-on.jp` cut-off `2019-12-20`). In `static/ingame/`, missing images and scripts are omitted so NetFront 3.5 never stalls.
 
-## Missing images / assets (36)
+## Missing images / assets (33)
 
 | target | referenced by |
 | --- | --- |
@@ -38,9 +38,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/shop/img/payment/image_retry.jpg` | payment/stone/retry/index.html |
 | `/shop/img/payment/image_specialBoardQuest.jpg` | payment/other/4/index.html |
 | `/shop/img/payment/image_war.jpg` | payment/other/3/index.html |
-| `/sp_ingame/campaign/bnr/lotto/lot_icon_161215_00.jpg` | payment/lot/44/index.html |
-| `/sp_ingame/campaign/bnr/lotto/lot_icon_161222_00.jpg` | payment/lot/45/index.html |
-| `/sp_ingame/campaign/bnr/lotto/lot_icon_161222_01.jpg` | payment/lot/46/index.html |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_170817_01.jpg` | payment/lot/55/index.html |
 
 ## Missing pages (15)
