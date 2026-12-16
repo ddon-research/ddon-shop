@@ -1,0 +1,91 @@
+# ddon-shop
+
+The Shop & Goods section of Dragon's Dogma Online's members site (ドラゴンズドグマ オンライン
+ショップ＆グッズ), kept for preservation.
+
+## The source: `archive/`
+
+`archive/` holds the archived Shop & Goods pages and assets exactly as captured from the Wayback
+Machine (`members.dd-on.jp` up to `2019-12-20`), unchanged:
+
+- `archive/shop/`: 109 archived HTML pages — 80 web pages under `payment/` (`stone/`, `passport/`,
+  `course/`, `lot/`, `battle/`, `pawn/`, `characters/`, `voice/`, `item/`, `reset/`, `goods/`,
+  `other/`) and 29 NetFront in-game pages under `ingame/`, plus `shop/css/` and `shop/img/`;
+- `archive/common/`: the members site's shared stylesheets, frame assets (backdrop, global
+  navigation, borders, icons, item background tiles), and `notes.js` notice fragment;
+- `archive/search/` and `archive/sp_ingame/`: supporting search and in-game banner images named
+  by the stylesheets;
+- `archive/SOURCES.tsv`: each archived file's original URL and Wayback Machine capture timestamp.
+
+## Client-recovered assets: `recovered/`
+
+Wayback never captured most weapon/armor lot item icons or three item background tiles.
+`tools/extract-client-items.mjs` recovers them from official Dragon's Dogma Online Season 3.4 PC
+client archives (`DDON_03040008/nativePC`) using `ddon-client-explorer`, leaving `archive/`
+untouched:
+
+- `recovered/shop/img/payment/`: 227 weapon, armor, and service-voucher icons extracted from
+  `rom/ui/00_common/Item/ii*.arc` (`base.arc` `itemlist.ipa` + `ui/gui_cmn.arc` `item_name.gmd`);
+- `recovered/common/img/item/bg/{83,84,85}.png`: three 64×64 item rarity background tiles
+  composited from `archive/common/img/item/bg/{80,82}.png` and `ui/gui_cmn.arc`
+  (`icon_item_ID.tex`);
+- `recovered/SOURCES.md`: exact archive and texture provenance for every recovered asset.
+
+`tools/port.mjs` reads `archive/` first and falls back to `recovered/`.
+
+## The port: a Docusaurus site
+
+Everything outside `archive/` and `recovered/` is the port, generated from `archive/` by
+`tools/port.mjs`:
+
+- `docs/`: one MDX page per `payment/*` page (80) plus `index.mdx` mirroring `payment/stone/top`,
+  with archived inline `notes.js` notices and `setIotList`/`setArmorList` lot tables expanded
+  (`tools/lot-script.mjs`);
+- `sidebars.generated.json`: the original left menu, Goods and Treasure's Lot history sections,
+  and links to the 29 standalone in-game pages under `インゲーム詳細ページ`;
+- `static/img/`: local images referenced by the web pages and `shop.generated.css`;
+- `src/css/shop.generated.css` and `src/css/custom.css`: the original members site frame, 2-level
+  shop navigation dropdown (`src/theme/NavbarItem/ShopDropdown.js`), breadcrumb bar, item status
+  tables, rank badges, and tab buttons;
+- `src/theme/DocItem/Layout/`: panel framing, PREV/NEXT pager, Wayback capture links
+  (`src/data/dates.generated.json`), Mandragora scroll-to-top button (`PageTopButton`), and
+  interactive `#lotTab` (`▼取得時` / `▼最終強化時`) stat toggling;
+- `static/search-index.json` and `src/components/SearchBox.js`: left-menu keyword search over
+  ported web pages;
+- `static/ingame/`: standalone chromeless NetFront 3.5 HTML 4.01 copies of all 29 `ingame/*`
+  detail pages plus endpoint pages for the game client (`index.html`, `confirm.html`, `dialog.html`,
+  `charge.html`, `cog.html`, `banner.html`, `event-banner.html`, `mapping.json`), linked from
+  `"インゲーム版"` and `"インゲーム詳細ページ"` with missing images omitted cleanly;
+- `MISSING.md`: promotional banners, lot thumbnails, divider GIFs, and external `/info/detail/*`
+  pages that Wayback never captured.
+
+```sh
+npm ci
+npm run extract:items # optional: regenerate recovered/ from Season 3.4 PC client + ddon-client-explorer
+npm run port          # archive/ (+ recovered/) -> docs/, static/img, static/ingame, MISSING.md
+npm run build         # build/ for GitHub Pages, then check-external and check-text
+npm run build:server  # build-server/ with baseUrl /web/shop/ for ddon-s2-server
+npm run start         # local preview
+```
+
+`npm run build` fails if the built site makes any external request outside itself
+(`tools/check-external.mjs`) or if any of the 109 ported pages diverges from its archived
+Japanese text (`tools/check-text.mjs`).
+
+## Deploy
+
+GitHub Pages serves the site at <https://ddon-research.github.io/ddon-shop/> (`baseUrl`
+`/ddon-shop/`). [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and verifies
+`build/` (`npm run build`) and deploys it via GitHub Actions on every push to `main` or manual
+workflow dispatch.
+
+## The game server
+
+`ddon-s2-server`'s `[web] shop` serves `build-server/ingame/` under `/web/shop/` (mapping
+client shop URL types via `mapping.json` and linking manual references to `/web/manual/nojs/`).
+
+## Licence
+
+The shop pages, text, and game textures are Capcom's (© CAPCOM CO., LTD.), kept here for
+preservation. The site's own code (everything outside `archive/` and `recovered/`, and the port's
+components and scripts) is MIT ([`LICENSE`](LICENSE)).
