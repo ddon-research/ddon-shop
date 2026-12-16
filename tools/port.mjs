@@ -654,7 +654,9 @@ if (extraPayment.length) {
 const ingameDocs = [...allDocIds].filter((id) => id.startsWith('ingame/')).sort().map((id) => ({
   type: 'link',
   label: titles[id],
-  href: 'pathname://' + webBaseUrl + 'ingame/' + id.slice('ingame/'.length) + '/',
+  href: 'pathname://#',
+  autoAddBaseUrl: false,
+  customProps: { ingameSubPath: id.slice('ingame/'.length) },
 }));
 if (ingameDocs.length) {
   sidebar.push({ type: 'category', label: 'インゲーム詳細ページ', collapsible: true, collapsed: true, className: 'section', items: ingameDocs });

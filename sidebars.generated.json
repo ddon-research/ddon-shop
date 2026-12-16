@@ -534,147 +534,263 @@
         {
           "type": "link",
           "label": "ジョブエンブレム",
-          "href": "pathname:///ddon-shop/ingame/battle/1/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "battle/1"
+          }
         },
         {
           "type": "link",
           "label": "リミット解除 / 極限合成",
-          "href": "pathname:///ddon-shop/ingame/battle/2/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "battle/2"
+          }
         },
         {
           "type": "link",
           "label": "武具の資源分解 残り回数リセット",
-          "href": "pathname:///ddon-shop/ingame/battle/3/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "battle/3"
+          }
         },
         {
           "type": "link",
           "label": "美容院/転生",
-          "href": "pathname:///ddon-shop/ingame/characters/1/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "characters/1"
+          }
         },
         {
           "type": "link",
           "label": "定型文ショートカット枠追加",
-          "href": "pathname:///ddon-shop/ingame/characters/2/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "characters/2"
+          }
         },
         {
           "type": "link",
           "label": "ボイス定型文セット",
-          "href": "pathname:///ddon-shop/ingame/characters/3/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "characters/3"
+          }
         },
         {
           "type": "link",
           "label": "冒険パスポート",
-          "href": "pathname:///ddon-shop/ingame/course/1/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "course/1"
+          }
         },
         {
           "type": "link",
           "label": "報酬サポートコース",
-          "href": "pathname:///ddon-shop/ingame/course/2/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "course/2"
+          }
         },
         {
           "type": "link",
           "label": "成長サポートコース",
-          "href": "pathname:///ddon-shop/ingame/course/3/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "course/3"
+          }
         },
         {
           "type": "link",
           "label": "安心アシストコース",
-          "href": "pathname:///ddon-shop/ingame/course/4/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "course/4"
+          }
         },
         {
           "type": "link",
           "label": "格納チェストパスポート1～3",
-          "href": "pathname:///ddon-shop/ingame/course/9/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "course/9"
+          }
         },
         {
           "type": "link",
           "label": "新人覚者応援コース",
-          "href": "pathname:///ddon-shop/ingame/course/beginner/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "course/beginner"
+          }
         },
         {
           "type": "link",
           "label": "【新人覚者へ】ファビオからのプレゼント",
-          "href": "pathname:///ddon-shop/ingame/course/fabio_present/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "course/fabio_present"
+          }
         },
         {
           "type": "link",
           "label": "冒険+格納チェストパスポート1",
-          "href": "pathname:///ddon-shop/ingame/course/set1/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "course/set1"
+          }
         },
         {
           "type": "link",
           "label": "装備品/消耗品",
-          "href": "pathname:///ddon-shop/ingame/item/1/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "item/1"
+          }
         },
         {
           "type": "link",
           "label": "トレジャーズロット",
-          "href": "pathname:///ddon-shop/ingame/lot/top/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "lot/top"
+          }
         },
         {
           "type": "link",
           "label": "ボードクエスト一括クリア",
-          "href": "pathname:///ddon-shop/ingame/other/0/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "other/0"
+          }
         },
         {
           "type": "link",
           "label": "ポーン遠征隊",
-          "href": "pathname:///ddon-shop/ingame/other/1/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "other/1"
+          }
         },
         {
           "type": "link",
           "label": "Lv.100になる宝珠",
-          "href": "pathname:///ddon-shop/ingame/other/10/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "other/10"
+          }
         },
         {
           "type": "link",
           "label": "マンドラゴラ即時育成",
-          "href": "pathname:///ddon-shop/ingame/other/2/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "other/2"
+          }
         },
         {
           "type": "link",
           "label": "DP倍加抽選",
-          "href": "pathname:///ddon-shop/ingame/other/3/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "other/3"
+          }
         },
         {
           "type": "link",
           "label": "スペシャルクエストボード",
-          "href": "pathname:///ddon-shop/ingame/other/4/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "other/4"
+          }
         },
         {
           "type": "link",
           "label": "ジョブ修練全解放",
-          "href": "pathname:///ddon-shop/ingame/other/7/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "other/7"
+          }
         },
         {
           "type": "link",
           "label": "黒呪の迷宮",
-          "href": "pathname:///ddon-shop/ingame/other/8/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "other/8"
+          }
         },
         {
           "type": "link",
           "label": "Lv.100＆ジョブ修練セット",
-          "href": "pathname:///ddon-shop/ingame/other/9/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "other/9"
+          }
         },
         {
           "type": "link",
           "label": "クラフトマスターポーン",
-          "href": "pathname:///ddon-shop/ingame/pawn/top/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "pawn/top"
+          }
         },
         {
           "type": "link",
           "label": "クラフトスキルリセット",
-          "href": "pathname:///ddon-shop/ingame/reset/2/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "reset/2"
+          }
         },
         {
           "type": "link",
           "label": "復活",
-          "href": "pathname:///ddon-shop/ingame/stone/retry/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "stone/retry"
+          }
         },
         {
           "type": "link",
           "label": "ポーンボイス",
-          "href": "pathname:///ddon-shop/ingame/voice/top/"
+          "href": "pathname://#",
+          "autoAddBaseUrl": false,
+          "customProps": {
+            "ingameSubPath": "voice/top"
+          }
         }
       ]
     }
