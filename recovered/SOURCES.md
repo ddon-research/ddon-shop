@@ -301,7 +301,7 @@ User-approved promotional/earlier-edition candidates saved to `shop/img/payment/
 | `shop/img/payment/image_lot54_01.jpg` | 640x280 | 72896 | `5906dd4fcad4` | `wikidot.7z` | Earlier edition lot25 banner: http://ddon.wdfiles.com/local--files/treasurelots:lot25/image_lot25_01.jpg |
 | `shop/img/payment/image_lot54_02.jpg` | 640x580 | 62038 | `638c35a66f57` | `wikidot.7z` | Earlier edition lot25 showcase: http://ddon.wdfiles.com/local--files/treasurelots:lot25/image_lot25_02.jpg |
 | `shop/img/payment/image_lot61_02.jpg` | 496x406 | 39691 | `e2da4591a5d7` | `mystrikingly-ddon.7z` | #05 converted WebP->JPG (https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/1173478/picture568_c4j0bs.jpg) |
-| `shop/img/payment/image_lot62_01.jpg` | 396x118 | 30118 | `9191d2a99ce0` | `mystrikingly-ddon.7z` | #06 converted WebP->JPG (https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/1173478/picture531_xxckk8.jpg) |
+| `shop/img/payment/image_lot62_01.jpg` | 600x263 | 109338 | `a84005a04266` | `kagesato` | Upgraded single-lot official banner (`eid=1179`, 2018-02-08: https://blog-imgs-118.fc2.com/k/a/g/kagesato/201802081811112ac.jpg, replacing 396x118 two-lot WebP crop) |
 | `shop/img/payment/image_lot63.jpg` | 80x80 | 6070 | `5774eb419509` | `wikidot.7z` | Earlier edition lot23 icon: http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot23.png |
 | `shop/img/payment/image_lot63_01.jpg` | 640x280 | 128214 | `e65e0ef3af16` | `wikidot.7z` | Earlier edition lot23 banner: http://ddon.wdfiles.com/local--files/treasurelots:lot23/image_lot23_01.jpg |
 | `shop/img/payment/image_lot63_01_campaign.jpg` | 640x280 | 128214 | `e65e0ef3af16` | `wikidot.7z` | Earlier edition lot23 banner (campaign): http://ddon.wdfiles.com/local--files/treasurelots:lot23/image_lot23_01.jpg |
@@ -345,3 +345,17 @@ User-approved promotional/earlier-edition candidates saved to `shop/img/payment/
 | `shop/img/payment/image_lot69_02.jpg` | 600x263 | 103951 | `ce93a1ce617c` | `ddon-web-archive` | Official Capcom banner (`info/u/image/2232_2.jpg`): info/detail/2/2232 banner for lot/69 |
 | `shop/img/payment/image_lot78_01.jpg` | 600x360 | 50995 | `c27546b86cb4` | `ddon-web-archive` | Official Capcom banner (`info/u/image/2505_2.jpg`): info/detail/2/2505 banner for lot/78 |
 | `shop/img/payment/image_lot79_01.jpg` | 600x360 | 50995 | `c27546b86cb4` | `ddon-web-archive` | Official Capcom banner (`info/u/image/2505_2.jpg`): info/detail/2/2505 banner for lot/79 |
+
+
+## Recovered Exact Official Shop Images from `kagesato.blog.fc2.com`
+
+Exact-edition official Capcom banners, showcases, and promo images verified by title, context, and pixel dimensions from `kagesato.blog.fc2.com` (`blog-imgs-*.fc2.com`): **6**
+
+| Shop Path | Dimensions | Bytes | SHA-256 (prefix) | Source Archive | Source URL / Notes |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| `shop/img/payment/image_lot6.jpg` | 640x280 | 99503 | `a4d65e699fcc` | `kagesato` | http://blog-imgs-86.fc2.com/k/a/g/kagesato/20160105023737ab8.jpg (`blog-entry-395`, 2016-01-06: exact `lot/6` hero banner) |
+| `shop/img/payment/image_lot6_02.jpg` | 640x560 | 153596 | `586a7d0ee8db` | `kagesato` | http://blog-imgs-86.fc2.com/k/a/g/kagesato/20160105023736d63.jpg (`blog-entry-395`, 2016-01-06: exact `lot/6` armor showcase) |
+| `shop/img/payment/image_lot7.jpg` | 640x280 | 97307 | `b787efd32795` | `kagesato` | http://blog-imgs-86.fc2.com/k/a/g/kagesato/201601050235150b9.jpg (`blog-entry-395`, 2016-01-06: exact `lot/7` hero banner) |
+| `shop/img/payment/image_lot7_02.jpg` | 640x560 | 117399 | `97ba50e52497` | `kagesato` | http://blog-imgs-86.fc2.com/k/a/g/kagesato/20160105023513800.jpg (`blog-entry-395`, 2016-01-06: exact `lot/7` armor showcase) |
+| `shop/img/payment/image_lot70_04.jpg` | 600x428 | 50092 | `47f2be2963f5` | `kagesato` | https://blog-imgs-117.fc2.com/k/a/g/kagesato/20180630052240abf.jpg (`blog-entry-1321`, 2018-06-30: `※サングラス着用時イメージ` bonus preview for `lot/70` & `lot/71`) |
+| `shop/img/payment/image_specialBoardQuest.jpg` | 640x280 | 134485 | `d4c9a1dcb2ea` | `kagesato` | https://blog-imgs-116.fc2.com/k/a/g/kagesato/20171214205301027.jpg (`blog-entry-1124`, 2017-12-15: exact `payment/other/4` hero banner) |
