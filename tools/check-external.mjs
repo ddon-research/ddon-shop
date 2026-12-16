@@ -14,7 +14,7 @@ const NOT_REQUESTS = [
   /^https:\/\/schema\.org$/,
   /^https:\/\/web\.archive\.org\/web\/(?:\d{14}|\*)\/https?:\/\/members\.dd-on\.jp(?::80)?\/shop\//,
   /^https:\/\/web\.archive\.org\/web\/\*\/https:\/\/(?:twitter\.com\/DDO_official_JP|www\.facebook\.com\/ddo\.capcom)$/,
-  /^https:\/\/ddon-research\.github\.io\/ddon-(?:news|manual|members|starting)(?:\/|$)/,
+  /^https:\/\/ddon-research\.github\.io\/ddon-(?:news|manual|members|starting|netcafe)(?:\/|$)/,
   /^https:\/\/docusaurus\.io\/docs\/docusaurus\.config\.js\/#baseUrl$/,
   /^https:\/\/www\.youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/,
   /^https:\/\/www\.youtube-nocookie\.com\/embed\/[A-Za-z0-9_-]{11}(?:\?[^"'`\s]*)?$/,
