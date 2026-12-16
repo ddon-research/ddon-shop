@@ -1,0 +1,359 @@
+{
+  "sidebar.shop.doc.トップ（黄金石とは）": {
+    "message": "Top (What are Golden Gemstones)"
+  },
+  "sidebar.shop.category.冒険パスポート": {
+    "message": "Adventure Passport"
+  },
+  "sidebar.shop.doc.冒険パスポート": {
+    "message": "Adventure Passport"
+  },
+  "sidebar.shop.doc.格納チェストパスポート": {
+    "message": "Storage Chest Passport"
+  },
+  "sidebar.shop.doc.冒険+格納チェストパスポート1": {
+    "message": "Adventure + Storage Chest Passport 1"
+  },
+  "sidebar.shop.category.オプションコース": {
+    "message": "Option Course"
+  },
+  "sidebar.shop.doc.成長サポートコース": {
+    "message": "Growth Support Course"
+  },
+  "sidebar.shop.doc.報酬サポートコース": {
+    "message": "Reward Support Course"
+  },
+  "sidebar.shop.doc.【即時発動】成長+報酬サポートコース": {
+    "message": "[Immediate Move] Growth + Reward Support Course"
+  },
+  "sidebar.shop.doc.安心アシストコース": {
+    "message": "Reliable Assist Course"
+  },
+  "sidebar.shop.doc.新人覚者応援コース": {
+    "message": "Newly Arisen Support Course"
+  },
+  "sidebar.shop.doc.ファビオからのプレゼント": {
+    "message": "Present from Fabio"
+  },
+  "sidebar.shop.category.トレジャーズロット": {
+    "message": "Treasure Lot"
+  },
+  "sidebar.shop.doc.トレジャーズロットとは": {
+    "message": "What is Treasure Lot"
+  },
+  "sidebar.shop.category.バトル": {
+    "message": "Battle"
+  },
+  "sidebar.shop.doc.ジョブエンブレム": {
+    "message": "Vocation Emblem"
+  },
+  "sidebar.shop.doc.リミット解除/極限合成": {
+    "message": "Limit Break/Ultimate Synthesis"
+  },
+  "sidebar.shop.doc.武具の資源分解 残り回数リセット": {
+    "message": "Equipment Disassembly Reset Remaining"
+  },
+  "sidebar.shop.doc.クラフトマスターポーン": {
+    "message": "Craft Master Pawns"
+  },
+  "sidebar.shop.doc.クラフトスキルリセット/即時完成": {
+    "message": "Reset Craft Skills/Immediate Completion"
+  },
+  "sidebar.shop.doc.黄金石復活": {
+    "message": "Golden Gemstones Revive"
+  },
+  "sidebar.shop.category.会話・キャラクター": {
+    "message": "Conversation/Character"
+  },
+  "sidebar.shop.doc.ボイス定型文セット": {
+    "message": "Voice Phrases Set"
+  },
+  "sidebar.shop.doc.定型文ショートカット枠追加": {
+    "message": "Add Phrase Shortcut Slot"
+  },
+  "sidebar.shop.doc.美容院/転生": {
+    "message": "Beauty Salon/Reincarnation"
+  },
+  "sidebar.shop.doc.ポーンボイス": {
+    "message": "Pawn Voice"
+  },
+  "sidebar.shop.category.その他": {
+    "message": "Other"
+  },
+  "sidebar.shop.doc.ジョブ修練全解放": {
+    "message": "Unlock All Job Training"
+  },
+  "sidebar.shop.doc.ボードクエスト一括クリア": {
+    "message": "Board Quest All Clear"
+  },
+  "sidebar.shop.doc.スペシャルクエストボード": {
+    "message": "Special Quest Board"
+  },
+  "sidebar.shop.doc.ポーン遠征隊": {
+    "message": "Pawn Expedition Corps"
+  },
+  "sidebar.shop.doc.装備品/消耗品": {
+    "message": "Equipment/Usable"
+  },
+  "sidebar.shop.doc.マンドラゴラ即時育成": {
+    "message": "Mandragora Immediate Training"
+  },
+  "sidebar.shop.doc.DP倍加抽選": {
+    "message": "DP Doubling Lottery"
+  },
+  "sidebar.shop.category.グッズ": {
+    "message": "Goods & Merchandise"
+  },
+  "sidebar.shop.doc.推奨アクセサリー": {
+    "message": "Rec. Accessories"
+  },
+  "sidebar.shop.doc.ドラゴンズドグマ オンライン(DDON) 公式メンバーサイト": {
+    "message": "Dragon's Dogma Online (DDON) Official Members Site"
+  },
+  "sidebar.shop.doc.提携クレジットカード": {
+    "message": "Affiliated Credit Card"
+  },
+  "sidebar.shop.doc.ＣＤ": {
+    "message": "CD"
+  },
+  "sidebar.shop.doc.その他の関連商品": {
+    "message": "Other Related Products"
+  },
+  "sidebar.shop.doc.パッケージ": {
+    "message": "Package"
+  },
+  "sidebar.shop.doc.推奨パソコン": {
+    "message": "Rec. PC"
+  },
+  "sidebar.shop.category.トレジャーズロット履歴": {
+    "message": "Treasure Lot History"
+  },
+  "sidebar.shop.doc.payment/lot/1": {
+    "message": "White Dragon's Flash"
+  },
+  "sidebar.shop.doc.payment/lot/2": {
+    "message": "Heretical Seal Equipment"
+  },
+  "sidebar.shop.doc.payment/lot/5": {
+    "message": "Dragon Vein of the Ring"
+  },
+  "sidebar.shop.doc.payment/lot/6": {
+    "message": "Profligate Arisen's Lucky Bag"
+  },
+  "sidebar.shop.doc.payment/lot/7": {
+    "message": "Maiden's Lucky Bag"
+  },
+  "sidebar.shop.doc.payment/lot/10": {
+    "message": "Exorcism Masterpiece [Close]"
+  },
+  "sidebar.shop.doc.payment/lot/11": {
+    "message": "Exorcism Masterpiece [Far]"
+  },
+  "sidebar.shop.doc.payment/lot/12": {
+    "message": "Dragon Vein of the Ring"
+  },
+  "sidebar.shop.doc.payment/lot/13": {
+    "message": "Pulse of Antiquity"
+  },
+  "sidebar.shop.doc.payment/lot/14": {
+    "message": "Ancient Tribe Soldier Attire"
+  },
+  "sidebar.shop.doc.payment/lot/15": {
+    "message": "Ancient Tribe Girl Attire"
+  },
+  "sidebar.shop.doc.payment/lot/19": {
+    "message": "Pulse of Antiquity"
+  },
+  "sidebar.shop.doc.payment/lot/22": {
+    "message": "Holy Iron Hammer"
+  },
+  "sidebar.shop.doc.payment/lot/27": {
+    "message": "Heroic Wave"
+  },
+  "sidebar.shop.doc.payment/lot/37": {
+    "message": "Obsidian Sword Flash"
+  },
+  "sidebar.shop.doc.payment/lot/41": {
+    "message": "Heirloom War Weapon"
+  },
+  "sidebar.shop.doc.payment/lot/44": {
+    "message": "Crimson Protection Sword"
+  },
+  "sidebar.shop.doc.payment/lot/45": {
+    "message": "Knight Commander's Lucky Bag"
+  },
+  "sidebar.shop.doc.payment/lot/46": {
+    "message": "Vice Commander's Lucky Bag"
+  },
+  "sidebar.shop.doc.payment/lot/48": {
+    "message": "Emerald Radiant Blade"
+  },
+  "sidebar.shop.doc.payment/lot/49": {
+    "message": "True Ancient Tribe Soldier's Lucky Bag"
+  },
+  "sidebar.shop.doc.payment/lot/50": {
+    "message": "True Ancient Race Girl's Goodie Bag"
+  },
+  "sidebar.shop.doc.payment/lot/51": {
+    "message": "Tyrant of Shattered Light"
+  },
+  "sidebar.shop.doc.payment/lot/52": {
+    "message": "Justice Academy Collaboration Lot"
+  },
+  "sidebar.shop.doc.payment/lot/53": {
+    "message": "Enchanting Swimsuit 2017"
+  },
+  "sidebar.shop.doc.payment/lot/54": {
+    "message": "Enchanting Swimsuit 2016"
+  },
+  "sidebar.shop.doc.payment/lot/55": {
+    "message": "Pioneer of the Blue Storm"
+  },
+  "sidebar.shop.doc.payment/lot/61": {
+    "message": "Master Craftsman's Vestments"
+  },
+  "sidebar.shop.doc.payment/lot/62": {
+    "message": "Conflict of Serpent Wings"
+  },
+  "sidebar.shop.doc.payment/lot/63": {
+    "message": "Supreme Priest Apprentice (Male)"
+  },
+  "sidebar.shop.doc.payment/lot/63_campaign": {
+    "message": "[1-Time Only] Guaranteed 1 S Grade Item! Supreme Priest Apprentice (Male)"
+  },
+  "sidebar.shop.doc.payment/lot/64": {
+    "message": "Supreme Tomboy Arisen (Female)"
+  },
+  "sidebar.shop.doc.payment/lot/64_campaign": {
+    "message": "[1-Time Only] Guaranteed 1 S Grade Item! Supreme Tomboy Arisen (Female)"
+  },
+  "sidebar.shop.doc.payment/lot/65": {
+    "message": "Wisdom of the Wise Dragon"
+  },
+  "sidebar.shop.doc.payment/lot/66": {
+    "message": "Young Tactician's Goodie Bag"
+  },
+  "sidebar.shop.doc.payment/lot/67": {
+    "message": "Red Fierce Commander's Goodie Bag"
+  },
+  "sidebar.shop.doc.payment/lot/70": {
+    "message": "[Male] Enchanting Swimsuit 2018"
+  },
+  "sidebar.shop.doc.payment/lot/71": {
+    "message": "[Female] Enchanting Swimsuit 2018"
+  },
+  "sidebar.shop.doc.payment/lot/72": {
+    "message": "Blade of Loyalty"
+  },
+  "sidebar.shop.doc.payment/lot/73": {
+    "message": "[Male] White Guard Knight Order's Goodie Bag"
+  },
+  "sidebar.shop.doc.payment/lot/74": {
+    "message": "[Female] White Guard Knight Order's Goodie Bag"
+  },
+  "sidebar.shop.doc.payment/lot/75": {
+    "message": "Holy Blade of Dragon Destruction"
+  },
+  "sidebar.shop.doc.payment/lot/76": {
+    "message": "Silver Battle Attire"
+  },
+  "sidebar.shop.category.その他（Web）": {
+    "message": "Other (Web)"
+  },
+  "sidebar.shop.doc.【即時発動】グランドミッションコース": {
+    "message": "[Instant Move] Grand Mission Course"
+  },
+  "sidebar.shop.doc.美容院": {
+    "message": "Beauty Salon"
+  },
+  "sidebar.shop.category.インゲーム詳細ページ": {
+    "message": "In-Game Detail Pages"
+  },
+  "sidebar.shop.link.ジョブエンブレム": {
+    "message": "Vocation Emblem"
+  },
+  "sidebar.shop.link.リミット解除 / 極限合成": {
+    "message": "Limit Break / Ultimate Synthesis"
+  },
+  "sidebar.shop.link.武具の資源分解 残り回数リセット": {
+    "message": "Equipment Disassembly Reset Remaining"
+  },
+  "sidebar.shop.link.美容院/転生": {
+    "message": "Beauty Salon/Reincarnation"
+  },
+  "sidebar.shop.link.定型文ショートカット枠追加": {
+    "message": "Add Phrase Shortcut Slot"
+  },
+  "sidebar.shop.link.ボイス定型文セット": {
+    "message": "Voice Phrases Set"
+  },
+  "sidebar.shop.link.冒険パスポート": {
+    "message": "Adventure Passport"
+  },
+  "sidebar.shop.link.報酬サポートコース": {
+    "message": "Reward Support Course"
+  },
+  "sidebar.shop.link.成長サポートコース": {
+    "message": "Growth Support Course"
+  },
+  "sidebar.shop.link.安心アシストコース": {
+    "message": "Reliable Assist Course"
+  },
+  "sidebar.shop.link.格納チェストパスポート1～3": {
+    "message": "Storage Chest Passport 1-3"
+  },
+  "sidebar.shop.link.新人覚者応援コース": {
+    "message": "Newly Arisen Support Course"
+  },
+  "sidebar.shop.link.【新人覚者へ】ファビオからのプレゼント": {
+    "message": "[To the Newly Arisen] Present from Fabio"
+  },
+  "sidebar.shop.link.冒険+格納チェストパスポート1": {
+    "message": "Adventure + Storage Chest Passport 1"
+  },
+  "sidebar.shop.link.装備品/消耗品": {
+    "message": "Equipment/Usable"
+  },
+  "sidebar.shop.link.トレジャーズロット": {
+    "message": "Treasure Lot"
+  },
+  "sidebar.shop.link.ボードクエスト一括クリア": {
+    "message": "Board Quest All Clear"
+  },
+  "sidebar.shop.link.ポーン遠征隊": {
+    "message": "Pawn Expedition Corps"
+  },
+  "sidebar.shop.link.Lv.100になる宝珠": {
+    "message": "Orb to Reach Lv. 100"
+  },
+  "sidebar.shop.link.マンドラゴラ即時育成": {
+    "message": "Mandragora Immediate Training"
+  },
+  "sidebar.shop.link.DP倍加抽選": {
+    "message": "DP Doubling Lottery"
+  },
+  "sidebar.shop.link.スペシャルクエストボード": {
+    "message": "Special Quest Board"
+  },
+  "sidebar.shop.link.ジョブ修練全解放": {
+    "message": "Unlock All Job Training"
+  },
+  "sidebar.shop.link.黒呪の迷宮": {
+    "message": "Bitterblack Maze"
+  },
+  "sidebar.shop.link.Lv.100＆ジョブ修練セット": {
+    "message": "Lv. 100 and Vocation Training Set"
+  },
+  "sidebar.shop.link.クラフトマスターポーン": {
+    "message": "Craft Master Pawns"
+  },
+  "sidebar.shop.link.クラフトスキルリセット": {
+    "message": "Reset Craft Skills"
+  },
+  "sidebar.shop.link.復活": {
+    "message": "Resurrection"
+  },
+  "sidebar.shop.link.ポーンボイス": {
+    "message": "Pawn Voice"
+  }
+}

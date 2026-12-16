@@ -248,217 +248,260 @@
         {
           "type": "doc",
           "id": "payment/lot/1",
-          "label": "白竜の閃光"
+          "label": "白竜の閃光",
+          "key": "payment/lot/1"
         },
         {
           "type": "doc",
           "id": "payment/lot/2",
-          "label": "邪印の戎具"
+          "label": "邪印の戎具",
+          "key": "payment/lot/2"
         },
         {
           "type": "doc",
           "id": "payment/lot/5",
-          "label": "円環の竜脈"
+          "label": "円環の竜脈",
+          "key": "payment/lot/5"
         },
         {
           "type": "doc",
           "id": "payment/lot/6",
-          "label": "放蕩覚者のお楽しみ袋"
+          "label": "放蕩覚者のお楽しみ袋",
+          "key": "payment/lot/6"
         },
         {
           "type": "doc",
           "id": "payment/lot/7",
-          "label": "乙女のお楽しみ袋"
+          "label": "乙女のお楽しみ袋",
+          "key": "payment/lot/7"
         },
         {
           "type": "doc",
           "id": "payment/lot/10",
-          "label": "退魔の真打【近接】"
+          "label": "退魔の真打【近接】",
+          "key": "payment/lot/10"
         },
         {
           "type": "doc",
           "id": "payment/lot/11",
-          "label": "退魔の真打【遠距離】"
+          "label": "退魔の真打【遠距離】",
+          "key": "payment/lot/11"
         },
         {
           "type": "doc",
           "id": "payment/lot/12",
-          "label": "円環の竜脈"
+          "label": "円環の竜脈",
+          "key": "payment/lot/12"
         },
         {
           "type": "doc",
           "id": "payment/lot/13",
-          "label": "いにしえの鼓動"
+          "label": "いにしえの鼓動",
+          "key": "payment/lot/13"
         },
         {
           "type": "doc",
           "id": "payment/lot/14",
-          "label": "古種族戦士の装い"
+          "label": "古種族戦士の装い",
+          "key": "payment/lot/14"
         },
         {
           "type": "doc",
           "id": "payment/lot/15",
-          "label": "古種族少女の装い"
+          "label": "古種族少女の装い",
+          "key": "payment/lot/15"
         },
         {
           "type": "doc",
           "id": "payment/lot/19",
-          "label": "いにしえの鼓動"
+          "label": "いにしえの鼓動",
+          "key": "payment/lot/19"
         },
         {
           "type": "doc",
           "id": "payment/lot/22",
-          "label": "聖浄の鉄槌"
+          "label": "聖浄の鉄槌",
+          "key": "payment/lot/22"
         },
         {
           "type": "doc",
           "id": "payment/lot/27",
-          "label": "豪傑の波動"
+          "label": "豪傑の波動",
+          "key": "payment/lot/27"
         },
         {
           "type": "doc",
           "id": "payment/lot/37",
-          "label": "黒耀の剣閃"
+          "label": "黒耀の剣閃",
+          "key": "payment/lot/37"
         },
         {
           "type": "doc",
           "id": "payment/lot/41",
-          "label": "遺宝の戦器"
+          "label": "遺宝の戦器",
+          "key": "payment/lot/41"
         },
         {
           "type": "doc",
           "id": "payment/lot/44",
-          "label": "紅蓮の護剣"
+          "label": "紅蓮の護剣",
+          "key": "payment/lot/44"
         },
         {
           "type": "doc",
           "id": "payment/lot/45",
-          "label": "騎士団長のお楽しみ袋"
+          "label": "騎士団長のお楽しみ袋",
+          "key": "payment/lot/45"
         },
         {
           "type": "doc",
           "id": "payment/lot/46",
-          "label": "副団長のお楽しみ袋"
+          "label": "副団長のお楽しみ袋",
+          "key": "payment/lot/46"
         },
         {
           "type": "doc",
           "id": "payment/lot/48",
-          "label": "翠玉の輝刃"
+          "label": "翠玉の輝刃",
+          "key": "payment/lot/48"
         },
         {
           "type": "doc",
           "id": "payment/lot/49",
-          "label": "真・古種族戦士のお楽しみ袋"
+          "label": "真・古種族戦士のお楽しみ袋",
+          "key": "payment/lot/49"
         },
         {
           "type": "doc",
           "id": "payment/lot/50",
-          "label": "真・古種族少女のお楽しみ袋"
+          "label": "真・古種族少女のお楽しみ袋",
+          "key": "payment/lot/50"
         },
         {
           "type": "doc",
           "id": "payment/lot/51",
-          "label": "破光の暴君"
+          "label": "破光の暴君",
+          "key": "payment/lot/51"
         },
         {
           "type": "doc",
           "id": "payment/lot/52",
-          "label": "ジャスティス学園コラボロット"
+          "label": "ジャスティス学園コラボロット",
+          "key": "payment/lot/52"
         },
         {
           "type": "doc",
           "id": "payment/lot/53",
-          "label": "魅惑の水着2017"
+          "label": "魅惑の水着2017",
+          "key": "payment/lot/53"
         },
         {
           "type": "doc",
           "id": "payment/lot/54",
-          "label": "魅惑の水着2016"
+          "label": "魅惑の水着2016",
+          "key": "payment/lot/54"
         },
         {
           "type": "doc",
           "id": "payment/lot/55",
-          "label": "蒼嵐の先駆者"
+          "label": "蒼嵐の先駆者",
+          "key": "payment/lot/55"
         },
         {
           "type": "doc",
           "id": "payment/lot/61",
-          "label": "巨匠の戎衣"
+          "label": "巨匠の戎衣",
+          "key": "payment/lot/61"
         },
         {
           "type": "doc",
           "id": "payment/lot/62",
-          "label": "蛇翼の闘争"
+          "label": "蛇翼の闘争",
+          "key": "payment/lot/62"
         },
         {
           "type": "doc",
           "id": "payment/lot/63",
-          "label": "至高の神官見習い(男性用)"
+          "label": "至高の神官見習い(男性用)",
+          "key": "payment/lot/63"
         },
         {
           "type": "doc",
           "id": "payment/lot/63_campaign",
-          "label": "【1回限定】S級品1種確定！至高の神官見習い(男性用)"
+          "label": "【1回限定】S級品1種確定！至高の神官見習い(男性用)",
+          "key": "payment/lot/63_campaign"
         },
         {
           "type": "doc",
           "id": "payment/lot/64",
-          "label": "至高のおてんば覚者(女性用)"
+          "label": "至高のおてんば覚者(女性用)",
+          "key": "payment/lot/64"
         },
         {
           "type": "doc",
           "id": "payment/lot/64_campaign",
-          "label": "【1回限定】S級品1種確定！至高のおてんば覚者(女性用)"
+          "label": "【1回限定】S級品1種確定！至高のおてんば覚者(女性用)",
+          "key": "payment/lot/64_campaign"
         },
         {
           "type": "doc",
           "id": "payment/lot/65",
-          "label": "賢竜の智識"
+          "label": "賢竜の智識",
+          "key": "payment/lot/65"
         },
         {
           "type": "doc",
           "id": "payment/lot/66",
-          "label": "若き智将のお楽しみ袋"
+          "label": "若き智将のお楽しみ袋",
+          "key": "payment/lot/66"
         },
         {
           "type": "doc",
           "id": "payment/lot/67",
-          "label": "赤き猛将のお楽しみ袋"
+          "label": "赤き猛将のお楽しみ袋",
+          "key": "payment/lot/67"
         },
         {
           "type": "doc",
           "id": "payment/lot/70",
-          "label": "【男性用】魅惑の水着2018"
+          "label": "【男性用】魅惑の水着2018",
+          "key": "payment/lot/70"
         },
         {
           "type": "doc",
           "id": "payment/lot/71",
-          "label": "【女性用】魅惑の水着2018"
+          "label": "【女性用】魅惑の水着2018",
+          "key": "payment/lot/71"
         },
         {
           "type": "doc",
           "id": "payment/lot/72",
-          "label": "忠誠の刃"
+          "label": "忠誠の刃",
+          "key": "payment/lot/72"
         },
         {
           "type": "doc",
           "id": "payment/lot/73",
-          "label": "【男性用】白衛騎士団のお楽しみ袋"
+          "label": "【男性用】白衛騎士団のお楽しみ袋",
+          "key": "payment/lot/73"
         },
         {
           "type": "doc",
           "id": "payment/lot/74",
-          "label": "【女性用】白衛騎士団のお楽しみ袋"
+          "label": "【女性用】白衛騎士団のお楽しみ袋",
+          "key": "payment/lot/74"
         },
         {
           "type": "doc",
           "id": "payment/lot/75",
-          "label": "滅竜の聖刃"
+          "label": "滅竜の聖刃",
+          "key": "payment/lot/75"
         },
         {
           "type": "doc",
           "id": "payment/lot/76",
-          "label": "白銀の戦装"
+          "label": "白銀の戦装",
+          "key": "payment/lot/76"
         }
       ]
     },

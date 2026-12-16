@@ -1,20 +1,21 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Navbar from '@theme-original/Navbar';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import { useLocation } from '@docusaurus/router';
-import frames from '@site/src/data/frame.generated.json';
+import { useLocale } from '@site/src/components/locale';
 
 function Crumbs() {
   const base = useBaseUrl('/');
   const { pathname } = useLocation();
+  const { frames, words } = useLocale();
   const id = pathname.startsWith(base) ? pathname.slice(base.length).replace(/\/$/, '') : '';
   const frame = frames[id] || frames[id || 'index'];
   const trail = frame?.crumbs || [];
   return (
     <div className="pm-crumbs">
       <ol>
-        <li>{trail.length ? <Link to="/">ショップ＆グッズ</Link> : <span>ショップ＆グッズ</span>}</li>
+        <li>{trail.length ? <Link to="/">{words.shop}</Link> : <span>{words.shop}</span>}</li>
         {trail.map((t, i) => {
           const isLast = i === trail.length - 1;
           return (
@@ -29,6 +30,19 @@ function Crumbs() {
 }
 
 export default function NavbarWrapper(props) {
+  useEffect(() => {
+    const onClick = (e) => {
+      const a = e.target?.closest?.('.navbar a[lang]');
+      if (!a) return;
+      const lang = a.getAttribute('lang');
+      if (lang === 'ja' || lang === 'en') {
+        try { localStorage.setItem('ddon-shop-locale', lang); } catch {}
+      }
+    };
+    document.addEventListener('click', onClick, true);
+    return () => document.removeEventListener('click', onClick, true);
+  }, []);
+
   return (
     <div className="pm-header-wrap">
       <Navbar {...props} />

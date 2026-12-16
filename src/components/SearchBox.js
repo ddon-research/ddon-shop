@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import { useLocale } from '@site/src/components/locale';
 
 const LIMIT = 15;
 
@@ -10,10 +11,15 @@ function snippet(text, at, length) {
 }
 
 export default function SearchBox() {
-  const indexUrl = useBaseUrl('/search-index.json');
+  const { locale, words } = useLocale();
+  const indexUrl = useBaseUrl(locale === 'en' ? '/search-index.en.json' : '/search-index.json');
   const [index, setIndex] = useState(null);
   const [input, setInput] = useState('');
   const [query, setQuery] = useState('');
+
+  useEffect(() => {
+    setIndex(null);
+  }, [indexUrl]);
 
   useEffect(() => {
     if (!query || index) return;
@@ -45,11 +51,11 @@ export default function SearchBox() {
       }}
     >
       <div className="text-wrap">
-        <input type="search" placeholder="キーワードを入力" value={input} onChange={(e) => setInput(e.target.value)} />
+        <input type="search" placeholder={words.keyword} value={input} onChange={(e) => setInput(e.target.value)} />
       </div>
       <button type="submit" className="_parts_ui_btn pm-search-button">
         <span className="ui_btn_inr">
-          <span className="ui_btn_center">検索</span>
+          <span className="ui_btn_center">{words.search}</span>
         </span>
         <span className="ui_btn_right" />
         <span className="ui_btn_left" />
@@ -57,8 +63,8 @@ export default function SearchBox() {
       {query && index && (
         <div className="pm-search-results">
           <p>
-            {`「${query}」の検索結果（${hits.length}件）`}
-            <button type="button" onClick={() => setQuery('')} aria-label="閉じる">
+            {words.hits(query, hits.length)}
+            <button type="button" onClick={() => setQuery('')} aria-label={words.close}>
               ×
             </button>
           </p>

@@ -4,17 +4,18 @@ import { useDoc } from '@docusaurus/plugin-content-docs/client';
 import ContentVisibility from '@theme/ContentVisibility';
 import DocItemContent from '@theme/DocItem/Content';
 import PageTopButton from '@site/src/components/PageTopButton';
+import { useLocale } from '@site/src/components/locale';
 import dates from '@site/src/data/dates.generated.json';
-import frames from '@site/src/data/frame.generated.json';
 
 function PageDates({ id }) {
+  const { words } = useLocale();
   const d = dates[id];
   const orig = (d?.origPath || '').replace(/^shop\/?/, '');
   const archiveHistoryUrl = 'https://web.archive.org/web/*/https://members.dd-on.jp/shop/' + orig;
   if (!d || !d.captured) return null;
   return (
     <p className="pm-dates">
-      Wayback Machine 保存日:{' '}
+      {words.capturedLabel}
       {d.url ? (
         <a href={d.url} target="_blank" rel="noopener noreferrer">
           {d.captured}
@@ -22,17 +23,18 @@ function PageDates({ id }) {
       ) : (
         d.captured
       )}
-      {'（'}
+      {' ('}
       <a href={archiveHistoryUrl} target="_blank" rel="noopener noreferrer">
-        すべての保存履歴
+        {words.allCaptures}
       </a>
-      {'）'}
+      {')'}
     </p>
   );
 }
 
 export default function DocItemLayout({ children }) {
   const { metadata } = useDoc();
+  const { frames, words } = useLocale();
   const frame = frames[metadata.id];
   const titleClass = frame?.titleClass || 'title_shop';
   const prevLink = metadata.previous ? { to: metadata.previous.permalink, label: metadata.previous.title } : null;
@@ -83,7 +85,7 @@ export default function DocItemLayout({ children }) {
     <>
       <div className="pm-panel">
         <div className="pm-panel-head">
-          <p className={`pm-panel-title ${titleClass}`}>{frame?.sectionLabel || 'ショップ＆グッズ'}</p>
+          <p className={`pm-panel-title ${titleClass}`}>{frame?.sectionLabel || words.shop}</p>
         </div>
         <div className="pm-main">
           <ContentVisibility metadata={metadata} />
@@ -93,8 +95,8 @@ export default function DocItemLayout({ children }) {
         </div>
         <footer className="pm-panel-footer">
           <div className="pm-pager">
-            <div className="prevBtn">{prevLink && <Link to={prevLink.to} title={prevLink.label}>PREV</Link>}</div>
-            <div className="nextBtn">{nextLink && <Link to={nextLink.to} title={nextLink.label}>NEXT</Link>}</div>
+            <div className="prevBtn">{prevLink && <Link to={prevLink.to} title={prevLink.label}>{words.prev}</Link>}</div>
+            <div className="nextBtn">{nextLink && <Link to={nextLink.to} title={nextLink.label}>{words.next}</Link>}</div>
           </div>
           <div className="pm-meta">
             <PageDates id={metadata.id} />

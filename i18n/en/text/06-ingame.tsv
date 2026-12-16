@@ -1,0 +1,99 @@
+# Hydrogen (flash_lite) translations for 06-ingame, reference: DDON-translation
+08511520	You can immediately clear the Bitterblack Maze by selecting "Immediate Clear" when setting out for the Bitterblack Maze and consuming Golden Gemstones.<1/> If you clear immediately while in a state where rewards can be obtained, it will count as having traversed to the final stratum, allowing you to acquire "Bitterblack Deed Box x3" and "Bitterblack Orb x1" in the "Bitterblack Maze", and "Bitterblack Deed Box of the Farthest End x4" and "Bitterblack Orb x1" in the "Bitterblack Maze: The Abyss".
+0868c8b7	* Please be aware in advance that if you have used the "Orb to reach Lv.90 [XX]", you will not acquire JP when using the "Orb to reach Lv.100 [XX]".
+0935920c	Selecting the "Orb to reach Lv.100 [XX]" will raise the vocation's level to 100.
+0e7d5c54	Bitterblack Item Takeaway (3 Golden Gemstones/1 item)
+10de7888	Talk to Joseph in the Audience Chamber of The White Dragon Temple
+1287c4c6	* There is no "Lv.100 & Job Training Set" or "Job Training Complete Unlock" for High Scepter.
+12979625	- The expiration date for receiving the email with the "Orb to Reach Lv. 100 [__]", the "Orb for Full Dragon Force Augmentation", and "Season 1-2 Skill Augmentation & Job Training Full Unlock [__]" attached is 180 days from the day it was received.<1/> Furthermore, counting the day the email is received in-game as Day 0, 24 hours passing from the timing of receiving the email will be displayed as "1 day remaining".<2/> Therefore, at the point it becomes "179 days remaining", the email storage period is under 24 hours left. Please note that emails whose storage period has expired will be automatically deleted and cannot be received thereafter.
+136f9ccf	- We cannot accept refunds, cancellations, or compensations due to the deletion of emails containing the "Orb to Reach Lv. 100 [__]", the "Orb for Full Dragon Force Augmentation", and "Season 1-2 Skill Augmentation & Job Training Full Unlock [__]", so please be forewarned.
+16c352e6	<1>15 Golden Gemstones</1><2/><3>-23 Golden Gemstones discount</3>
+1d21c1c9	This resets the adventure's progress and rewards in the Bitterblack Maze, making it possible to obtain special treasure chests within the maze once again, and allowing you to acquire twice as many of the various "Dragon Marks" obtained by reporting to Luca or Lucien after completing the exploration compared to when Golden Gemstones are not used.<1/> There is a limit to the number of times you can perform "Reset Rewards and Progress", and it can be done up to 10 times per week.<2/> The limit resets every Monday at AM 5:00.
+23e1fa12	<1>0 Golden Gemstones</1>
+2649eda9	This is a set containing the Orb to reach Lv.100 and the Orb to completely unlock "Dragon Force Augmentation".
+29925b3a	*Selecting the "S1-2 Skill Augmentation & Job Training Full Unlock [__]" item added to the menu allows you to maximize the levels of "Custom Skills" and "Augments" for the target vocation implemented in "Season 1" and "Season 2".<1/> Please note that simply taking the attached item from the mail will not maximize the levels of "Custom Skills" and "Augments".
+2c975e26	Job Training Complete Unlock<1/><2>Bought</2>
+2cf0142c	*Selecting the "Orb to Reach Lv. 100 [__]" item added to the menu allows you to raise the target vocation to Lv. 100.<1/> Please note that simply taking the attached item from the mail will not make it Lv. 100.
+2d1cf439	- When using the "Orb to reach Lv.100 [XX]", the Job Points (JP) you can possess will be up to the limit of 500,000.
+2d852307	Job Training Complete Unlock (*)<1/><2>At purchase</2>
+32992c31	When you reset progress and rewards using Golden Gemstones, the Arisen's initial equipment is changed to equipment with higher performance, and you can additionally acquire 1 Bitterblack Deed Box.
+34fb8445	*Selecting the "Complete Augmentation of Dragon Force" item added to the menu will put all "Dragon Force Augmentation" items into an augmented state. Please note that simply taking the purchased item from the mail will not put them into an augmented state.
+372d0d05	- The "Orb to Reach Lv. 100 [__]" and the "Orb for Full Dragon Force Augmentation" can only be used by the "Arisen". Please note that they cannot be used for Pawns.
+37820d94	<1>※ Custom skills and augments implemented after Season 3.0 are not eligible for this effect.</1>
+3b2e27d9	- When using the "Orb to reach Lv.100 [XX]", the target vocation's "Augment" will be upgraded up to "Lv.4".
+3b9153f1	- We cannot accommodate refunds, cancellations, compensation, exchanges, etc. after purchasing the "Orb to reach Lv.100".
+3d94583a	<1>38 Golden Gemstones</1>
+4405e967	Conveniently progress through the Bitterblack Maze with features like "Immediate Clear of the Maze" and "Takeaway of Acquired Rewards"!
+45842fb0	*Please note that performing "Reset Rewards and Progress" will cause you to lose all items such as jewelry, usable items, and equipment that have not undergone "Takeaway".
+45ceb60a	You can increase the target vocation's level up to 100.<1/>In addition, custom skill levels (except for some) will rise up to 6, and augment levels will rise up to 4.
+46dfd145	* If you are in a party, you cannot select the "Orb to reach Lv.100 [XX]" item, so please talk to the NPC "Joseph" while in Solo.
+4add9cbb	Shortcut all at once to Lv.100!<1/>Furthermore, completely unlock "Dragon Force Augmentation"!
+4af2ded6	<1>56 Golden Gemstones</1>
+535c747a	If the Lv.90 & Job Training Set has already been bought: <1>15 Golden Gemstones</1>
+57d2cfc6	*If you talk to the NPC "Joseph" with a vocation different from the target vocation of the item received from the mail after your purchase, the above item will not appear in the menu.<1/> (Example: Even if you purchase "Season 1-2 Skill Augmentation & Job Training Full Unlock [Fighter]" and receive the item from the mail, the item will not appear even if you talk to NPC "Joseph" while your vocation is "Hunter" instead of "Fighter")
+59e5785d	You can bring items obtained by exploring the Bitterblack Maze back to Lestania.<1/> In addition to consuming Golden Gemstones, it is also possible to bring them back by consuming "Gold Dragon Marks".
+5c37e6ba	*If you are currently in a party, you will not be able to select the "Complete Augmentation of Dragon Force" item, so please talk to the NPC "Joseph" while in a solo state.
+5d8bb8f8	Discounts based on already bought products!
+6057c92e	Completely augment all items of "Dragon Force Augmentation" at once without consuming Blood Orbs.
+64a4b05d	*When using the "Orb to Reach Lv. 100 [__]", the target vocation's "Custom Skill" will be upgraded up to "Lv. 6".
+68467831	*Even "Custom Skills" that are unlearned will become learned.
+6b7da42e	*Please note that this has no effect on "Custom Skills" unlocked via "Skill Augmentation" or "Custom Skills EX" unlocked via "Special Skill Augmentation".
+6d62a312	How to use the "Orb to completely unlock 'Dragon Force Augmentation'"
+6f4b51db	* You can raise the target vocation to Lv.100 by selecting the "Orb to reach Lv.100 [XX]" item added to the menu. Please note that simply taking the attached product from the mail will not raise it to Lv.100.
+7146e7e8	- Please note that if you perform "Reset Rewards and Progress", all items such as jewelry, consumables, and equipment that have not been "brought back" will be lost.
+72086aee	■ Orb to completely unlock "Dragon Force Augmentation"
+7317a94a	*Please note that this has no effect on "Secret Augments".
+743833ac	- When applying the effect of "Season 1-2 Skill Augmentation & Job Training Full Unlock [__]", if there are unlearned "Core Skills" that meet the learning conditions for the target vocation, all corresponding "Core Skills" will become learned.<1/> When applying the effect of "Season 1-2 Skill Augmentation & Job Training Full Unlock [__]", only custom skills and augments will be cleared for the Main Pawn.<2/> Core skills will not be unlocked.
+764220a7	You can raise the target vocation's level up to 100.<1/> Additionally, the levels of custom skills (excluding some) will rise up to 6, and augment levels up to 4.
+7843fe19	■ Regarding the Orb for Full Dragon Force Augmentation
+7869b27b	- "Season 1-2 Skill Augmentation & Job Training Full Unlock [__]" can maximize the levels of "Custom Skills" and "Augments" for the target vocation implemented in "Season 1" and "Season 2".<1/> (Includes "Custom Skills" and "Augments" learnable via "Skill Augmentation")
+7aef38fd	*If you are currently in a party, you will not be able to select the "S1-2 Skill Augmentation & Job Training Full Unlock [__]" item, so please talk to the NPC "Joseph" while in a solo state.
+7bb03c2e	Bitterblack Item Takeaway (3 Golden Gemstones/1 item)<1/>Reset Rewards and Progress (1 Golden Gemstone/1 time)<2/>Immediate clear (3 Golden Gemstones/1 time)
+80ce5447	<1>38 Golden Gemstones</1><2/><3>-40 Golden Gemstones discount</3>
+81f1867a	*Unlearned "Custom Skills" and "Augments" for the target vocation implemented in "Season 1" and "Season 2" will also be learned at maximum level.
+8268bb08	Reset Rewards and Progress (1 Golden Gemstone/1 time)
+8276c03b	- Please be aware in advance that we cannot accommodate refunds, cancellations, compensation, etc. resulting from the deletion of mail attached with the "Orb to reach Lv.100 [XX]" and the Orb to completely unlock "Dragon Force Augmentation".
+842944a4	- The "Orb to reach Lv.100 [XX]" and the Orb to completely unlock "Dragon Force Augmentation" will arrive together attached to an in-game mail after purchase.
+8d063ea0	- We cannot accept refunds, cancellations, compensations, or exchanges after purchasing the "Lv. 100 & Job Training Set".
+8e2d5a6a	If you have already purchased the Orb to Reach Lv. 90: <1>55 Golden Gemstones</1>
+8fba8269	Lv.100 & Job Training Set (*)<1/><2>At purchase</2>
+97a638c2	Orb to reach Lv.90<1/><2>Bought</2>
+9a931797	*For details regarding the Bitterblack Maze, please check the <1>Play Manual</1>.
+9ffec9b0	<1>15 Golden Gemstones</1><2/><3>-63 Golden Gemstones discount</3>
+a4d2d877	* JP exceeding the limit will be lost. Please be aware in advance that we cannot compensate for lost JP.
+a6e467a6	<1>Can't buy</1>
+a89b2b75	*If you perform an immediate clear before or during exploration of the "Bitterblack Maze" or "Bitterblack Maze: The Abyss", you will not be able to acquire rewards such as jewelry or equipment obtainable in unexplored areas.
+a90368f9	The Golden Gemstones required to purchase this product will be discounted depending on your purchase status of the "Orb to reach Lv.90", "Job Training Complete Unlock", and "Lv.90 & Job Training Set".
+ae463ba1	This is a 3-piece set consisting of the Orb to Reach Lv. 100, the Orb for Full Dragon Force Augmentation, and Season 1-2 Skill Augmentation & Job Training Full Unlock.
+afa76942	A set of 3 items: the Orb to Reach Lv. 100, the Orb for Full Dragon Force Augmentation, and Season 1-2 Skill Augmentation & Job Training Full Unlock!
+b27fabfd	*Selecting the "Complete Augmentation of Dragon Force" item added to the menu will put all "Dragon Force Augmentation" items into an augmented state.<1/> Please note that simply taking the attached item from the mail will not put them into an augmented state.
+b6f8508b	- Each "Orb to reach Lv.100 [XX]" is an item that can be used "only once" per vocation listed in the product name (the [XX] part).
+b9533a62	How to use the "Orb to reach Lv.100"
+bcd78da9	*Please note that this has no effect on "Custom Skills" and "Augments" implemented from "Season 3" onward.<1/> The effects of "Season 1-2 Skill Augmentation & Job Training Full Unlock [__]" are reflected on the Arisen and Main Pawn.<2/> Please note that effects are not reflected on uncontracted Main Pawns.<3/> Furthermore, if you delete and recreate your Main Pawn, the effects will also be deleted.
+bfa77053	Immediate clear (3 Golden Gemstones/1 time)
+bfc12f37	■ Orb to reach Lv.100
+c193a1bf	(1 Vocation: 38 Golden Gemstones)
+c5f64cfd	- The "Orb to reach Lv.100 [XX]" and the Orb to completely unlock "Dragon Force Augmentation" can only be used by the Arisen. Please note that they cannot be used by Pawns.
+c636de2e	*Even "Augments" that are unlearned will become learned.
+cac58116	- "Season 1-2 Skill Augmentation & Job Training Full Unlock [__]" will arrive attached to an in-game mail after purchase.<1/> Furthermore, after taking the attached "Season 1-2 Skill Augmentation & Job Training Full Unlock [__]" from that mail, talking to the NPC "Joseph" located in The White Dragon Temple with the target vocation will add the item "S1-2 Skill Augmentation & Job Training Full Unlock [__]" to the menu.
+cb6a1347	If the Job Training Complete Unlock has already been bought: <1>38 Golden Gemstones</1>
+cc85780f	■ Season 1-2 Skill Augmentation & Job Training Full Unlock
+d270450e	<1>55 Golden Gemstones</1><2/><3>-23 Golden Gemstones discount</3>
+d62c41dd	- After purchasing the "Orb to reach Lv.100 [XX]", it will arrive attached to an in-game mail.<1/> Furthermore, after taking the attached "Orb to reach Lv.100 [XX]" from that mail, talking to the NPC "Joseph" in The White Dragon Temple Lease with the target vocation will add the "Orb to reach Lv.100 [XX]" item to the menu.
+dd0a6ad7	Lv.90 & Job Training Set<1/><2>Bought</2>
+de5d1c14	In-game items available from Treasure Lots have probabilities for each tier, and the contents and probabilities of each tier can be checked on the Treasure Lot details confirmation screen in the game.
+e117133a	If the Orb to reach Lv.90 has already been bought: <1>15 Golden Gemstones</1>
+e1ed1c4e	- The valid period to take the mail with the attached "Orb to reach Lv.100 [XX]" and the Orb to completely unlock "Dragon Force Augmentation" is 180 days from the date received. Furthermore, treating the day you receive the mail in-game as day 0, 24 hours passing from the timing you received the mail will display it as "1 day left".<1/> Therefore, at the point it becomes "179 days left", the mail storage period is under 24 hours remaining. Please note that mail whose storage period has passed will be automatically deleted and cannot be taken after that.
+e4fbd2ae	<1>Benefit Details</1>
+eab4b9e7	Selecting "Complete Augmentation of Dragon Force" will augment "Dragon Force Augmentation" all at once.
+eb07073d	*Please note that after applying the effect of the "Orb to Reach Lv. 100 [__]", it cannot be reverted to its pre-applied state, so please be forewarned.
+ed0df424	■ Regarding Season 1-2 Skill Augmentation & Job Training Full Unlock [__]
+f371207b	*Please note that this has no effect on "Augments" unlocked via "Secret Augments" or "Skill Augmentation".
+f49fae70	*After purchasing the Orb for Full Dragon Force Augmentation, it will arrive attached to an in-game mail.<1/> Furthermore, after taking the attached Orb for Full Dragon Force Augmentation from that mail, talking to the NPC "Joseph" located in The White Dragon Temple with the target vocation will add the item "Complete Augmentation of Dragon Force" to the menu.
+f5f09c1f	(1 vocation: 78 Golden Gemstones)
+f61e5a27	The job training for the Arisen and Main Pawn's target vocation will be completely cleared. In addition, custom skills and augments learnable via "Skill Augmentation" can also be learned in a state where job training is completed.
+f6a4a061	- The "Orb to Reach Lv. 100 [__]", the "Orb for Full Dragon Force Augmentation", and "Season 1-2 Skill Augmentation & Job Training Full Unlock [__]" will arrive together in a single email attached after purchase.
+f97ff4dc	* After purchasing the product, if you talk to the NPC "Joseph" with a vocation different from the product target vocation taken from the mail, the above item will not be displayed in the menu.<1/> (Example: Even if you purchase "Orb to reach Lv.100 [Fighter]" and take the relevant product from the mail, when your vocation is "Hunter" instead of "Fighter", the item will not be displayed even if you talk to NPC "Joseph")
+fa2274ad	- When using the "Orb to reach Lv.100 [XX]", ununlocked "Core Skills" will also be acquired.
+fe68daff	Orb to reach Lv.100<1/><2>At purchase</2>
+ff430a99	■ Regarding the "Orb to reach Lv.100 [XX]"

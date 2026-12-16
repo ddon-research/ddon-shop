@@ -1,7 +1,9 @@
 import React, { useEffect, useState } from 'react';
+import { useLocale } from '@site/src/components/locale';
 
 export default function PageTopButton() {
   const [visible, setVisible] = useState(false);
+  const { words } = useLocale();
 
   useEffect(() => {
     const onScroll = () => setVisible(window.scrollY > 150);
@@ -15,7 +17,7 @@ export default function PageTopButton() {
       <button
         type="button"
         className="pm-pagetop"
-        aria-label="ページTOPへ戻る"
+        aria-label={words.pageTop}
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
       />
     </div>

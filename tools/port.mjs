@@ -2,6 +2,7 @@
 //   1. Docusaurus MDX docs (docs/**, sidebars.generated.json, src/data/*.generated.json, static/img/**)
 //   2. Self-contained NetFront 3.5 HTML 4.01 in-game site (static/ingame/** -> build-server/ingame/**)
 // Run: node tools/port.mjs (or via npm run port / build:server).
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import posixpath from 'node:path/posix';
@@ -13,14 +14,20 @@ const archRoot = path.join(root, 'archive');
 const recoveredRoot = path.join(root, 'recovered');
 const shopRoot = path.join(archRoot, 'shop');
 const docsDir = path.join(root, 'docs');
+const i18nDir = path.join(root, 'i18n', 'en');
+const enDocsDir = path.join(i18nDir, 'docusaurus-plugin-content-docs', 'current');
 const staticImg = path.join(root, 'static', 'img');
 const ingameDir = path.join(root, 'static', 'ingame');
+const ingameEnDir = path.join(root, 'static', 'ingame-en');
 const ingameImg = path.join(ingameDir, 'img');
 const ingameAssetBase = (process.env.DDON_SHOP_INGAME_BASE || '/ddon-shop/ingame/').replace(/\/?$/, '/');
 const webBaseUrl = (process.env.DDON_SHOP_BASE_URL || '/ddon-shop/').replace(/\/?$/, '/');
 const isServerBuild = process.env.DDON_SHOP_BASE_URL === '/web/shop/' || ingameAssetBase === '/web/shop/';
+const ingameEnAssetBase = (process.env.DDON_SHOP_INGAME_EN_BASE || (isServerBuild ? '/web/shop/en/' : webBaseUrl + 'ingame-en/')).replace(/\/?$/, '/');
 const manualWebBase = (process.env.DDON_MANUAL_WEB_BASE || (isServerBuild ? '/web/manual/' : 'https://ddon-research.github.io/ddon-manual/')).replace(/\/?$/, '/');
+const manualEnWebBase = (process.env.DDON_MANUAL_EN_WEB_BASE || (isServerBuild ? '/web/manual/en/' : 'https://ddon-research.github.io/ddon-manual/en/')).replace(/\/?$/, '/');
 const manualIngameBase = (process.env.DDON_MANUAL_INGAME_BASE || (ingameAssetBase === '/web/shop/' ? '/web/manual/nojs/' : '/ddon-manual/')).replace(/\/?$/, '/');
+const manualEnIngameBase = (process.env.DDON_MANUAL_EN_INGAME_BASE || (ingameAssetBase === '/web/shop/' ? '/web/manual/nojs-en/' : '/ddon-manual/nojs-en/')).replace(/\/?$/, '/');
 
 const report = { pages: [], missingImages: new Map(), missingPages: new Map(), external: new Map() };
 const note = (map, key, page) => {
@@ -186,43 +193,154 @@ function attrs(n, skip = []) {
   for (const a of n.attrs || []) {
     if (skip.includes(a.name) || SKIP_ATTR.has(a.name) || a.name.startsWith('on') || a.name.includes(':')) continue;
     const name = RENAME[a.name] || a.name;
-    if (a.name === 'style') out.push(`style=${styleObject(a.value)}`);
-    else if (/[\n\r\t"\\]/.test(a.value)) out.push(`${name}={${JSON.stringify(a.value)}}`);
-    else out.push(`${name}=${JSON.stringify(a.value)}`);
+    const rawVal = CTX && TRANSLATED_ATTRS.has(a.name) && JA.test(a.value) ? translateLabel(a.value) : a.value;
+    if (a.name === 'style') out.push(`style=${styleObject(rawVal)}`);
+    else if (/[\n\r\t"\\]/.test(rawVal)) out.push(`${name}={${JSON.stringify(rawVal)}}`);
+    else out.push(`${name}=${JSON.stringify(rawVal)}`);
   }
   return out.length ? ' ' + out.join(' ') : '';
 }
 
-function jsx(n, fromRel) {
+// ---- the English locale: segments and their translations -----------------------------------
+// Mirrors ddon-manual/tools/port.mjs: inline runs holding Japanese become hashed segments.
+const JA = /[　-ヿ㐀-鿿＀-￯]/;
+const INLINE = new Set(['a', 'span', 'strong', 'b', 'em', 'i', 'u', 'br', 'img', 'font', 'small', 'big', 'sup', 'sub', 's', 'svg', 'label', 'input']);
+const TRANSLATED_ATTRS = new Set(['alt', 'title', 'placeholder']);
+const isInline = (n) => n.nodeName === '#text' || n.nodeName === '#comment'
+  || (INLINE.has(n.tagName) && (n.tagName === 'svg' || (n.childNodes || []).every(isInline)));
+const keyOf = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 8);
+const EN = new Map();
+for (const f of fs.existsSync(path.join(i18nDir, 'text')) ? fs.readdirSync(path.join(i18nDir, 'text')).sort() : []) {
+  if (!f.endsWith('.tsv')) continue;
+  for (const line of fs.readFileSync(path.join(i18nDir, 'text', f), 'utf8').split(/\r?\n/)) {
+    if (!line || line.startsWith('#')) continue;
+    const tab = line.indexOf('\t');
+    if (tab < 0) throw new Error(`i18n/en/text/${f}: no tab in: ${line}`);
+    EN.set(line.slice(0, tab), line.slice(tab + 1));
+  }
+}
+const SEEN = new Map();
+let CTX = null;
+const MISSING_BY_PAGE = [];
+const seenSegment = (src, page) => {
+  const key = keyOf(src);
+  if (!SEEN.has(key)) SEEN.set(key, { src, page });
+  return key;
+};
+
+function translateLabel(ja, page = CTX?.page || '_labels') {
+  const src = ja.replace(/\s+/g, ' ').trim();
+  if (!JA.test(src)) return src;
+  const en = EN.get(seenSegment(src, page));
+  if (en == null) {
+    if (CTX) { CTX.missing++; MISSING_BY_PAGE.push(`${CTX.page}\t${keyOf(src)}\t${src}`); }
+    return ja;
+  }
+  return en;
+}
+
+function runsOf(kids) {
+  const runs = [];
+  let run = null;
+  for (const c of kids) {
+    if (isInline(c)) { if (!run) runs.push(run = []); run.push(c); } else { run = null; runs.push([c]); }
+  }
+  return runs;
+}
+
+function segmentOf(run) {
+  const els = [];
+  const enc = (n) => {
+    if (n.nodeName === '#text') return n.value.replace(/\s+/g, ' ');
+    if (n.nodeName === '#comment') return '';
+    els.push(n);
+    const k = els.length;
+    if (!JA.test(textOf(n)) || n.tagName === 'svg') return `<${k}/>`;
+    return `<${k}>${(n.childNodes || []).map(enc).join('')}</${k}>`;
+  };
+  const full = run.map(enc).join('');
+  return { src: full.trim(), lead: /^\s/.test(full), trail: /\s$/.test(full), els };
+}
+
+function parseEn(en, els, key) {
+  const rootNode = { kids: [] };
+  const stack = [rootNode];
+  for (const tok of en.split(/(<\/?\d+\/?>)/)) {
+    if (!tok) continue;
+    const m = /^<(\/?)(\d+)(\/?)>$/.exec(tok);
+    if (!m) { stack.at(-1).kids.push(tok); continue; }
+    const k = Number(m[2]);
+    if (!els[k - 1]) throw new Error(`i18n/en/text: ${key}: tag ${k} is not in the segment`);
+    if (m[3]) stack.at(-1).kids.push({ k, closed: true });
+    else if (!m[1]) { const node = { k, kids: [] }; stack.at(-1).kids.push(node); stack.push(node); }
+    else if (stack.pop().k !== k) throw new Error(`i18n/en/text: ${key}: tag ${k} closes out of order`);
+  }
+  if (stack.length !== 1) throw new Error(`i18n/en/text: ${key}: a tag is not closed`);
+  return rootNode.kids;
+}
+
+const JSX_R = { node: (n, page, override) => jsx(n, page, override), text: (s) => text(s) };
+function translateRun(run, page, r = JSX_R) {
+  const nodeFn = r.node;
+  const textFn = r.text;
+  const seg = segmentOf(run);
+  if (!JA.test(seg.src)) return run.map((c) => nodeFn(c, page)).join('');
+  const key = seenSegment(seg.src, CTX.page);
+  const en = EN.get(key);
+  if (en == null) {
+    CTX.missing++;
+    MISSING_BY_PAGE.push(`${CTX.page}\t${key}\t${seg.src}`);
+    CTX.raw = true;
+    const ja = run.map((c) => nodeFn(c, page)).join('');
+    CTX.raw = false;
+    return ja;
+  }
+  const draw = (nodes) => nodes.map((x) => {
+    if (typeof x === 'string') return textFn(x);
+    const el = seg.els[x.k - 1];
+    return x.closed ? nodeFn(el, page) : nodeFn(el, page, () => draw(x.kids));
+  }).join('');
+  return (seg.lead ? ' ' : '') + draw(parseEn(en, seg.els, key)) + (seg.trail ? ' ' : '');
+}
+
+function jsxChildren(n, fromRel) {
+  const kids = n.childNodes || [];
+  if (!CTX || CTX.raw || n.tagName === 'style' || n.tagName === 'svg') return kids.map((c) => jsx(c, fromRel)).join('');
+  return runsOf(kids).map((run) => (isInline(run[0]) ? translateRun(run, fromRel, JSX_R) : jsx(run[0], fromRel))).join('');
+}
+
+function jsx(n, fromRel, override) {
   if (n.nodeName === '#text') return NO_TEXT.has(n.parentNode?.tagName) && !n.value.trim() ? '' : text(n.value);
   if (n.nodeName === '#comment') return '';
   const tag = n.tagName;
-  if (!tag) return (n.childNodes || []).map((c) => jsx(c, fromRel)).join('');
+  if (!tag) return jsxChildren(n, fromRel);
   if (tag === 'script') {
     const s = (attr(n, 'src') || '').split('?')[0];
     if (s.endsWith('/notes.js') && notesFragment) {
-      return (notesFragment.childNodes || []).map((c) => jsx(c, '/shop/')).join('');
+      return jsxChildren({ childNodes: notesFragment.childNodes || [], tagName: 'div' }, '/shop/');
     }
     if (!attr(n, 'src')) {
       const lotHtml = expandLotScript(textOf(n));
       if (lotHtml) {
-        return (parseFragment(lotHtml).childNodes || []).map((c) => jsx(c, fromRel)).join('');
+        return jsxChildren({ childNodes: parseFragment(lotHtml).childNodes || [], tagName: 'div' }, fromRel);
       }
     }
     return '';
   }
   if (tag === 'noscript' || tag === 'style' || tag.includes(':')) return '';
-  const kids = () => (n.childNodes || []).map((c) => jsx(c, fromRel)).join('');
+  const kids = override || (() => jsxChildren(n, fromRel));
   if (tag === 'a') {
     const r = resolveLink(attr(n, 'href'), fromRel);
     const rest = attrs(n, ['href', 'target']);
     if (r.kind === 'page') return `<Link to=${JSON.stringify(r.to)}${rest}>${kids()}</Link>`;
     if (r.kind === 'ingame') {
-      return `<a href=${JSON.stringify(webBaseUrl + 'ingame/' + r.subPath + '/' + r.frag)}${rest}>${kids()}</a>`;
+      const base = CTX ? ingameEnAssetBase : webBaseUrl + 'ingame/';
+      return `<a href=${JSON.stringify(base + r.subPath + '/' + r.frag)}${rest}>${kids()}</a>`;
     }
     if (r.kind === 'manual') {
-      const targetUrl = manualWebBase + r.slug + r.frag;
-      return manualWebBase.startsWith('/')
+      const mBase = CTX ? manualEnWebBase : manualWebBase;
+      const targetUrl = mBase + r.slug + r.frag;
+      return mBase.startsWith('/')
         ? `<a href=${JSON.stringify(targetUrl)}${rest}>${kids()}</a>`
         : `<a href=${JSON.stringify(targetUrl)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
     }
@@ -263,41 +381,50 @@ function jsx(n, fromRel) {
 
 // ---- NetFront 3.5 plain HTML serialiser (zero missing images, zero external links, zero scripts) ----
 const escHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-function htmlIngame(n, fromRel) {
+const HTML_R = { node: (n, page, override) => htmlIngame(n, page, override), text: escHtml };
+function htmlIngameChildren(n, fromRel) {
+  const kids = n.childNodes || [];
+  if (!CTX || CTX.raw || n.tagName === 'style' || n.tagName === 'svg') return kids.map((c) => htmlIngame(c, fromRel)).join('');
+  return runsOf(kids).map((run) => (isInline(run[0]) ? translateRun(run, fromRel, HTML_R) : htmlIngame(run[0], fromRel))).join('');
+}
+function htmlIngame(n, fromRel, override) {
   if (n.nodeName === '#text') return escHtml(n.value);
   if (n.nodeName === '#comment') return '';
   const tag = n.tagName;
-  if (!tag) return (n.childNodes || []).map((c) => htmlIngame(c, fromRel)).join('');
+  if (!tag) return htmlIngameChildren(n, fromRel);
   if (tag === 'script') {
     const s = (attr(n, 'src') || '').split('?')[0];
     if (s.endsWith('/notes.js') && notesFragment) {
-      return (notesFragment.childNodes || []).map((c) => htmlIngame(c, '/shop/')).join('');
+      return htmlIngameChildren({ childNodes: notesFragment.childNodes || [], tagName: 'div' }, '/shop/');
     }
     if (!attr(n, 'src')) {
       const lotHtml = expandLotScript(textOf(n));
       if (lotHtml) {
-        return (parseFragment(lotHtml).childNodes || []).map((c) => htmlIngame(c, fromRel)).join('');
+        return htmlIngameChildren({ childNodes: parseFragment(lotHtml).childNodes || [], tagName: 'div' }, fromRel);
       }
     }
     return '';
   }
   if (tag === 'noscript' || tag === 'style' || tag.includes(':')) return '';
-  const kids = () => (n.childNodes || []).map((c) => htmlIngame(c, fromRel)).join('');
+  const kids = override || (() => htmlIngameChildren(n, fromRel));
+  const valOf = (a) => (CTX && TRANSLATED_ATTRS.has(a.name) && JA.test(a.value) ? translateLabel(a.value) : a.value);
   const at = (skip = []) => (n.attrs || [])
     .filter((a) => !skip.includes(a.name) && !SKIP_ATTR.has(a.name) && !a.name.startsWith('on') && !a.name.includes(':'))
-    .map((a) => ` ${a.name}="${a.value.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"`)
+    .map((a) => ` ${a.name}="${valOf(a).replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"`)
     .join('');
   if (tag === 'a') {
     const r = resolveLink(attr(n, 'href'), fromRel);
     if (r.kind === 'anchor') return `<a href="${r.to}"${at(['href', 'target'])}>${kids()}</a>`;
     if (r.kind === 'manual') {
-      const targetUrl = manualIngameBase.endsWith('/nojs/')
-        ? manualIngameBase + (r.slug ? `${r.slug}/index.html` : 'index.html') + r.frag
-        : manualIngameBase + r.slug + r.frag;
+      const mBase = CTX ? manualEnIngameBase : manualIngameBase;
+      const targetUrl = mBase.endsWith('/nojs/') || mBase.endsWith('/nojs-en/')
+        ? mBase + (r.slug ? `${r.slug}/index.html` : 'index.html') + r.frag
+        : mBase + r.slug + r.frag;
       return `<a href="${targetUrl}"${at(['href', 'target'])}>${kids()}</a>`;
     }
     if (r.kind === 'ingame') {
-      return `<a href="${ingameAssetBase}${r.subPath}/index.html${r.frag}"${at(['href', 'target'])}>${kids()}</a>`;
+      const pageBase = CTX ? ingameEnAssetBase : ingameAssetBase;
+      return `<a href="${pageBase}${r.subPath}/index.html${r.frag}"${at(['href', 'target'])}>${kids()}</a>`;
     }
     const parentId = n.parentNode?.tagName === 'li' ? attr(n.parentNode, 'id') || '' : '';
     if (r.kind === 'none' && /^tab\d/.test(parentId)) {
@@ -386,9 +513,12 @@ function readOfficialSidebar() {
 
 // ---- clean output directories -------------------------------------------------------------
 fs.rmSync(docsDir, { recursive: true, force: true });
+fs.rmSync(enDocsDir, { recursive: true, force: true });
 fs.rmSync(staticImg, { recursive: true, force: true });
 fs.rmSync(ingameDir, { recursive: true, force: true });
+fs.rmSync(ingameEnDir, { recursive: true, force: true });
 fs.mkdirSync(docsDir, { recursive: true });
+fs.mkdirSync(enDocsDir, { recursive: true });
 fs.mkdirSync(staticImg, { recursive: true });
 fs.mkdirSync(ingameDir, { recursive: true });
 
@@ -396,7 +526,18 @@ fs.mkdirSync(ingameDir, { recursive: true });
 const titles = {};
 const dates = {};
 const search = [];
+const englishSearch = [];
+const english = { pages: [], untranslated: [] };
 const parsedDocs = {};
+
+const writeMdxDoc = (outDir, id, slug, title, body, comment) => {
+  const outPath = path.join(outDir, id + '.mdx');
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(
+    outPath,
+    ['---', `id: ${JSON.stringify(posixpath.basename(id))}`, `title: ${JSON.stringify(title)}`, `slug: ${JSON.stringify(slug)}`, 'hide_title: true', 'custom_edit_url: null', '---', '', `{/* ${comment} */}`, '', body, ''].join('\n'),
+  );
+};
 
 for (const rel of archivedHtmlFiles) {
   const isIngame = rel.startsWith('ingame/');
@@ -410,16 +551,23 @@ for (const rel of archivedHtmlFiles) {
 
   if (!isIngame) {
     const mdxBody = nodes.map((n) => jsx(n, rel)).join('').replace(/\n{2,}/g, '\n').trim();
-    const wrapped = `<div className=${JSON.stringify('contents shop-pc-doc')}>\n${mdxBody}\n</div>`;
-    const outPath = path.join(docsDir, id + '.mdx');
-    fs.mkdirSync(path.dirname(outPath), { recursive: true });
-    fs.writeFileSync(
-      outPath,
-      ['---', `id: ${JSON.stringify(posixpath.basename(id))}`, `title: ${JSON.stringify(title)}`, `slug: ${JSON.stringify('/' + id)}`, 'hide_title: true', 'custom_edit_url: null', '---', '', `{/* Ported from archive/shop/${rel} by tools/port.mjs */}`, '', wrapped, ''].join('\n'),
-    );
+    writeMdxDoc(docsDir, id, '/' + id, title, `<div className="contents shop-pc-doc">\n${mdxBody}\n</div>`, `Ported from archive/shop/${rel} by tools/port.mjs`);
 
     if (sourcesMap.has(rel)) dates[id] = sourcesMap.get(rel);
     search.push({ id, title, text: nodes.map(textOf).join(' ').replace(/\s+/g, ' ').trim() });
+
+    CTX = { page: id, missing: 0 };
+    const enTitle = translateLabel(title, id);
+    const enBody = nodes.map((n) => jsx(n, rel)).join('').replace(/\n{2,}/g, '\n').trim();
+    const enMissing = CTX.missing;
+    CTX = null;
+    if (enMissing) {
+      english.untranslated.push(id);
+    } else {
+      english.pages.push(id);
+      writeMdxDoc(enDocsDir, id, '/' + id, enTitle, `<div className="contents shop-pc-doc">\n${enBody}\n</div>`, `Translated from archive/shop/${rel} (i18n/en/text)`);
+      englishSearch.push({ id, title: enTitle, text: enBody.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() });
+    }
   }
   report.pages.push(id);
 }
@@ -428,12 +576,18 @@ for (const rel of archivedHtmlFiles) {
 {
   const stone = parsedDocs['payment/stone/top/index.html'];
   const mdxBody = stone.nodes.map((n) => jsx(n, 'payment/stone/top/index.html')).join('').replace(/\n{2,}/g, '\n').trim();
-  const wrapped = `<div className="contents shop-pc-doc">\n${mdxBody}\n</div>`;
-  fs.writeFileSync(
-    path.join(docsDir, 'index.mdx'),
-    ['---', 'id: "index"', 'title: "ショップ＆グッズ"', 'slug: "/"', 'hide_title: true', 'custom_edit_url: null', '---', '', '{/* Landing page mirroring archive/shop/payment/stone/top/index.html */}', '', wrapped, ''].join('\n'),
-  );
+  writeMdxDoc(docsDir, 'index', '/', 'ショップ＆グッズ', `<div className="contents shop-pc-doc">\n${mdxBody}\n</div>`, 'Landing page mirroring archive/shop/payment/stone/top/index.html');
   if (sourcesMap.has('payment/stone/top/index.html')) dates.index = sourcesMap.get('payment/stone/top/index.html');
+
+  CTX = { page: 'index', missing: 0 };
+  const enTitle = translateLabel('ショップ＆グッズ', '_labels');
+  const enBody = stone.nodes.map((n) => jsx(n, 'payment/stone/top/index.html')).join('').replace(/\n{2,}/g, '\n').trim();
+  const enMissing = CTX.missing;
+  CTX = null;
+  if (!enMissing) {
+    writeMdxDoc(enDocsDir, 'index', '/', enTitle, `<div className="contents shop-pc-doc">\n${enBody}\n</div>`, 'Translated landing page mirroring archive/shop/payment/stone/top/index.html');
+    englishSearch.unshift({ id: 'index', title: enTitle, text: enBody.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() });
+  }
 }
 
 // ---- build sidebar and frame breadcrumbs --------------------------------------------------
@@ -478,7 +632,7 @@ for (const id of allDocIds) {
     goodsDocs.push({ type: 'doc', id, label });
     frames[id] = { sectionLabel: 'グッズ', titleClass: 'title_goods', crumbs: [{ label: 'グッズ', id: 'payment/goods/package' }, { label }] };
   } else if (id.startsWith('payment/lot/')) {
-    lotDocs.push({ type: 'doc', id, label });
+    lotDocs.push({ type: 'doc', id, label, key: id });
     frames[id] = { sectionLabel: 'トレジャーズロット', titleClass: 'title_lot', crumbs: [{ label: 'トレジャーズロット一覧', id: 'payment/lot/top' }, { label }] };
   } else {
     extraPayment.push({ type: 'doc', id, label });
@@ -587,8 +741,8 @@ const ingameCssRaw = [
 ].join('\n');
 fs.writeFileSync(path.join(ingameDir, 'ingame.css'), ingameCssRaw);
 
-const renderIngamePage = (title, bodyHtml) => `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
-<html lang="ja">
+const renderIngamePage = (lang, title, bodyHtml) => `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="${lang}">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>${escHtml(title)}</title>
@@ -600,53 +754,96 @@ ${bodyHtml}
 </html>
 `;
 
-// 1. All 29 archived ingame/* pages
-for (const rel of archivedHtmlFiles.filter((r) => r.startsWith('ingame/'))) {
-  const { nodes, title } = parsedDocs[rel];
-  const subRel = rel.slice('ingame/'.length);
-  const out = path.join(ingameDir, subRel);
-  fs.mkdirSync(path.dirname(out), { recursive: true });
-  const bodyHtml = nodes.map((n) => htmlIngame(n, rel)).join('');
-  fs.writeFileSync(out, renderIngamePage(title, bodyHtml));
+function renderIngameSet(locale) {
+  const isEn = locale === 'en';
+  const outRoot = isEn ? ingameEnDir : ingameDir;
+  const pageBase = isEn ? ingameEnAssetBase : ingameAssetBase;
+  fs.mkdirSync(outRoot, { recursive: true });
+  let missingCount = 0;
+
+  const withCtx = (pageId, fn) => {
+    CTX = isEn ? { page: pageId, missing: 0 } : null;
+    const res = fn();
+    if (CTX?.missing) missingCount += CTX.missing;
+    CTX = null;
+    return res;
+  };
+  const trStr = (s, pageId = '_labels') => (isEn ? translateLabel(s, pageId) : s);
+
+  // 1. All 29 archived ingame/* pages
+  for (const rel of archivedHtmlFiles.filter((r) => r.startsWith('ingame/'))) {
+    const { nodes, title, id } = parsedDocs[rel];
+    const subRel = rel.slice('ingame/'.length);
+    const out = path.join(outRoot, subRel);
+    fs.mkdirSync(path.dirname(out), { recursive: true });
+    const { bodyHtml, pageTitle } = withCtx(id, () => ({
+      bodyHtml: nodes.map((n) => htmlIngame(n, rel)).join(''),
+      pageTitle: trStr(title, id),
+    }));
+    fs.writeFileSync(out, renderIngamePage(locale, pageTitle, bodyHtml));
+  }
+
+  // 2. Endpoint pages for DDON URL types (2, 4, 5, 8, 9/10/19, 17, category banner)
+  {
+    const stone = parsedDocs['payment/stone/top/index.html'];
+    const { stoneHtml, stoneTitle } = withCtx('ingame__stone_top', () => ({
+      stoneHtml: stone.nodes.map((n) => htmlIngame(n, 'payment/stone/top/index.html')).join(''),
+      stoneTitle: trStr('ショップ＆グッズ｜黄金石とは'),
+    }));
+    const stoneBody = `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopIngameBody">${stoneHtml}</div></div></div>`;
+    fs.writeFileSync(path.join(outRoot, 'index.html'), renderIngamePage(locale, stoneTitle, stoneBody));
+
+    const c1 = parsedDocs['ingame/course/1/index.html'].doc;
+    const notesBox = find(c1, (x) => x.tagName === 'div' && attr(x, 'id') === 'notes');
+    const cautionBox = find(c1, (x) => x.tagName === 'div' && attr(x, 'id') === 'caution');
+    const { confirmHtml, confirmTitle } = withCtx('ingame/course/1', () => ({
+      confirmHtml: `${notesBox ? htmlIngame(notesBox, 'ingame/course/1/index.html') : ''}${cautionBox ? htmlIngame(cautionBox, 'ingame/course/1/index.html') : ''}`,
+      confirmTitle: trStr('ご購入前の確認・ご注意'),
+    }));
+    fs.writeFileSync(path.join(outRoot, 'confirm.html'), renderIngamePage(locale, confirmTitle, `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopAttentionBody">${confirmHtml}</div></div></div>`));
+
+    const lotTop = parsedDocs['ingame/lot/top/index.html'].doc;
+    const lotNotes = find(lotTop, (x) => x.tagName === 'div' && attr(x, 'id') === 'notes');
+    const lotCaution = find(lotTop, (x) => x.tagName === 'div' && attr(x, 'id') === 'caution');
+    const { dialogHtml, dialogTitle } = withCtx('ingame/lot/top', () => ({
+      dialogHtml: `${lotNotes ? htmlIngame(lotNotes, 'ingame/lot/top/index.html') : ''}${lotCaution ? htmlIngame(lotCaution, 'ingame/lot/top/index.html') : ''}`,
+      dialogTitle: trStr('ご利用上の注意'),
+    }));
+    fs.writeFileSync(path.join(outRoot, 'dialog.html'), renderIngamePage(locale, dialogTitle, `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopAttentionBody">${dialogHtml}</div></div></div>`));
+
+    const { chargeHtml, chargeTitle } = withCtx('_labels', () => ({
+      chargeTitle: trStr('CAPチャージ'),
+      chargeHtml: `<h2 class="purpose">${escHtml(trStr('黄金石・CAPチャージ'))}</h2><p class="mb10">${escHtml(trStr('このサーバーでは課金決済は行われません。黄金石や各コースの詳細はショップ一覧からご覧いただけます。'))}</p><p><a href="${pageBase}index.html">${escHtml(trStr('黄金石・利用可能サービス一覧へ'))}</a></p>`,
+    }));
+    fs.writeFileSync(path.join(outRoot, 'charge.html'), renderIngamePage(locale, chargeTitle, `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopIngameBody">${chargeHtml}</div></div></div>`));
+
+    const { cogHtml, cogTitle } = withCtx('_labels', () => ({
+      cogTitle: trStr('オンラインショップ情報'),
+      cogHtml: `<h2 class="purpose">${escHtml(trStr('ショップインフォメーション'))}</h2><p class="mb10">${escHtml(trStr('DDON オンラインショップのご案内ページです。'))}</p><p><a href="${pageBase}index.html">${escHtml(trStr('黄金石・利用可能サービス一覧へ'))}</a></p>`,
+    }));
+    fs.writeFileSync(path.join(outRoot, 'cog.html'), renderIngamePage(locale, cogTitle, `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopIngameBody">${cogHtml}</div></div></div>`));
+
+    const lotIcon = resolveArchiveAsset('/shop/img/payment/icon_lot.png', 'index.html');
+    if (lotIcon && !lotIcon.missing) copyIngameImage(lotIcon);
+    const { bannerTitle } = withCtx('_labels', () => ({ bannerTitle: trStr('カテゴリ') }));
+    const bannerBody = `<div style="width:130px;padding:8px 2px;text-align:center;">${lotIcon && !lotIcon.missing ? `<img src="${ingameAssetBase}img/${lotIcon.rel}" width="64" height="64" alt=""><br>` : ''}<strong style="color:#a39a72;font-size:12px;">Online Shop</strong></div>`;
+    fs.writeFileSync(path.join(outRoot, 'banner.html'), renderIngamePage(locale, bannerTitle, bannerBody));
+
+    const { eventTitle, eventLead } = withCtx('_labels', () => ({
+      eventTitle: trStr('イベント情報'),
+      eventLead: trStr('レスタニアへようこそ'),
+    }));
+    const eventBody = `<div style="padding:12px;text-align:center;"><h2 style="color:#a39a72;font-size:16px;margin:0 0 6px;">Dragon's Dogma Online</h2><p style="margin:0;color:#dad7d7;font-size:13px;">${escHtml(eventLead)}</p></div>`;
+    fs.writeFileSync(path.join(outRoot, 'event-banner.html'), renderIngamePage(locale, eventTitle, eventBody));
+  }
+  return missingCount;
 }
 
-// 2. Endpoint pages for DDON URL types (2, 4, 5, 8, 9/10/19, 17, category banner)
-{
-  const stone = parsedDocs['payment/stone/top/index.html'];
-  const stoneBody = `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopIngameBody">${stone.nodes.map((n) => htmlIngame(n, 'payment/stone/top/index.html')).join('')}</div></div></div>`;
-  fs.writeFileSync(path.join(ingameDir, 'index.html'), renderIngamePage('ショップ＆グッズ｜黄金石とは', stoneBody));
-
-  // Type 4: confirm.html (from course/1 notes + caution)
-  const c1 = parsedDocs['ingame/course/1/index.html'].doc;
-  const notesBox = find(c1, (x) => x.tagName === 'div' && attr(x, 'id') === 'notes');
-  const cautionBox = find(c1, (x) => x.tagName === 'div' && attr(x, 'id') === 'caution');
-  const confirmBody = `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopAttentionBody">${notesBox ? htmlIngame(notesBox, 'ingame/course/1/index.html') : ''}${cautionBox ? htmlIngame(cautionBox, 'ingame/course/1/index.html') : ''}</div></div></div>`;
-  fs.writeFileSync(path.join(ingameDir, 'confirm.html'), renderIngamePage('ご購入前の確認・ご注意', confirmBody));
-
-  // Type 5: dialog.html (terms & lot caution)
-  const lotTop = parsedDocs['ingame/lot/top/index.html'].doc;
-  const lotNotes = find(lotTop, (x) => x.tagName === 'div' && attr(x, 'id') === 'notes');
-  const lotCaution = find(lotTop, (x) => x.tagName === 'div' && attr(x, 'id') === 'caution');
-  const dialogBody = `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopAttentionBody">${lotNotes ? htmlIngame(lotNotes, 'ingame/lot/top/index.html') : ''}${lotCaution ? htmlIngame(lotCaution, 'ingame/lot/top/index.html') : ''}</div></div></div>`;
-  fs.writeFileSync(path.join(ingameDir, 'dialog.html'), renderIngamePage('ご利用上の注意', dialogBody));
-
-  // Type 8: charge.html
-  const chargeBody = `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopIngameBody"><h2 class="purpose">黄金石・CAPチャージ</h2><p class="mb10">このサーバーでは課金決済は行われません。黄金石や各コースの詳細はショップ一覧からご覧いただけます。</p><p><a href="${ingameAssetBase}index.html">黄金石・利用可能サービス一覧へ</a></p></div></div></div>`;
-  fs.writeFileSync(path.join(ingameDir, 'charge.html'), renderIngamePage('CAPチャージ', chargeBody));
-
-  // Types 9, 10, 19: cog.html
-  const cogBody = `<div id="shopIngame"><div class="_parts_informationArticle"><div class="shopIngameBody"><h2 class="purpose">ショップインフォメーション</h2><p class="mb10">DDON オンラインショップのご案内ページです。</p><p><a href="${ingameAssetBase}index.html">黄金石・利用可能サービス一覧へ</a></p></div></div></div>`;
-  fs.writeFileSync(path.join(ingameDir, 'cog.html'), renderIngamePage('オンラインショップ情報', cogBody));
-
-  // 134x520 category vertical banner
-  const lotIcon = resolveArchiveAsset('/shop/img/payment/icon_lot.png', 'index.html');
-  if (lotIcon && !lotIcon.missing) copyIngameImage(lotIcon);
-  const bannerBody = `<div style="width:130px;padding:8px 2px;text-align:center;">${lotIcon && !lotIcon.missing ? `<img src="${ingameAssetBase}img/${lotIcon.rel}" width="64" height="64" alt=""><br>` : ''}<strong style="color:#a39a72;font-size:12px;">Online Shop</strong></div>`;
-  fs.writeFileSync(path.join(ingameDir, 'banner.html'), renderIngamePage('カテゴリ', bannerBody));
-
-  // Type 17: 610x220 event banner
-  const eventBody = `<div style="padding:12px;text-align:center;"><h2 style="color:#a39a72;font-size:16px;margin:0 0 6px;">Dragon's Dogma Online</h2><p style="margin:0;color:#dad7d7;font-size:13px;">レスタニアへようこそ</p></div>`;
-  fs.writeFileSync(path.join(ingameDir, 'event-banner.html'), renderIngamePage('イベント情報', eventBody));
+renderIngameSet('ja');
+// Extract any remaining English segments from ingame/ pages, and write ingame-en/ if complete.
+const ingameMissing = renderIngameSet('en');
+if (ingameMissing > 0) {
+  fs.rmSync(ingameEnDir, { recursive: true, force: true });
 }
 
 // 3. mapping.json for ddon-s2-server (/web/shop/item?category=...&id=... / lineupid=...)
@@ -696,12 +893,71 @@ if (badIngameRefs.length) {
   throw new Error(`NetFront integrity check failed:\n  ${badIngameRefs.join('\n  ')}`);
 }
 
+// ---- English labels, frame, sidebar JSON, search index, and source TSVs -----------------
+const LABELS = new Map();
+const LABELS_EN = {};
+const labelEn = (ja) => {
+  const src = ja.replace(/\s+/g, ' ').trim();
+  if (!JA.test(src)) return src;
+  LABELS.set(keyOf(src), src);
+  const en = translateLabel(ja, '_labels');
+  LABELS_EN[src] = en;
+  return en;
+};
+// Include navbar dropdown short labels so ShopDropdown translates cleanly from i18n/en/text.
+for (const extra of ['黄金石', 'パスポート', '戦闘', 'その他（Web）']) labelEn(extra);
+
+const sidebarJson = {};
+const walkSidebar = (items) => {
+  for (const x of items) {
+    if (typeof x === 'string') continue;
+    const kind = x.type === 'category' ? 'category' : x.type === 'link' ? 'link' : 'doc';
+    if (x.label) sidebarJson[`sidebar.shop.${kind}.${x.key || x.label}`] = { message: labelEn(x.label) };
+    if (x.items) walkSidebar(x.items);
+  }
+};
+walkSidebar(sidebar);
+
+const framesEn = {};
+for (const [id, f] of Object.entries(frames)) {
+  framesEn[id] = {
+    sectionLabel: labelEn(f.sectionLabel),
+    titleClass: f.titleClass,
+    crumbs: f.crumbs.map((c) => ({ ...c, label: labelEn(c.label) })),
+  };
+}
+
+fs.mkdirSync(path.join(i18nDir, 'docusaurus-plugin-content-docs'), { recursive: true });
+fs.writeFileSync(path.join(i18nDir, 'docusaurus-plugin-content-docs', 'current.json'), JSON.stringify(sidebarJson, null, 2) + '\n');
+const sourceDir = path.join(i18nDir, 'source');
+fs.rmSync(sourceDir, { recursive: true, force: true });
+fs.mkdirSync(sourceDir, { recursive: true });
+const byPage = new Map();
+for (const [key, { src, page }] of SEEN) {
+  if (!byPage.has(page)) byPage.set(page, []);
+  byPage.get(page).push(`${key}\t${src}${EN.has(key) ? '' : '\t(untranslated)'}`);
+}
+const labelLines = new Map((byPage.get('_labels') || []).map((l) => [l.split('\t')[0], l]));
+for (const [key, src] of LABELS) {
+  if (!labelLines.has(key)) labelLines.set(key, `${key}\t${src}${EN.has(key) ? '' : '\t(untranslated)'}`);
+}
+byPage.set('_labels', [...labelLines.values()]);
+for (const [page, segLines] of byPage) {
+  const safeName = page.replace(/\//g, '__');
+  fs.writeFileSync(path.join(sourceDir, safeName + '.tsv'), segLines.join('\n') + '\n');
+}
+fs.writeFileSync(path.join(sourceDir, '_missing.tsv'), [...new Set(MISSING_BY_PAGE)].join('\n') + '\n');
+const unused = [...EN.keys()].filter((k) => !SEEN.has(k));
+
 // ---- write generated JSON files and MISSING.md --------------------------------------------
 fs.mkdirSync(path.join(root, 'src', 'data'), { recursive: true });
 fs.writeFileSync(path.join(root, 'sidebars.generated.json'), JSON.stringify({ shop: sidebar }, null, 2) + '\n');
 fs.writeFileSync(path.join(root, 'src', 'data', 'frame.generated.json'), JSON.stringify(frames, null, 2) + '\n');
+fs.writeFileSync(path.join(root, 'src', 'data', 'frame.en.generated.json'), JSON.stringify(framesEn, null, 2) + '\n');
+fs.writeFileSync(path.join(root, 'src', 'data', 'labels.en.generated.json'), JSON.stringify(LABELS_EN, null, 2) + '\n');
 fs.writeFileSync(path.join(root, 'src', 'data', 'dates.generated.json'), JSON.stringify(dates, null, 2) + '\n');
 fs.writeFileSync(path.join(root, 'static', 'search-index.json'), JSON.stringify(search));
+fs.writeFileSync(path.join(root, 'static', 'search-index.en.json'), JSON.stringify(englishSearch));
 
 const lines = [
   '# What the port could not carry',
@@ -719,4 +975,5 @@ table('Missing pages', report.missingPages);
 table('External links (kept as text, no request)', report.external);
 fs.writeFileSync(path.join(root, 'MISSING.md'), lines.join('\n'));
 
+console.log(`english: ${english.pages.length} web pages translated, ${english.untranslated.length} left; ingameMissing=${ingameMissing}; ${EN.size} segments translated, ${[...SEEN.keys()].filter((k) => !EN.has(k)).length} untranslated, ${unused.length} unused`);
 console.log(`${report.pages.length} shop pages ported (${copiedWeb.size} web images, ${copiedIngame.size} ingame images), ${report.missingImages.size} missing images, ${report.missingPages.size} missing pages, ${report.external.size} external links`);

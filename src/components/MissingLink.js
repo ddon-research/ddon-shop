@@ -1,8 +1,10 @@
 import React from 'react';
+import { useLocale } from '@site/src/components/locale';
 
 export default function MissingLink({ page, children }) {
+  const { words } = useLocale();
   return (
-    <span className="missing-link" title={`未保存のページ: ${page}`}>
+    <span className="missing-link" title={words.missingPage(page)}>
       {children}
     </span>
   );

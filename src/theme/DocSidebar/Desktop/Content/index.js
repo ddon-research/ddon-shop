@@ -3,6 +3,7 @@ import Content from '@theme-original/DocSidebar/Desktop/Content';
 import SearchBox from '@site/src/components/SearchBox';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import { useLocation } from '@docusaurus/router';
+import { useLocale } from '@site/src/components/locale';
 
 function revealActive(root) {
   const menu = root && root.querySelector(':scope > .pm-sidebar-scroll');
@@ -20,6 +21,7 @@ function revealActive(root) {
 export default function ContentWrapper(props) {
   const root = useRef(null);
   const { pathname } = useLocation();
+  const { words } = useLocale();
   useEffect(() => {
     const frame = requestAnimationFrame(() => revealActive(root.current));
     return () => cancelAnimationFrame(frame);
@@ -32,7 +34,7 @@ export default function ContentWrapper(props) {
           src={useBaseUrl('/img/shop/parts/_parts_leftClm_head.jpg')}
           width="255"
           height="66"
-          alt="Shop & Goods ショップ＆グッズ"
+          alt={words.title}
         />
         <div className="cat_head_border">
           <div className="inr" />
@@ -45,7 +47,7 @@ export default function ContentWrapper(props) {
         <Content {...props} />
         <div className="pm-sidebar-sns">
           <div className="pm-sns-head">
-            <div className="title_sns">SNSでも運営情報を配信しています</div>
+            <div className="title_sns">{words.snsHead}</div>
           </div>
           <ul>
             <li className="twitter">

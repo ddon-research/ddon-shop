@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Link from '@docusaurus/Link';
 import DefaultNavbarItem from '@theme-original/NavbarItem/DefaultNavbarItem';
+import { useLocale } from '@site/src/components/locale';
 import sidebars from '@site/sidebars.generated.json';
 
 const SKIP_CATEGORIES = new Set(['インゲーム詳細ページ', 'グッズ', 'トレジャーズロット履歴', 'その他（Web）']);
@@ -39,6 +40,7 @@ const MENU_ENTRIES = buildMenu();
 
 export default function ShopDropdown({ type: _type, ...props }) {
   const [open, setOpen] = useState(false);
+  const { trLabel } = useLocale();
 
   if (props.mobile) {
     return <DefaultNavbarItem {...props} />;
@@ -59,17 +61,17 @@ export default function ShopDropdown({ type: _type, ...props }) {
           >
             {item.to ? (
               <Link to={item.to} onClick={() => setOpen(false)}>
-                {item.label}
+                {trLabel(item.label)}
               </Link>
             ) : (
               <>
-                <span className="pm-gnavi-shop-label">{item.label}</span>
+                <span className="pm-gnavi-shop-label">{trLabel(item.label)}</span>
                 {item.items?.length ? (
                   <ul className="pm-gnavi-shop-sub">
                     {item.items.map((sub) => (
                       <li key={sub.id}>
                         <Link to={sub.to} onClick={() => setOpen(false)}>
-                          {sub.label}
+                          {trLabel(sub.label)}
                         </Link>
                       </li>
                     ))}
