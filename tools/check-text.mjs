@@ -43,6 +43,7 @@ function text(nodes) {
     }
     if (n.tagName === 'style' || n.nodeName === '#comment') return;
     if (n.tagName === 'span' && hasClass(n, 'missing-img')) return;
+    if (n.tagName === 'div' && hasClass(n, 'youtube-movie-placeholder')) return;
     for (const c of n.childNodes || []) visit(c);
   };
   nodes.forEach(visit);

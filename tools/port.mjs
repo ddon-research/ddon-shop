@@ -29,6 +29,40 @@ const manualEnWebBase = (process.env.DDON_MANUAL_EN_WEB_BASE || (isServerBuild ?
 const manualIngameBase = (process.env.DDON_MANUAL_INGAME_BASE || (ingameAssetBase === '/web/shop/' ? '/web/manual/nojs/' : '/ddon-manual/')).replace(/\/?$/, '/');
 const manualEnIngameBase = (process.env.DDON_MANUAL_EN_INGAME_BASE || (ingameAssetBase === '/web/shop/' ? '/web/manual/nojs-en/' : '/ddon-manual/nojs-en/')).replace(/\/?$/, '/');
 
+const ytStatusPath = path.join(root, 'src', 'data', 'youtube-status.json');
+const ytStatus = fs.existsSync(ytStatusPath)
+  ? JSON.parse(fs.readFileSync(ytStatusPath, 'utf8'))
+  : { videos: {}, channels: {} };
+
+function resolveYoutubeUrl(rawUrl) {
+  const vm = /^(?:https?:)?\/\/(?:www\.|m\.)?(?:youtube\.com\/watch\?[^"'`\s]*?v=|youtu\.be\/|youtube\.com\/embed\/)([A-Za-z0-9_-]{11})/i.exec(rawUrl);
+  if (vm) {
+    const vid = vm[1];
+    const entry = ytStatus.videos?.[vid];
+    const canonical = `https://www.youtube.com/watch?v=${vid}`;
+    const isLive = entry ? !!entry.live : true;
+    return {
+      isYoutube: true,
+      isLive,
+      url: isLive ? canonical : `https://web.archive.org/web/*/${canonical}`,
+      title: entry?.title || '',
+    };
+  }
+  const cm = /^(?:https?:)?\/\/(?:www\.)?youtube\.com\/user\/([A-Za-z0-9_-]+)/i.exec(rawUrl);
+  if (cm) {
+    const cname = cm[1];
+    const canonical = `https://www.youtube.com/user/${cname}`;
+    const isLive = ytStatus.channels?.[cname] !== undefined ? !!ytStatus.channels[cname] : true;
+    return {
+      isYoutube: true,
+      isLive,
+      url: isLive ? canonical : `https://web.archive.org/web/*/${canonical}`,
+      title: '',
+    };
+  }
+  return { isYoutube: false };
+}
+
 const report = { pages: [], missingImages: new Map(), missingPages: new Map(), external: new Map() };
 const note = (map, key, page) => {
   if (!map.has(key)) map.set(key, new Set());
@@ -335,9 +369,22 @@ function jsx(n, fromRel, override) {
       return jsxChildren({ childNodes: notesFragment.childNodes || [], tagName: 'div' }, '/shop/');
     }
     if (!attr(n, 'src')) {
-      const lotHtml = expandLotScript(textOf(n));
+      const scriptText = textOf(n);
+      const lotHtml = expandLotScript(scriptText);
       if (lotHtml) {
         return jsxChildren({ childNodes: parseFragment(lotHtml).childNodes || [], tagName: 'div' }, fromRel);
+      }
+      const ym = /setYoutubeMovie\(\s*["']([A-Za-z0-9_-]{11})["']\s*\)/.exec(scriptText);
+      if (ym) {
+        const vid = ym[1];
+        const yt = resolveYoutubeUrl(`https://www.youtube.com/watch?v=${vid}`);
+        if (yt.isLive) {
+          return `<div className="youtubeBox"><iframe src=${JSON.stringify(`https://www.youtube-nocookie.com/embed/${vid}?rel=0`)} title=${JSON.stringify(CTX ? 'YouTube Video' : (yt.title || vid))} frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen loading="lazy" /></div>`;
+        }
+        if (CTX) {
+          return `<div className="youtube-movie-placeholder">YouTube Video (<code>${vid}</code> / unavailable) — <a href=${JSON.stringify(yt.url)} target="_blank" rel="noopener noreferrer">Wayback Machine</a></div>`;
+        }
+        return `<div className="youtube-movie-placeholder">YouTube動画 (<code>${vid}</code> / 非公開・削除済み) — <a href=${JSON.stringify(yt.url)} target="_blank" rel="noopener noreferrer">Wayback Machine</a></div>`;
       }
     }
     return '';
@@ -366,6 +413,10 @@ function jsx(n, fromRel, override) {
     }
     if (r.kind === 'external') {
       note(report.external, r.to, fromRel);
+      const yt = resolveYoutubeUrl(r.to);
+      if (yt.isYoutube) {
+        return `<a className="external-link" href=${JSON.stringify(yt.url)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
+      }
       return `<span className="external-link">${kids()}</span>`;
     }
     const parentId = n.parentNode?.tagName === 'li' ? attr(n.parentNode, 'id') || '' : '';

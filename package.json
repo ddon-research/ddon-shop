@@ -11,6 +11,7 @@
     "build": "docusaurus build && node tools/check-external.mjs build && node tools/check-text.mjs build",
     "build:server": "cross-env DDON_SHOP_INGAME_BASE=/web/shop/ node tools/port.mjs && cross-env DDON_SHOP_BASE_URL=/web/shop/ docusaurus build --out-dir build-server && node tools/check-external.mjs build-server https://ddon-research.github.io/web/shop && node tools/check-text.mjs build-server",
     "check-external": "node tools/check-external.mjs build",
+    "check:youtube": "node tools/check-youtube.mjs",
     "serve": "docusaurus serve",
     "clear": "docusaurus clear"
   },

@@ -16,6 +16,9 @@ const NOT_REQUESTS = [
   /^https:\/\/web\.archive\.org\/web\/\*\/https:\/\/(?:twitter\.com\/DDO_official_JP|www\.facebook\.com\/ddo\.capcom)$/,
   /^https:\/\/ddon-research\.github\.io\/ddon-manual(?:\/|$)/,
   /^https:\/\/docusaurus\.io\/docs\/docusaurus\.config\.js\/#baseUrl$/,
+  /^https:\/\/www\.youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/,
+  /^https:\/\/www\.youtube-nocookie\.com\/embed\/[A-Za-z0-9_-]{11}(?:\?[^"'`\s]*)?$/,
+  /^https:\/\/web\.archive\.org\/web\/\*\/https:\/\/www\.youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/,
 ];
 
 const URL_IN_HTML = /(?:href|src|srcset|action|content|poster|data)\s*=\s*["']([^"']*)["']/gi;
