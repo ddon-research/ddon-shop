@@ -167,8 +167,26 @@
   "sidebar.shop.doc.payment/lot/22": {
     "message": "Holy Iron Hammer"
   },
+  "sidebar.shop.doc.payment/lot/23": {
+    "message": "Novice Priest's Fun Bag"
+  },
+  "sidebar.shop.doc.payment/lot/24": {
+    "message": "Tomboy Arisen's Fun Bag"
+  },
+  "sidebar.shop.doc.payment/lot/25": {
+    "message": "Enchanting Swimsuit"
+  },
   "sidebar.shop.doc.payment/lot/27": {
     "message": "Heroic Wave"
+  },
+  "sidebar.shop.doc.payment/lot/28": {
+    "message": "Anniversary Lot"
+  },
+  "sidebar.shop.doc.payment/lot/35": {
+    "message": "True Prodigal Arisen's Fun Bag"
+  },
+  "sidebar.shop.doc.payment/lot/36": {
+    "message": "True Maiden's Fun Bag"
   },
   "sidebar.shop.doc.payment/lot/37": {
     "message": "Obsidian Sword Flash"
@@ -184,6 +202,9 @@
   },
   "sidebar.shop.doc.payment/lot/46": {
     "message": "Vice Commander's Lucky Bag"
+  },
+  "sidebar.shop.doc.payment/lot/47": {
+    "message": "Reminiscence of Fierce Flames"
   },
   "sidebar.shop.doc.payment/lot/48": {
     "message": "Emerald Radiant Blade"
@@ -208,6 +229,21 @@
   },
   "sidebar.shop.doc.payment/lot/55": {
     "message": "Pioneer of the Blue Storm"
+  },
+  "sidebar.shop.doc.payment/lot/56": {
+    "message": "Vast Rainstorm"
+  },
+  "sidebar.shop.doc.payment/lot/57": {
+    "message": "Sovereign's Radiance"
+  },
+  "sidebar.shop.doc.payment/lot/58": {
+    "message": "Radiance of Dawn (Male)"
+  },
+  "sidebar.shop.doc.payment/lot/59": {
+    "message": "Radiance of Dawn (Female)"
+  },
+  "sidebar.shop.doc.payment/lot/60": {
+    "message": "Military Expedition Inciter"
   },
   "sidebar.shop.doc.payment/lot/61": {
     "message": "Master Craftsman's Vestments"
@@ -236,6 +272,12 @@
   "sidebar.shop.doc.payment/lot/67": {
     "message": "Red Fierce Commander's Goodie Bag"
   },
+  "sidebar.shop.doc.payment/lot/68": {
+    "message": "Blazing Realm"
+  },
+  "sidebar.shop.doc.payment/lot/69": {
+    "message": "Crimson Knight's Battle Armor"
+  },
   "sidebar.shop.doc.payment/lot/70": {
     "message": "[Male] Enchanting Swimsuit 2018"
   },
@@ -256,6 +298,15 @@
   },
   "sidebar.shop.doc.payment/lot/76": {
     "message": "Silver Battle Attire"
+  },
+  "sidebar.shop.doc.payment/lot/77": {
+    "message": "Arms of the Water God"
+  },
+  "sidebar.shop.doc.payment/lot/78": {
+    "message": "[Male] Generalissimo's Goodie Bag"
+  },
+  "sidebar.shop.doc.payment/lot/79": {
+    "message": "[Female] Female Warrior's Goodie Bag"
   },
   "sidebar.shop.category.その他（Web）": {
     "message": "Other (Web)"

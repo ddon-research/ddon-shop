@@ -325,9 +325,45 @@
         },
         {
           "type": "doc",
+          "id": "payment/lot/23",
+          "label": "神官見習いのお楽しみ袋",
+          "key": "payment/lot/23"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/24",
+          "label": "おてんば覚者のお楽しみ袋",
+          "key": "payment/lot/24"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/25",
+          "label": "魅惑の水着",
+          "key": "payment/lot/25"
+        },
+        {
+          "type": "doc",
           "id": "payment/lot/27",
           "label": "豪傑の波動",
           "key": "payment/lot/27"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/28",
+          "label": "アニバーサリーロット",
+          "key": "payment/lot/28"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/35",
+          "label": "真・放蕩覚者のお楽しみ袋",
+          "key": "payment/lot/35"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/36",
+          "label": "真・乙女のお楽しみ袋",
+          "key": "payment/lot/36"
         },
         {
           "type": "doc",
@@ -358,6 +394,12 @@
           "id": "payment/lot/46",
           "label": "副団長のお楽しみ袋",
           "key": "payment/lot/46"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/47",
+          "label": "猛炎の追憶",
+          "key": "payment/lot/47"
         },
         {
           "type": "doc",
@@ -406,6 +448,36 @@
           "id": "payment/lot/55",
           "label": "蒼嵐の先駆者",
           "key": "payment/lot/55"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/56",
+          "label": "広漠の暴風雨",
+          "key": "payment/lot/56"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/57",
+          "label": "覇王の煌き",
+          "key": "payment/lot/57"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/58",
+          "label": "黎明の彩光(男性用)",
+          "key": "payment/lot/58"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/59",
+          "label": "黎明の彩光(女性用)",
+          "key": "payment/lot/59"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/60",
+          "label": "征戦の扇動者",
+          "key": "payment/lot/60"
         },
         {
           "type": "doc",
@@ -463,6 +535,18 @@
         },
         {
           "type": "doc",
+          "id": "payment/lot/68",
+          "label": "熾火の境地",
+          "key": "payment/lot/68"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/69",
+          "label": "真紅騎士の戦装",
+          "key": "payment/lot/69"
+        },
+        {
+          "type": "doc",
           "id": "payment/lot/70",
           "label": "【男性用】魅惑の水着2018",
           "key": "payment/lot/70"
@@ -502,6 +586,24 @@
           "id": "payment/lot/76",
           "label": "白銀の戦装",
           "key": "payment/lot/76"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/77",
+          "label": "水神の兵仗",
+          "key": "payment/lot/77"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/78",
+          "label": "【男性用】総大将のお楽しみ袋",
+          "key": "payment/lot/78"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/79",
+          "label": "【女性用】女戦士のお楽しみ袋",
+          "key": "payment/lot/79"
         }
       ]
     },

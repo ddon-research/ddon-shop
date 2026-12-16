@@ -588,6 +588,45 @@
       }
     ]
   },
+  "payment/lot/23": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "神官見習いのお楽しみ袋"
+      }
+    ]
+  },
+  "payment/lot/24": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "おてんば覚者のお楽しみ袋"
+      }
+    ]
+  },
+  "payment/lot/25": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "魅惑の水着"
+      }
+    ]
+  },
   "payment/lot/27": {
     "sectionLabel": "トレジャーズロット",
     "titleClass": "title_lot",
@@ -598,6 +637,45 @@
       },
       {
         "label": "豪傑の波動"
+      }
+    ]
+  },
+  "payment/lot/28": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "アニバーサリーロット"
+      }
+    ]
+  },
+  "payment/lot/35": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "真・放蕩覚者のお楽しみ袋"
+      }
+    ]
+  },
+  "payment/lot/36": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "真・乙女のお楽しみ袋"
       }
     ]
   },
@@ -663,6 +741,19 @@
       },
       {
         "label": "副団長のお楽しみ袋"
+      }
+    ]
+  },
+  "payment/lot/47": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "猛炎の追憶"
       }
     ]
   },
@@ -783,6 +874,58 @@
       }
     ]
   },
+  "payment/lot/56": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "広漠の暴風雨"
+      }
+    ]
+  },
+  "payment/lot/57": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "覇王の煌き"
+      }
+    ]
+  },
+  "payment/lot/58": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "黎明の彩光(男性用)"
+      }
+    ]
+  },
+  "payment/lot/59": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "黎明の彩光(女性用)"
+      }
+    ]
+  },
   "payment/lot/6": {
     "sectionLabel": "トレジャーズロット",
     "titleClass": "title_lot",
@@ -793,6 +936,19 @@
       },
       {
         "label": "放蕩覚者のお楽しみ袋"
+      }
+    ]
+  },
+  "payment/lot/60": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "征戦の扇動者"
       }
     ]
   },
@@ -913,6 +1069,32 @@
       }
     ]
   },
+  "payment/lot/68": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "熾火の境地"
+      }
+    ]
+  },
+  "payment/lot/69": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "真紅騎士の戦装"
+      }
+    ]
+  },
   "payment/lot/7": {
     "sectionLabel": "トレジャーズロット",
     "titleClass": "title_lot",
@@ -1014,6 +1196,45 @@
       },
       {
         "label": "白銀の戦装"
+      }
+    ]
+  },
+  "payment/lot/77": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "水神の兵仗"
+      }
+    ]
+  },
+  "payment/lot/78": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "【男性用】総大将のお楽しみ袋"
+      }
+    ]
+  },
+  "payment/lot/79": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "【女性用】女戦士のお楽しみ袋"
       }
     ]
   },

@@ -65,8 +65,23 @@ const archivedHtmlFiles = walkFiles(shopRoot)
   .map((p) => path.relative(shopRoot, p).replace(/\\/g, '/'))
   .sort();
 
+const recoveredShopRoot = path.join(recoveredRoot, 'shop');
+const archivedSet = new Set(archivedHtmlFiles);
+const recoveredHtmlFiles = fs.existsSync(recoveredShopRoot)
+  ? walkFiles(recoveredShopRoot)
+      .filter((p) => p.endsWith('.html'))
+      .map((p) => path.relative(recoveredShopRoot, p).replace(/\\/g, '/'))
+      .filter((rel) => !archivedSet.has(rel))
+      .sort()
+  : [];
+const sourceFileMap = new Map([
+  ...archivedHtmlFiles.map((rel) => [rel, path.join(shopRoot, rel)]),
+  ...recoveredHtmlFiles.map((rel) => [rel, path.join(recoveredShopRoot, rel)]),
+]);
+const allHtmlFiles = [...sourceFileMap.keys()].sort();
+
 const docIdOf = (rel) => rel.replace(/\/index\.html$/, '').replace(/\.html$/, '');
-const allDocIds = new Set(archivedHtmlFiles.map(docIdOf));
+const allDocIds = new Set(allHtmlFiles.map(docIdOf));
 const urlDirOf = (rel) => {
   const noIdx = rel.endsWith('/index.html') ? rel.slice(0, -'/index.html'.length) : rel;
   return posixpath.dirname('/shop/' + noIdx) + '/';
@@ -539,10 +554,10 @@ const writeMdxDoc = (outDir, id, slug, title, body, comment) => {
   );
 };
 
-for (const rel of archivedHtmlFiles) {
+for (const rel of allHtmlFiles) {
   const isIngame = rel.startsWith('ingame/');
   const id = docIdOf(rel);
-  const raw = fs.readFileSync(path.join(shopRoot, rel), 'utf8');
+  const raw = fs.readFileSync(sourceFileMap.get(rel), 'utf8');
   const doc = parse(raw);
   const nodes = articleOf(doc, isIngame);
   const title = titleOf(doc, rel);
@@ -773,7 +788,7 @@ function renderIngameSet(locale) {
   const trStr = (s, pageId = '_labels') => (isEn ? translateLabel(s, pageId) : s);
 
   // 1. All 29 archived ingame/* pages
-  for (const rel of archivedHtmlFiles.filter((r) => r.startsWith('ingame/'))) {
+  for (const rel of allHtmlFiles.filter((r) => r.startsWith('ingame/'))) {
     const { nodes, title, id } = parsedDocs[rel];
     const subRel = rel.slice('ingame/'.length);
     const out = path.join(outRoot, subRel);

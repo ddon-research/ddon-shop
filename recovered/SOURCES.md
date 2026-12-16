@@ -317,3 +317,31 @@ User-approved promotional/earlier-edition candidates saved to `shop/img/payment/
 | `sp_ingame/campaign/bnr/lotto/lot_icon_161215_00.jpg` | 128x128 | 13110 | `c3a5d68426dd` | `wikidot.7z` | Index icon `lot44.jpg`: http://ddon.wdfiles.com/local--files/treasurelots:home/lot44.jpg |
 | `sp_ingame/campaign/bnr/lotto/lot_icon_161222_00.jpg` | 128x128 | 13681 | `4b964718f39e` | `wikidot.7z` | Index icon `lot45.jpg`: http://ddon.wdfiles.com/local--files/treasurelots:home/lot45.jpg |
 | `sp_ingame/campaign/bnr/lotto/lot_icon_161222_01.jpg` | 128x128 | 12818 | `75400353ec78` | `wikidot.7z` | Index icon `lot46.jpg`: http://ddon.wdfiles.com/local--files/treasurelots:home/lot46.jpg |
+| `shop/img/payment/icon_lot23.png` | 80x80 | 19287 | `92c1b82c899a` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot23.png |
+| `shop/img/payment/image_lot23_01.jpg` | 640x280 | 128214 | `e65e0ef3af16` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot23/image_lot23_01.jpg |
+| `shop/img/payment/image_lot23_02.jpg` | 640x540 | 122813 | `e6332c19b8f8` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot23/image_lot23_02.jpg |
+| `shop/img/payment/icon_lot24.png` | 80x80 | 19311 | `d975d0ad20da` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot24.png |
+| `shop/img/payment/image_lot24_01.jpg` | 640x280 | 108040 | `f830963e4fa6` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot24/image_lot24_01.jpg |
+| `shop/img/payment/image_lot24_02.jpg` | 640x560 | 86202 | `568b7e8e9f10` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot24/image_lot24_02.jpg |
+| `shop/img/payment/icon_lot25.png` | 160x160 | 69390 | `87f93aafbca5` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot25.png |
+| `shop/img/payment/image_lot25_01.jpg` | 640x280 | 72896 | `5906dd4fcad4` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot25/image_lot25_01.jpg |
+| `shop/img/payment/image_lot25_02.jpg` | 640x580 | 62038 | `638c35a66f57` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot25/image_lot25_02.jpg |
+| `shop/img/payment/icon_lot28.png` | 160x160 | 64747 | `de6d50166e43` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot28.png |
+| `shop/img/payment/icon_lot35.png` | 160x160 | 62652 | `2f933835951b` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot35.png |
+| `shop/img/payment/image_lot35_01.jpg` | 640x280 | 165499 | `9be50aab3ff5` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot35/image_lot35_01.jpg |
+| `shop/img/payment/image_lot35_02.jpg` | 640x570 | 79876 | `2d2637904298` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot35/image_lot35_02.jpg |
+| `shop/img/payment/icon_lot36.png` | 160x160 | 65863 | `893ba5577027` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot36.png |
+| `shop/img/payment/image_lot36_01.jpg` | 640x280 | 161561 | `eafdee30612a` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot36/image_lot36_01.jpg |
+| `shop/img/payment/image_lot36_02.jpg` | 640x560 | 63079 | `7ceb6d4b5f62` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:lot36/image_lot36_02.jpg |
+| `shop/img/payment/icon_lot47.jpg` | 128x128 | 14093 | `5a3d2a39bcd6` | `wikidot.7z` | http://ddon.wdfiles.com/local--files/treasurelots:home/lot47.jpg |
+| `shop/img/payment/image_lot69_01_campaign.jpg` | 512x224 | 59093 | `23dd20a0d7b0` | `mystrikingly-ddon.7z` | Converted WebP->JPG: https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/1173478/image_lot69_01_campaign_tldauy.jpg |
+| `shop/img/payment/image_lot56_01.jpg` | 590x180 | 68174 | `b9bb01cf773d` | `ddon-web-archive` | Official Capcom banner (`info/u/image/1732_4.jpg`): info/detail/2/1732 banner for lot/56 |
+| `shop/img/payment/image_lot56_02.jpg` | 500x360 | 52911 | `b78554760845` | `ddon-web-archive` | Official Capcom banner (`info/u/image/1732_3.jpg`): info/detail/2/1732 showcase for lot/56 |
+| `shop/img/payment/image_lot57_01.jpg` | 640x280 | 145726 | `85bd8707f5e3` | `ddon-web-archive` | Official Capcom banner (`info/u/image/1837_1.jpg`): info/detail/2/1837 banner for lot/57 |
+| `shop/img/payment/image_lot58_01.jpg` | 600x313 | 62811 | `c03c52a2465b` | `ddon-web-archive` | Official Capcom banner (`info/u/image/1837_4.jpg`): info/detail/2/1837 banner for lot/58 (Dawn Radiance Male) |
+| `shop/img/payment/image_lot59_01.jpg` | 600x313 | 62811 | `c03c52a2465b` | `ddon-web-archive` | Official Capcom banner (`info/u/image/1837_4.jpg`): info/detail/2/1837 banner for lot/59 (Dawn Radiance Female) |
+| `shop/img/payment/image_lot60_01.jpg` | 640x280 | 73715 | `c655115c4dc1` | `ddon-web-archive` | Official Capcom banner (`info/u/image/1944_2.jpg`): info/detail/2/1944 banner for lot/60 |
+| `shop/img/payment/image_lot68_01.jpg` | 600x263 | 117521 | `5129a1ba47cf` | `ddon-web-archive` | Official Capcom banner (`info/u/image/2232_1.jpg`): info/detail/2/2232 banner for lot/68 |
+| `shop/img/payment/image_lot69_02.jpg` | 600x263 | 103951 | `ce93a1ce617c` | `ddon-web-archive` | Official Capcom banner (`info/u/image/2232_2.jpg`): info/detail/2/2232 banner for lot/69 |
+| `shop/img/payment/image_lot78_01.jpg` | 600x360 | 50995 | `c27546b86cb4` | `ddon-web-archive` | Official Capcom banner (`info/u/image/2505_2.jpg`): info/detail/2/2505 banner for lot/78 |
+| `shop/img/payment/image_lot79_01.jpg` | 600x360 | 50995 | `c27546b86cb4` | `ddon-web-archive` | Official Capcom banner (`info/u/image/2505_2.jpg`): info/detail/2/2505 banner for lot/79 |
