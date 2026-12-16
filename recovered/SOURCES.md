@@ -294,8 +294,8 @@ User-approved promotional/earlier-edition candidates saved to `shop/img/payment/
 
 | Shop Path | Dimensions | Bytes | SHA-256 (prefix) | Source Archive | Source URL / Notes |
 | :--- | :--- | ---: | :--- | :--- | :--- |
-| `shop/img/payment/image_lot5.jpg` | 464x307 | 46194 | `9634fd2a7ac3` | `4gamer-ddon.7z` | Composite #09 + #08 (https://www.4gamer.net/games/289/G028968/20151216022/TN/004.jpg + https://www.4gamer.net/games/289/G028968/20151216022/TN/008.jpg) |
-| `shop/img/payment/image_lot12.jpg` | 464x307 | 46194 | `9634fd2a7ac3` | `4gamer-ddon.7z` | Composite #09 + #08 (https://www.4gamer.net/games/289/G028968/20151216022/TN/004.jpg + https://www.4gamer.net/games/289/G028968/20151216022/TN/008.jpg) |
+| `shop/img/payment/image_lot5.jpg` | 464x141 | 26175 | `1117502c861f` | `4gamer-ddon.7z` | #08 (https://www.4gamer.net/games/289/G028968/20151216022/TN/008.jpg) |
+| `shop/img/payment/image_lot12.jpg` | 464x141 | 26175 | `1117502c861f` | `4gamer-ddon.7z` | #08 (https://www.4gamer.net/games/289/G028968/20151216022/TN/008.jpg) |
 | `shop/img/payment/image_lot19.jpg` | 640x280 | 102325 | `20255e0e3af3` | `wikidot.7z` | Earlier edition equivalent: http://ddon.wdfiles.com/local--files/treasurelots:lot13/image_lot13.jpg |
 | `shop/img/payment/image_lot54_00.jpg` | 160x160 | 20006 | `5c8d6d09fca3` | `wikidot.7z` | Earlier edition lot25 icon: http://ddon.wdfiles.com/local--files/treasurelots:home/icon_lot25.png |
 | `shop/img/payment/image_lot54_01.jpg` | 512x156 | 43980 | `d5cbfd2712ac` | `4gamer-ddon.7z` | #08 (https://www.4gamer.net/games/289/G028968/20190530115/TN/001.jpg) |
