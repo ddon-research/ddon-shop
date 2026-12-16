@@ -75,11 +75,18 @@ let pages = 0;
 for (const abs of walkHtml(archive).sort()) {
   const rel = path.relative(archive, abs).replace(/\\/g, '/');
   const id = rel.replace(/\/index\.html$/, '').replace(/\.html$/, '');
-  const built = path.join(build, id + '.html');
+  const isIngame = rel.startsWith('ingame/');
+  const built = isIngame ? path.join(build, id, 'index.html') : path.join(build, id + '.html');
   if (!fs.existsSync(built)) { console.error(`check-text: ${id}: no built page at ${built}`); bad++; continue; }
-  const want = text(archived(parse(fs.readFileSync(abs, 'utf8')), rel.startsWith('ingame/')));
-  const art = find(parse(fs.readFileSync(built, 'utf8')), (x) => x.tagName === 'div' && hasClass(x, 'contents'));
-  const got = art ? text([art]) : '';
+  const want = text(archived(parse(fs.readFileSync(abs, 'utf8')), isIngame));
+  const builtDoc = parse(fs.readFileSync(built, 'utf8'));
+  const target = isIngame
+    ? archived(builtDoc, true)
+    : (() => {
+        const art = find(builtDoc, (x) => x.tagName === 'div' && hasClass(x, 'contents'));
+        return art ? [art] : [];
+      })();
+  const got = target.length ? text(target) : '';
   pages++;
   if (want !== got) {
     let i = 0;

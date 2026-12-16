@@ -950,6 +950,3 @@ hr { border: 0; height: 1px; background: #464444; margin: 12px 0; }
 
 ._parts_informationArticle img { max-width: 450px; }
 #shopIngame ._parts_informationArticle img { max-width: 450px; }
-._parts_ui_noteBox { margin: 10px 0; padding: 10px; background: #3c0312; border: 2px solid #f40442; color: #fff; }
-._parts_ui_noteBox p.ttl { margin: 0 0 6px; padding: 0; position: static; font-weight: bold; color: #f40442; }
-._parts_ui_noteBox .read { position: static; }

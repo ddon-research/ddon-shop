@@ -2,7 +2,7 @@
 
 Written by `npm run port` (`tools/port.mjs`); the archive never captured these assets or pages on Wayback Machine (`members.dd-on.jp` cut-off `2019-12-20`). In `static/ingame/`, missing images and scripts are omitted so NetFront 3.5 never stalls.
 
-## Missing images / assets (89)
+## Missing images / assets (86)
 
 | target | referenced by |
 | --- | --- |
@@ -23,7 +23,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/shop/img/payment/icon_lot7.png` | payment/lot/7/index.html |
 | `/shop/img/payment/icon_lot70.jpg` | payment/lot/70/index.html |
 | `/shop/img/payment/icon_lot71.jpg` | payment/lot/71/index.html |
-| `/shop/img/payment/image_kokuzyu.jpg` | ingame/other/8/index.html |
 | `/shop/img/payment/image_lot10.jpg` | payment/lot/10/index.html |
 | `/shop/img/payment/image_lot11.jpg` | payment/lot/11/index.html |
 | `/shop/img/payment/image_lot12.jpg` | payment/lot/12/index.html |
@@ -84,13 +83,11 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/shop/img/payment/image_lot76_01.jpg` | payment/lot/76/index.html |
 | `/shop/img/payment/image_lot76_02.jpg` | payment/lot/76/index.html |
 | `/shop/img/payment/image_lot7_02.jpg` | payment/lot/7/index.html |
-| `/shop/img/payment/image_mandragora.jpg` | ingame/other/2/index.html, payment/other/2/index.html |
-| `/shop/img/payment/image_portion_02.jpg` | ingame/other/10/index.html, ingame/other/9/index.html |
-| `/shop/img/payment/image_portion_03.jpg` | ingame/other/7/index.html, ingame/other/9/index.html, payment/other/7/index.html |
-| `/shop/img/payment/image_portion_04.jpg` | ingame/other/10/index.html, ingame/other/9/index.html |
-| `/shop/img/payment/image_retry.jpg` | ingame/stone/retry/index.html, payment/stone/retry/index.html |
-| `/shop/img/payment/image_specialBoardQuest.jpg` | ingame/other/4/index.html, payment/other/4/index.html |
-| `/shop/img/payment/image_war.jpg` | ingame/other/3/index.html, payment/other/3/index.html |
+| `/shop/img/payment/image_mandragora.jpg` | payment/other/2/index.html |
+| `/shop/img/payment/image_portion_03.jpg` | payment/other/7/index.html |
+| `/shop/img/payment/image_retry.jpg` | payment/stone/retry/index.html |
+| `/shop/img/payment/image_specialBoardQuest.jpg` | payment/other/4/index.html |
+| `/shop/img/payment/image_war.jpg` | payment/other/3/index.html |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_161215_00.jpg` | payment/lot/44/index.html |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_161222_00.jpg` | payment/lot/45/index.html |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_161222_01.jpg` | payment/lot/46/index.html |
@@ -102,7 +99,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | --- | --- |
 | `/info/detail/2/1110` | payment/lot/37/index.html |
 | `/info/detail/2/122` | payment/goods/pc/index.html |
-| `/info/detail/2/1268` | ingame/other/1/index.html, payment/other/1/index.html |
+| `/info/detail/2/1268` | payment/other/1/index.html |
 | `/info/detail/2/1269` | payment/lot/44/index.html |
 | `/info/detail/2/1433` | payment/lot/48/index.html |
 | `/info/detail/2/1712` | payment/lot/55/index.html |
@@ -113,7 +110,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/detail/4/451` | payment/goods/cd/index.html |
 | `/info/detail/4/68` | payment/goods/etc/index.html |
 | `/info/detail/4/945` | payment/goods/accessories/index.html |
-| `/info/special/app_companion/top.html` | ingame/course/1/index.html, payment/course/1/index.html |
+| `/info/special/app_companion/top.html` | payment/course/1/index.html |
 | `/support/inquiry` | payment/goods/card/index.html |
 
 ## External links (kept as text, no request) (10)

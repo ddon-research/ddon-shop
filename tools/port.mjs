@@ -17,6 +17,7 @@ const staticImg = path.join(root, 'static', 'img');
 const ingameDir = path.join(root, 'static', 'ingame');
 const ingameImg = path.join(ingameDir, 'img');
 const ingameAssetBase = (process.env.DDON_SHOP_INGAME_BASE || '/ddon-shop/ingame/').replace(/\/?$/, '/');
+const webBaseUrl = (process.env.DDON_SHOP_BASE_URL || '/ddon-shop/').replace(/\/?$/, '/');
 const isServerBuild = process.env.DDON_SHOP_BASE_URL === '/web/shop/' || ingameAssetBase === '/web/shop/';
 const manualWebBase = (process.env.DDON_MANUAL_WEB_BASE || (isServerBuild ? '/web/manual/' : 'https://ddon-research.github.io/ddon-manual/')).replace(/\/?$/, '/');
 const manualIngameBase = (process.env.DDON_MANUAL_INGAME_BASE || (ingameAssetBase === '/web/shop/' ? '/web/manual/nojs/' : '/ddon-manual/')).replace(/\/?$/, '/');
@@ -95,7 +96,12 @@ function resolveLink(href, fromRel) {
   }
   if (resolved.startsWith('/shop/')) {
     const id = resolved.slice('/shop/'.length).replace(/\/index\.html$/, '').replace(/\.html$/, '').replace(/\/$/, '');
-    if (allDocIds.has(id)) return { kind: 'page', to: '/' + id + (frag ? '#' + frag : ''), docId: id };
+    if (allDocIds.has(id)) {
+      if (id.startsWith('ingame/')) {
+        return { kind: 'ingame', subPath: id.slice('ingame/'.length), frag: frag ? '#' + frag : '', docId: id };
+      }
+      return { kind: 'page', to: '/' + id + (frag ? '#' + frag : ''), docId: id };
+    }
     return { kind: 'missing', to: resolved };
   }
   return { kind: 'missing', to: resolved };
@@ -211,6 +217,9 @@ function jsx(n, fromRel) {
     const r = resolveLink(attr(n, 'href'), fromRel);
     const rest = attrs(n, ['href', 'target']);
     if (r.kind === 'page') return `<Link to=${JSON.stringify(r.to)}${rest}>${kids()}</Link>`;
+    if (r.kind === 'ingame') {
+      return `<a href=${JSON.stringify(webBaseUrl + 'ingame/' + r.subPath + '/' + r.frag)}${rest}>${kids()}</a>`;
+    }
     if (r.kind === 'manual') {
       const targetUrl = manualWebBase + r.slug + r.frag;
       return manualWebBase.startsWith('/')
@@ -287,10 +296,8 @@ function htmlIngame(n, fromRel) {
         : manualIngameBase + r.slug + r.frag;
       return `<a href="${targetUrl}"${at(['href', 'target'])}>${kids()}</a>`;
     }
-    if (r.kind === 'page' && r.docId.startsWith('ingame/')) {
-      const target = r.docId.slice('ingame/'.length) + '/index.html';
-      const frag = r.to.includes('#') ? '#' + r.to.split('#')[1] : '';
-      return `<a href="${ingameAssetBase}${target}${frag}"${at(['href', 'target'])}>${kids()}</a>`;
+    if (r.kind === 'ingame') {
+      return `<a href="${ingameAssetBase}${r.subPath}/index.html${r.frag}"${at(['href', 'target'])}>${kids()}</a>`;
     }
     const parentId = n.parentNode?.tagName === 'li' ? attr(n.parentNode, 'id') || '' : '';
     if (r.kind === 'none' && /^tab\d/.test(parentId)) {
@@ -401,17 +408,19 @@ for (const rel of archivedHtmlFiles) {
   titles[id] = title;
   parsedDocs[rel] = { doc, nodes, title, isIngame, id };
 
-  const mdxBody = nodes.map((n) => jsx(n, rel)).join('').replace(/\n{2,}/g, '\n').trim();
-  const wrapped = `<div className=${JSON.stringify('contents ' + (isIngame ? 'shop-ingame-doc' : 'shop-pc-doc'))}>\n${mdxBody}\n</div>`;
-  const outPath = path.join(docsDir, id + '.mdx');
-  fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(
-    outPath,
-    ['---', `id: ${JSON.stringify(posixpath.basename(id))}`, `title: ${JSON.stringify(title)}`, `slug: ${JSON.stringify('/' + id)}`, 'hide_title: true', 'custom_edit_url: null', '---', '', `{/* Ported from archive/shop/${rel} by tools/port.mjs */}`, '', wrapped, ''].join('\n'),
-  );
+  if (!isIngame) {
+    const mdxBody = nodes.map((n) => jsx(n, rel)).join('').replace(/\n{2,}/g, '\n').trim();
+    const wrapped = `<div className=${JSON.stringify('contents shop-pc-doc')}>\n${mdxBody}\n</div>`;
+    const outPath = path.join(docsDir, id + '.mdx');
+    fs.mkdirSync(path.dirname(outPath), { recursive: true });
+    fs.writeFileSync(
+      outPath,
+      ['---', `id: ${JSON.stringify(posixpath.basename(id))}`, `title: ${JSON.stringify(title)}`, `slug: ${JSON.stringify('/' + id)}`, 'hide_title: true', 'custom_edit_url: null', '---', '', `{/* Ported from archive/shop/${rel} by tools/port.mjs */}`, '', wrapped, ''].join('\n'),
+    );
 
-  if (sourcesMap.has(rel)) dates[id] = sourcesMap.get(rel);
-  search.push({ id, title, text: nodes.map(textOf).join(' ').replace(/\s+/g, ' ').trim() });
+    if (sourcesMap.has(rel)) dates[id] = sourcesMap.get(rel);
+    search.push({ id, title, text: nodes.map(textOf).join(' ').replace(/\s+/g, ' ').trim() });
+  }
   report.pages.push(id);
 }
 
@@ -487,12 +496,12 @@ if (extraPayment.length) {
   sidebar.push({ type: 'category', label: 'その他（Web）', collapsible: true, collapsed: true, className: 'section', items: extraPayment });
 }
 
-// All 29 ingame/* pages
-const ingameDocs = [...allDocIds].filter((id) => id.startsWith('ingame/')).sort().map((id) => {
-  const label = titles[id];
-  frames[id] = { sectionLabel: 'インゲームショップ', titleClass: 'title_shop', crumbs: [{ label: 'インゲーム詳細ページ', id: 'ingame/course/1' }, { label }] };
-  return { type: 'doc', id, label };
-});
+// All 29 ingame/* pages (standalone chromeless HTML under static/ingame/**)
+const ingameDocs = [...allDocIds].filter((id) => id.startsWith('ingame/')).sort().map((id) => ({
+  type: 'link',
+  label: titles[id],
+  href: 'pathname://' + webBaseUrl + 'ingame/' + id.slice('ingame/'.length) + '/',
+}));
 if (ingameDocs.length) {
   sidebar.push({ type: 'category', label: 'インゲーム詳細ページ', collapsible: true, collapsed: true, className: 'section', items: ingameDocs });
 }
@@ -575,9 +584,6 @@ const ingameCssRaw = [
   rewriteCssUrls(shopLayoutRaw, '/shop/css/shop.layout.css', `${ingameAssetBase}img/`, copyIngameImage),
   '._parts_informationArticle img { max-width: 450px; }',
   '#shopIngame ._parts_informationArticle img { max-width: 450px; }',
-  '._parts_ui_noteBox { margin: 10px 0; padding: 10px; background: #3c0312; border: 2px solid #f40442; color: #fff; }',
-  '._parts_ui_noteBox p.ttl { margin: 0 0 6px; padding: 0; position: static; font-weight: bold; color: #f40442; }',
-  '._parts_ui_noteBox .read { position: static; }',
 ].join('\n');
 fs.writeFileSync(path.join(ingameDir, 'ingame.css'), ingameCssRaw);
 

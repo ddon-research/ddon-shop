@@ -55,7 +55,7 @@ const config = {
           { type: 'html', position: 'left', value: tab('レスタニアニュース') },
           { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + manualHref + '" target="_blank" rel="noopener noreferrer">プレイマニュアル</a>' },
           { type: 'custom-shopDropdown', to: '/', label: 'ショップ＆グッズ', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
-          { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + baseUrl + 'ingame/index.html" target="_self">インゲーム版</a>' },
+          { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + baseUrl + 'ingame/" target="_self">インゲーム版</a>' },
         ],
       },
       prism: { theme: prismThemes.github },
