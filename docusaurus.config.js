@@ -6,6 +6,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 const baseUrl = process.env.DDON_SHOP_BASE_URL || '/ddon-shop/';
 const english = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
+const membersHref = 'https://ddon-research.github.io/ddon-members/' + (english ? 'en/' : '');
 const manualHref = (baseUrl === '/web/shop/' ? '/web/manual/' : 'https://ddon-research.github.io/ddon-manual/') + (english ? 'en/' : '');
 const ingameHref = baseUrl + (english ? 'ingame-en/' : 'ingame/');
 const tab = (ja, en) => `<span class="gnavi-tab">${english ? en : ja}</span>`;
@@ -65,7 +66,7 @@ const config = {
       colorMode: { defaultMode: 'light', disableSwitch: true, respectPrefersColorScheme: false },
       navbar: {
         items: [
-          { type: 'html', position: 'left', value: tab('メンバーサイト', 'Members Site') },
+          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + membersHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Members Site' : 'メンバーサイト') + '</a>' },
           { type: 'html', position: 'left', value: tab('レスタニアニュース', 'Lestania News') },
           { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + manualHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Play Manual' : 'プレイマニュアル') + '</a>' },
           { type: 'custom-shopDropdown', to: '/', label: english ? 'Shop & Goods' : 'ショップ＆グッズ', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
