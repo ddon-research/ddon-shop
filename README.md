@@ -3,6 +3,10 @@
 The Shop & Goods section of Dragon's Dogma Online's members site (ドラゴンズドグマ オンライン
 ショップ＆グッズ), kept for preservation.
 
+**Live Site:** [Japanese](https://ddon-research.github.io/ddon-shop/) · [English](https://ddon-research.github.io/ddon-shop/en/)
+
+[![ddon-shop Preview](.github/preview.png)](https://ddon-research.github.io/ddon-shop/en/)
+
 ## The source: `archive/`
 
 `archive/` holds the archived Shop & Goods pages and assets exactly as captured from the Wayback
@@ -71,6 +75,17 @@ npm run start         # local preview
 `npm run build` fails if the built site makes any external request outside itself
 (`tools/check-external.mjs`) or if any of the 109 ported pages diverges from its archived
 Japanese text (`tools/check-text.mjs`).
+
+## Related Archives & Sites
+
+| Section | Original Domain | Repository | Live Site |
+| :--- | :--- | :--- | :--- |
+| **Official Site & Starting Guide** | `www.dd-on.jp/` | [`ddon-research/ddon-starting`](https://github.com/ddon-research/ddon-starting) | [JP](https://ddon-research.github.io/ddon-starting/) · [EN](https://ddon-research.github.io/ddon-starting/en/) |
+| **Official Members Site** | `members.dd-on.jp/` | [`ddon-research/ddon-members`](https://github.com/ddon-research/ddon-members) | [JP](https://ddon-research.github.io/ddon-members/) · [EN](https://ddon-research.github.io/ddon-members/en/) |
+| **Lestania News** | `members.dd-on.jp/lestanianews/` | [`ddon-research/ddon-news`](https://github.com/ddon-research/ddon-news) | [JP](https://ddon-research.github.io/ddon-news/) · [EN](https://ddon-research.github.io/ddon-news/en/) |
+| **Play Manual** | `members.dd-on.jp/manual/` | [`ddon-research/ddon-manual`](https://github.com/ddon-research/ddon-manual) | [JP](https://ddon-research.github.io/ddon-manual/) · [EN](https://ddon-research.github.io/ddon-manual/en/) |
+| **Shop & Goods** | `members.dd-on.jp/shop/` *(this repo)* | [`ddon-research/ddon-shop`](https://github.com/ddon-research/ddon-shop) | [JP](https://ddon-research.github.io/ddon-shop/) · [EN](https://ddon-research.github.io/ddon-shop/en/) |
+| **Certified Net Cafe** | `netcafe.dd-on.jp/` | [`ddon-research/ddon-netcafe`](https://github.com/ddon-research/ddon-netcafe) | [JP](https://ddon-research.github.io/ddon-netcafe/) · [EN](https://ddon-research.github.io/ddon-netcafe/en/) |
 
 ## Deploy
 
