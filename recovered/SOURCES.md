@@ -347,6 +347,11 @@ User-approved promotional/earlier-edition candidates saved to `shop/img/payment/
 | `shop/img/payment/image_lot79_01.jpg` | 600x360 | 50995 | `c27546b86cb4` | `ddon-web-archive` | Official Capcom banner (`info/u/image/2505_2.jpg`): info/detail/2/2505 banner for lot/79 |
 
 
+| `shop/img/payment/image_lot61_01_campaign2.jpg` | 640x280 | 114684 | `e42534a8f5c6` | `ddon-members` | Official Capcom banner (`info/u/image/1944_3.jpg`): info/detail/2/1944 exact 640x280 hero banner for lot/61 (巨匠の戎衣) |
+| `shop/img/payment/image_lot55_01_campaign.jpg` | 600x263 | 107184 | `0285d76a17b1` | `ddon-members` | Official Capcom banner (`info/u/image/1713_6.jpg`): info/detail/2/1713 banner for lot/55 (蒼嵐の先駆者) |
+| `shop/img/payment/image_lot72_01_campaign2.jpg` | 600x263 | 113843 | `41672c0c8683` | `ddon-members` | Official Capcom banner (`info/u/image/2340_4.jpg`): info/detail/2/2340 banner for lot/72 (忠誠の刃) |
+| `shop/img/payment/image_mandragora.jpg` | 600x338 | 87875 | `e5440840b0f9` | `ddon-members` | Official Capcom image (`info/u/image/1713_1.jpg`): info/detail/2/1713 official promo image linked directly to マンドラゴラ即時育成 (payment/other/2) |
+
 ## Recovered Exact Official Shop Images from `kagesato.blog.fc2.com`
 
 Exact-edition official Capcom banners, showcases, and promo images verified by title, context, and pixel dimensions from `kagesato.blog.fc2.com` (`blog-imgs-*.fc2.com`): **6**
@@ -359,3 +364,11 @@ Exact-edition official Capcom banners, showcases, and promo images verified by t
 | `shop/img/payment/image_lot7_02.jpg` | 640x560 | 117399 | `97ba50e52497` | `kagesato` | http://blog-imgs-86.fc2.com/k/a/g/kagesato/20160105023513800.jpg (`blog-entry-395`, 2016-01-06: exact `lot/7` armor showcase) |
 | `shop/img/payment/image_lot70_04.jpg` | 600x428 | 50092 | `47f2be2963f5` | `kagesato` | https://blog-imgs-117.fc2.com/k/a/g/kagesato/20180630052240abf.jpg (`blog-entry-1321`, 2018-06-30: `※サングラス着用時イメージ` bonus preview for `lot/70` & `lot/71`) |
 | `shop/img/payment/image_specialBoardQuest.jpg` | 640x280 | 134485 | `d4c9a1dcb2ea` | `kagesato` | https://blog-imgs-116.fc2.com/k/a/g/kagesato/20171214205301027.jpg (`blog-entry-1124`, 2017-12-15: exact `payment/other/4` hero banner) |
+
+## Reconstructed CSS Divider Assets (`shop.layout.css`)
+
+| Shop Path | Dimensions | Bytes | Notes |
+| :--- | :--- | ---: | :--- |
+| `shop/img/payment/doubleline_red.gif` | 1x4 | — | Transparent `repeat-x` double horizontal hairline matching `.doubleline-red` in `archive/shop/css/shop.layout.css` |
+| `shop/img/payment/doubleline_white.gif` | 1x4 | — | Transparent `repeat-x` double horizontal hairline matching `.doubleline-white` in `archive/shop/css/shop.layout.css` |
+

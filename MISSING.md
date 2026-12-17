@@ -2,12 +2,10 @@
 
 Written by `npm run port` (`tools/port.mjs`); the archive never captured these assets or pages on Wayback Machine (`members.dd-on.jp` cut-off `2019-12-20`). In `static/ingame/`, missing images and scripts are omitted so NetFront 3.5 never stalls.
 
-## Missing images / assets (27)
+## Missing images / assets (21)
 
 | target | referenced by |
 | --- | --- |
-| `/shop/img/payment/doubleline_red.gif` | /shop/css/shop.layout.css |
-| `/shop/img/payment/doubleline_white.gif` | /shop/css/shop.layout.css |
 | `/shop/img/payment/icon_lot61.jpg` | payment/lot/61/index.html |
 | `/shop/img/payment/icon_lot70.jpg` | payment/lot/70/index.html |
 | `/shop/img/payment/icon_lot71.jpg` | payment/lot/71/index.html |
@@ -17,18 +15,14 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/shop/img/payment/image_lot53_00.jpg` | payment/lot/53/index.html |
 | `/shop/img/payment/image_lot53_01.jpg` | payment/lot/53/index.html |
 | `/shop/img/payment/image_lot53_03.jpg` | payment/lot/53/index.html |
-| `/shop/img/payment/image_lot55_01_campaign.jpg` | payment/lot/55/index.html |
-| `/shop/img/payment/image_lot61_01_campaign2.jpg` | payment/lot/61/index.html |
 | `/shop/img/payment/image_lot62.jpg` | payment/lot/62/index.html |
 | `/shop/img/payment/image_lot70_01.jpg` | payment/lot/70/index.html |
 | `/shop/img/payment/image_lot70_03.jpg` | payment/lot/70/index.html, payment/lot/71/index.html |
 | `/shop/img/payment/image_lot71_01.jpg` | payment/lot/71/index.html |
-| `/shop/img/payment/image_lot72_01_campaign2.jpg` | payment/lot/72/index.html |
 | `/shop/img/payment/image_lot73_01_campaign2.jpg` | payment/lot/73/index.html |
 | `/shop/img/payment/image_lot73_02.jpg` | payment/lot/73/index.html |
 | `/shop/img/payment/image_lot74_01_campaign2.jpg` | payment/lot/74/index.html |
 | `/shop/img/payment/image_lot74_02.jpg` | payment/lot/74/index.html |
-| `/shop/img/payment/image_mandragora.jpg` | payment/other/2/index.html |
 | `/shop/img/payment/image_portion_03.jpg` | payment/other/7/index.html |
 | `/shop/img/payment/image_retry.jpg` | payment/stone/retry/index.html |
 | `/shop/img/payment/image_war.jpg` | payment/other/3/index.html |
