@@ -159,8 +159,23 @@
       "items": [
         {
           "type": "doc",
+          "id": "payment/other/9",
+          "label": "Lv.100＆ジョブ修練セット"
+        },
+        {
+          "type": "doc",
+          "id": "payment/other/10",
+          "label": "Lv.100になる宝珠"
+        },
+        {
+          "type": "doc",
           "id": "payment/other/7",
           "label": "ジョブ修練全解放"
+        },
+        {
+          "type": "doc",
+          "id": "payment/other/8",
+          "label": "黒呪の迷宮"
         },
         {
           "type": "doc",

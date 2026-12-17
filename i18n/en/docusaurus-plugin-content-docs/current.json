@@ -80,8 +80,17 @@
   "sidebar.shop.category.その他": {
     "message": "Other"
   },
+  "sidebar.shop.doc.Lv.100＆ジョブ修練セット": {
+    "message": "Lv. 100 and Vocation Training Set"
+  },
+  "sidebar.shop.doc.Lv.100になる宝珠": {
+    "message": "Orb to Reach Lv. 100"
+  },
   "sidebar.shop.doc.ジョブ修練全解放": {
     "message": "Unlock All Job Training"
+  },
+  "sidebar.shop.doc.黒呪の迷宮": {
+    "message": "Bitterblack Maze"
   },
   "sidebar.shop.doc.ボードクエスト一括クリア": {
     "message": "Board Quest All Clear"

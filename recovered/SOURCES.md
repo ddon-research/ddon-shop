@@ -372,3 +372,20 @@ Exact-edition official Capcom banners, showcases, and promo images verified by t
 | `shop/img/payment/doubleline_red.gif` | 1x4 | — | Transparent `repeat-x` double horizontal hairline matching `.doubleline-red` in `archive/shop/css/shop.layout.css` |
 | `shop/img/payment/doubleline_white.gif` | 1x4 | — | Transparent `repeat-x` double horizontal hairline matching `.doubleline-white` in `archive/shop/css/shop.layout.css` |
 
+## Approved Official Promo Banner Alternates (Shop Lots 70–74)
+
+| Shop Path | Dimensions | Bytes | SHA-256 (prefix) | Kind | Source / Notes |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| `shop/img/payment/image_lot70_03.jpg` | 600x360 | 64056 | `a31e5940ace1` | `approved-alt` | PRTimes #700 (600x360, '2018年モデル' 4-character Swimsuit 2018 showcase; https://prtimes.jp/i/13450/700/resize/d13450-700-822753-4.jpg) |
+| `shop/img/payment/image_lot70_01.jpg` | 590x180 | 40592 | `1014754db654` | `approved-alt` | PlayStation.Blog Japan 2018-07-05 (590x180, official '魅惑の水着2018' announcement banner; https://blog.ja.playstation.com/tachyon/sites/7/2018/07/20180705-ddon-09.jpg) |
+| `shop/img/payment/image_lot71_01.jpg` | 590x180 | 40592 | `1014754db654` | `approved-alt` | PlayStation.Blog Japan 2018-07-05 (590x180, official '魅惑の水着2018' announcement banner; https://blog.ja.playstation.com/tachyon/sites/7/2018/07/20180705-ddon-09.jpg) |
+| `shop/img/payment/image_lot73_02.jpg` | 600x316 | 60006 | `dac7bfb71387` | `approved-alt` | Official Capcom 4-character showcase (`info/u/image/2340_5.jpg` from notice 2/2340, 600x316: 白衛騎士団のお楽しみ袋 male & female outfits) |
+| `shop/img/payment/image_lot74_02.jpg` | 600x316 | 60006 | `dac7bfb71387` | `approved-alt` | Official Capcom 4-character showcase (`info/u/image/2340_5.jpg` from notice 2/2340, 600x316: 白衛騎士団のお楽しみ袋 male & female outfits) |
+
+## Recovered Missing Shop HTML Pages (`data.commoncrawl.org`)
+
+| Shop Path | Crawl (Timestamp) | Bytes | SHA-256 (prefix) | Original URL |
+| :--- | :--- | ---: | :--- | :--- |
+| `shop/payment/other/8/index.html` | CC-MAIN-2019-09 (20190220004512) | 20433 | `93f8d3768951` | https://members.dd-on.jp/shop/payment/other/8 |
+| `shop/payment/other/9/index.html` | CC-MAIN-2019-09 (20190220014725) | 33100 | `3c57898399b1` | https://members.dd-on.jp/shop/payment/other/9 |
+| `shop/payment/other/10/index.html` | CC-MAIN-2019-09 (20190220011424) | 26974 | `2e11f15540c6` | https://members.dd-on.jp/shop/payment/other/10 |
