@@ -2,42 +2,26 @@
 
 Written by `npm run port` (`tools/port.mjs`); the archive never captured these assets or pages on Wayback Machine (`members.dd-on.jp` cut-off `2019-12-20`). In `static/ingame/`, missing images and scripts are omitted so NetFront 3.5 never stalls.
 
-## Missing images / assets (19)
+## Missing images / assets (7)
 
 | target | referenced by |
 | --- | --- |
 | `/shop/img/payment/icon_lot61.jpg` | payment/lot/61/index.html |
 | `/shop/img/payment/icon_lot70.jpg` | payment/lot/70/index.html |
 | `/shop/img/payment/icon_lot71.jpg` | payment/lot/71/index.html |
-| `/shop/img/payment/image_kokuzyu.jpg` | payment/other/8/index.html |
-| `/shop/img/payment/image_lot10.jpg` | payment/lot/10/index.html |
-| `/shop/img/payment/image_lot11.jpg` | payment/lot/11/index.html |
-| `/shop/img/payment/image_lot2.jpg` | payment/lot/2/index.html |
 | `/shop/img/payment/image_lot53_00.jpg` | payment/lot/53/index.html |
-| `/shop/img/payment/image_lot53_01.jpg` | payment/lot/53/index.html |
-| `/shop/img/payment/image_lot53_03.jpg` | payment/lot/53/index.html |
 | `/shop/img/payment/image_lot62.jpg` | payment/lot/62/index.html |
-| `/shop/img/payment/image_lot73_01_campaign2.jpg` | payment/lot/73/index.html |
-| `/shop/img/payment/image_lot74_01_campaign2.jpg` | payment/lot/74/index.html |
 | `/shop/img/payment/image_portion_02.jpg` | payment/other/10/index.html, payment/other/9/index.html |
-| `/shop/img/payment/image_portion_03.jpg` | payment/other/7/index.html, payment/other/9/index.html |
-| `/shop/img/payment/image_portion_04.jpg` | payment/other/10/index.html, payment/other/9/index.html |
-| `/shop/img/payment/image_retry.jpg` | payment/stone/retry/index.html |
-| `/shop/img/payment/image_war.jpg` | payment/other/3/index.html |
 | `/sp_ingame/campaign/bnr/lotto/lot_icon_170817_01.jpg` | payment/lot/55/index.html |
 
-## Missing pages (8)
+## Missing pages (4)
 
 | target | referenced by |
 | --- | --- |
-| `/info/detail/2/122` | payment/goods/pc/index.html |
-| `/info/detail/2/1268` | payment/other/1/index.html |
-| `/info/detail/2/1269` | payment/lot/44/index.html |
 | `/info/detail/4/174` | payment/goods/books/index.html |
 | `/info/detail/4/195` | payment/goods/accessories/index.html |
 | `/info/detail/4/2139` | payment/goods/pc/index.html |
 | `/info/detail/4/68` | payment/goods/etc/index.html |
-| `/info/detail/4/945` | payment/goods/accessories/index.html |
 
 ## External links (kept as text, no request) (10)
 

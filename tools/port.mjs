@@ -36,8 +36,14 @@ const LIVE_MEMBERS_ROUTES = new Set([
   'info/detail/2/1712',
   'info/detail/2/2131',
   'info/detail/4/451',
+  'info/detail/4/945',
   'support/inquiry',
   'info/special/app_companion/top',
+]);
+const LIVE_MEMBERS_ALIASES = new Map([
+  ['info/detail/2/122', 'info/detail/0/122'],
+  ['info/detail/2/1268', 'info/detail/0/1268'],
+  ['info/detail/2/1269', 'info/detail/0/1269'],
 ]);
 
 const ytStatusPath = path.join(root, 'src', 'data', 'youtube-status.json');
@@ -163,8 +169,9 @@ function resolveLink(href, fromRel) {
   }
   if (resolved.startsWith('/info/') || resolved.startsWith('/support/')) {
     const subPath = resolved.slice(1).replace(/\/index\.html$/i, '').replace(/\.html$/i, '').replace(/\/$/, '');
-    if (LIVE_MEMBERS_ROUTES.has(subPath)) {
-      return { kind: 'members', subPath, frag: frag ? '#' + frag : '' };
+    const targetSub = LIVE_MEMBERS_ALIASES.get(subPath) || (LIVE_MEMBERS_ROUTES.has(subPath) ? subPath : null);
+    if (targetSub) {
+      return { kind: 'members', subPath: targetSub, frag: frag ? '#' + frag : '' };
     }
     return { kind: 'missing', to: resolved };
   }
