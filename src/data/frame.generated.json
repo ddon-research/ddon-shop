@@ -588,6 +588,32 @@
       }
     ]
   },
+  "payment/lot/17": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "古種族戦士の装い（再配信キャンペーン）"
+      }
+    ]
+  },
+  "payment/lot/18": {
+    "sectionLabel": "トレジャーズロット",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "トレジャーズロット一覧",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "古種族少女の装い（再配信キャンペーン）"
+      }
+    ]
+  },
   "payment/lot/19": {
     "sectionLabel": "トレジャーズロット",
     "titleClass": "title_lot",

@@ -588,6 +588,32 @@
       }
     ]
   },
+  "payment/lot/17": {
+    "sectionLabel": "Treasure Lot",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "Treasure Lot List",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "Ancient Tribe Soldier Attire (Rerun Campaign)"
+      }
+    ]
+  },
+  "payment/lot/18": {
+    "sectionLabel": "Treasure Lot",
+    "titleClass": "title_lot",
+    "crumbs": [
+      {
+        "label": "Treasure Lot List",
+        "id": "payment/lot/top"
+      },
+      {
+        "label": "Ancient Tribe Girl Attire (Rerun Campaign)"
+      }
+    ]
+  },
   "payment/lot/19": {
     "sectionLabel": "Treasure Lot",
     "titleClass": "title_lot",

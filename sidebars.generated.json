@@ -328,6 +328,18 @@
         },
         {
           "type": "doc",
+          "id": "payment/lot/17",
+          "label": "古種族戦士の装い（再配信キャンペーン）",
+          "key": "payment/lot/17"
+        },
+        {
+          "type": "doc",
+          "id": "payment/lot/18",
+          "label": "古種族少女の装い（再配信キャンペーン）",
+          "key": "payment/lot/18"
+        },
+        {
+          "type": "doc",
           "id": "payment/lot/19",
           "label": "いにしえの鼓動",
           "key": "payment/lot/19"
