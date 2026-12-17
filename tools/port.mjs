@@ -963,6 +963,28 @@ const mapping = {
   fallback: 'index.html',
   confirm_fallback: 'confirm.html',
 };
+// The PC client opens the same lineup for details and the final notice.
+// Keep both views useful even when images or script execution are unavailable.
+const products = JSON.parse(fs.readFileSync(path.join(root, 'tools/pc-products.json'), 'utf8'));
+const escapePanel = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+fs.mkdirSync(path.join(ingameDir, 'products'), { recursive: true });
+for (const [id, product] of Object.entries(products)) {
+  if (!/^\d+$/.test(id)) throw new Error('Invalid lineup ID');
+  const file = 'products/' + id + '.html';
+  mapping.lineups[id] = file;
+  const panel = `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>${escapePanel(product.name)}</title>
+<link rel="stylesheet" type="text/css" href="${ingameAssetBase}ingame.css"></head>
+<body bgcolor="#191919" text="#d5d4d4" style="margin:0;padding:0">
+<div style="width:340px;padding:4px 8px;font-size:14px;line-height:20px">
+<div style="color:#edcd87">${product.gp} GP &nbsp; ${escapePanel(product.name)}</div>
+<div>${escapePanel(product.jp)} × ${product.count}</div>
+<div>アイテムポストに届きます。</div>
+<div>Collect your purchase from Item Post.</div>
+</div></body></html>\n`;
+  fs.writeFileSync(path.join(ingameDir, file), panel);
+}
 fs.writeFileSync(path.join(ingameDir, 'mapping.json'), JSON.stringify(mapping, null, 2) + '\n');
 
 // 4. Verify NetFront asset integrity inside static/ingame/

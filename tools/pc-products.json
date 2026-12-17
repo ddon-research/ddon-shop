@@ -1,0 +1,140 @@
+{
+  "1": {
+    "name": "Superior Healing Elixir x5",
+    "jp": "癒しの妙薬・上",
+    "count": 5,
+    "gp": 1
+  },
+  "2": {
+    "name": "Superior Quality Gala Extract x5",
+    "jp": "高級ガラエキス・上",
+    "count": 5,
+    "gp": 1
+  },
+  "180": {
+    "name": "White Dragon Attack Upgrade Rock x1",
+    "jp": "白竜印の攻錬石",
+    "count": 1,
+    "gp": 1
+  },
+  "181": {
+    "name": "White Dragon Attack Upgrade Rock x4",
+    "jp": "白竜印の攻錬石",
+    "count": 4,
+    "gp": 3
+  },
+  "182": {
+    "name": "White Dragon Defense Upgrade Rock x1",
+    "jp": "白竜印の護錬石",
+    "count": 1,
+    "gp": 1
+  },
+  "183": {
+    "name": "White Dragon Defense Upgrade Rock x4",
+    "jp": "白竜印の護錬石",
+    "count": 4,
+    "gp": 3
+  },
+  "532": {
+    "name": "Crest of Burning+ x1",
+    "jp": "延焼のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "533": {
+    "name": "Crest of Freezing+ x1",
+    "jp": "凍結のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "534": {
+    "name": "Crest of Shock+ x1",
+    "jp": "感電のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "535": {
+    "name": "Crest of Holy Drain+ x1",
+    "jp": "聖吸のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "536": {
+    "name": "Crest of Blinding+ x1",
+    "jp": "闇霧のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "537": {
+    "name": "Crest of Greater Power+ x1",
+    "jp": "双力のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "538": {
+    "name": "Crest of Greater Magick+ x1",
+    "jp": "双魔のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "539": {
+    "name": "Crest of Power+ x1",
+    "jp": "力のクレスト・改",
+    "count": 1,
+    "gp": 1
+  },
+  "540": {
+    "name": "Crest of Magick+ x1",
+    "jp": "魔のクレスト・改",
+    "count": 1,
+    "gp": 1
+  },
+  "541": {
+    "name": "Crest of Unwavering x1",
+    "jp": "強固のクレスト",
+    "count": 1,
+    "gp": 2
+  },
+  "542": {
+    "name": "Crest of Greater Protection+ x1",
+    "jp": "防守のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "543": {
+    "name": "Crest of Greater Intelligence+ x1",
+    "jp": "良智のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "544": {
+    "name": "Crest of Stubborn Perseverance+ x1",
+    "jp": "頑耐のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "545": {
+    "name": "Crest of Fortitude+ x1",
+    "jp": "不屈のクレスト・改",
+    "count": 1,
+    "gp": 2
+  },
+  "546": {
+    "name": "Crest of Protection+ x1",
+    "jp": "守のクレスト・改",
+    "count": 1,
+    "gp": 1
+  },
+  "547": {
+    "name": "Crest of Intelligence+ x1",
+    "jp": "智のクレスト・改",
+    "count": 1,
+    "gp": 1
+  },
+  "548": {
+    "name": "Crest of Unburdening x1",
+    "jp": "装具微量化のクレスト",
+    "count": 1,
+    "gp": 1
+  }
+}

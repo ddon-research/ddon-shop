@@ -14,7 +14,31 @@
       "default": "voice/top/index.html"
     }
   },
-  "lineups": {},
+  "lineups": {
+    "1": "products/1.html",
+    "2": "products/2.html",
+    "180": "products/180.html",
+    "181": "products/181.html",
+    "182": "products/182.html",
+    "183": "products/183.html",
+    "532": "products/532.html",
+    "533": "products/533.html",
+    "534": "products/534.html",
+    "535": "products/535.html",
+    "536": "products/536.html",
+    "537": "products/537.html",
+    "538": "products/538.html",
+    "539": "products/539.html",
+    "540": "products/540.html",
+    "541": "products/541.html",
+    "542": "products/542.html",
+    "543": "products/543.html",
+    "544": "products/544.html",
+    "545": "products/545.html",
+    "546": "products/546.html",
+    "547": "products/547.html",
+    "548": "products/548.html"
+  },
   "fallback": "index.html",
   "confirm_fallback": "confirm.html"
 }
