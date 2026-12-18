@@ -17,10 +17,21 @@
   "lineups": {
     "1": "products/1.html",
     "2": "products/2.html",
+    "3": "products/3.html",
+    "52": "products/52.html",
+    "53": "products/53.html",
+    "111": "products/111.html",
+    "112": "products/112.html",
+    "113": "products/113.html",
+    "114": "products/114.html",
     "180": "products/180.html",
     "181": "products/181.html",
     "182": "products/182.html",
     "183": "products/183.html",
+    "201": "products/201.html",
+    "223": "products/223.html",
+    "237": "products/237.html",
+    "238": "products/238.html",
     "532": "products/532.html",
     "533": "products/533.html",
     "534": "products/534.html",
@@ -37,7 +48,10 @@
     "545": "products/545.html",
     "546": "products/546.html",
     "547": "products/547.html",
-    "548": "products/548.html"
+    "548": "products/548.html",
+    "9007": "products/9007.html",
+    "10001": "products/10001.html",
+    "10002": "products/10002.html"
   },
   "fallback": "index.html",
   "confirm_fallback": "confirm.html"

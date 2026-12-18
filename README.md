@@ -37,6 +37,17 @@ untouched:
 
 `tools/port.mjs` reads `archive/` first and falls back to `recovered/`.
 
+The PC confirmation cards in `tools/pc-products.json` are local
+reconstructions for the Season 2 server. They use the sale lineup ID,
+which can differ from the display ID in the purchase request.
+Lineups 1 and 2 belong to courses. The two local consumables use
+10001 and 10002. Each card names the delivery method. Course vouchers
+are activated from GP Status, immediate bundles start on confirmation
+and item purchases go to Item Post. Keep prices and IDs in sync with
+`ddon-s2-server/data/entry.toml`. Run `npm run build:server` for the
+local `/web/shop/` path and `npm run port` to restore the public paths
+in the checked-in pages.
+
 ## The port: a Docusaurus site
 
 Everything outside `archive/` and `recovered/` is the port, generated from `archive/` by

@@ -972,11 +972,19 @@ const mapping = {
 };
 // The PC client opens the same lineup for details and the final notice.
 // Keep both views useful even when images or script execution are unavailable.
+copyIngameImage(resolveArchiveAsset('/shop/img/payment/icon_course7.png', 'index.html'));
+const productDelivery = {
+  post: ['アイテムポストに届きます。', 'Collect your purchase from Item Post.'],
+  voucher: ['購入後180日以内に利用してください。', 'Activate from GP Status within 180 days.'],
+  immediate: ['購入後すぐに発動します。', 'Starts as soon as you confirm the purchase.'],
+};
 const products = JSON.parse(fs.readFileSync(path.join(root, 'tools/pc-products.json'), 'utf8'));
 const escapePanel = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 fs.mkdirSync(path.join(ingameDir, 'products'), { recursive: true });
 for (const [id, product] of Object.entries(products)) {
   if (!/^\d+$/.test(id)) throw new Error('Invalid lineup ID');
+  const delivery = productDelivery[product.delivery ?? 'post'];
+  if (!Array.isArray(delivery)) throw new Error('Invalid delivery method for lineup ' + id);
   const file = 'products/' + id + '.html';
   mapping.lineups[id] = file;
   const panel = `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
@@ -987,8 +995,8 @@ for (const [id, product] of Object.entries(products)) {
 <div style="width:340px;padding:4px 8px;font-size:14px;line-height:20px">
 <div style="color:#edcd87">${product.gp} GP &nbsp; ${escapePanel(product.name)}</div>
 <div>${escapePanel(product.jp)} × ${product.count}</div>
-<div>アイテムポストに届きます。</div>
-<div>Collect your purchase from Item Post.</div>
+<div>${escapePanel(delivery[0])}</div>
+<div>${escapePanel(delivery[1])}</div>
 </div></body></html>\n`;
   fs.writeFileSync(path.join(ingameDir, file), panel);
 }
