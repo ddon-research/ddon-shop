@@ -45,7 +45,10 @@ Lineups 1 and 2 belong to courses. The two local consumables use
 are activated from GP Status, immediate bundles start on confirmation
 and item purchases go to Item Post. The twelve paid pawn voices in
 category 7 unlock once per Arisen for pawn creation and salon edits.
-Each voice is specific to one palette. Keep prices and IDs in sync with
+Each voice is specific to one palette. Category 3 sells 720-hour tickets
+for one hire of Arms, Qualio or Many at a riftstone. The 1 GP temporary
+assistants are selected during crafting and use a separate price list.
+Keep prices and IDs in sync with
 `ddon-s2-server/data/entry.toml`. Run `npm run build:server` for the
 local `/web/shop/` path and `npm run port` to restore the public paths
 in the checked-in pages.

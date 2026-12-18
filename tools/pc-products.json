@@ -76,6 +76,27 @@
     "gp": 9,
     "delivery": "voice"
   },
+  "27": {
+    "name": "Arms",
+    "jp": "Arms",
+    "count": 1,
+    "gp": 5,
+    "delivery": "ticket"
+  },
+  "30": {
+    "name": "Qualio",
+    "jp": "Qualio",
+    "count": 1,
+    "gp": 5,
+    "delivery": "ticket"
+  },
+  "31": {
+    "name": "Many",
+    "jp": "Many",
+    "count": 1,
+    "gp": 5,
+    "delivery": "ticket"
+  },
   "52": {
     "name": "Reward Support (1 hour x5)",
     "jp": "報酬サポートコース（1時間）",
