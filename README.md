@@ -43,7 +43,9 @@ which can differ from the display ID in the purchase request.
 Lineups 1 and 2 belong to courses. The two local consumables use
 10001 and 10002. Each card names the delivery method. Course vouchers
 are activated from GP Status, immediate bundles start on confirmation
-and item purchases go to Item Post. Keep prices and IDs in sync with
+and item purchases go to Item Post. The twelve paid pawn voices in
+category 7 unlock once per Arisen for pawn creation and salon edits.
+Each voice is specific to one palette. Keep prices and IDs in sync with
 `ddon-s2-server/data/entry.toml`. Run `npm run build:server` for the
 local `/web/shop/` path and `npm run port` to restore the public paths
 in the checked-in pages.

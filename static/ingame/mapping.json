@@ -10,6 +10,9 @@
     "3": {
       "default": "pawn/top/index.html"
     },
+    "7": {
+      "default": "voice/top/index.html"
+    },
     "8": {
       "default": "voice/top/index.html"
     }
@@ -18,12 +21,24 @@
     "1": "products/1.html",
     "2": "products/2.html",
     "3": "products/3.html",
+    "18": "products/18.html",
+    "19": "products/19.html",
+    "20": "products/20.html",
+    "21": "products/21.html",
+    "22": "products/22.html",
+    "23": "products/23.html",
+    "24": "products/24.html",
+    "25": "products/25.html",
     "52": "products/52.html",
     "53": "products/53.html",
     "111": "products/111.html",
     "112": "products/112.html",
     "113": "products/113.html",
     "114": "products/114.html",
+    "116": "products/116.html",
+    "117": "products/117.html",
+    "118": "products/118.html",
+    "119": "products/119.html",
     "180": "products/180.html",
     "181": "products/181.html",
     "182": "products/182.html",

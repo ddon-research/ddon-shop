@@ -20,6 +20,62 @@
     "gp": 4,
     "delivery": "voucher"
   },
+  "18": {
+    "name": "Pawn voice (Hiroshi Kamiya)",
+    "jp": "ポーンボイス（神谷浩史）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "19": {
+    "name": "Pawn voice (Yuichi Nakamura)",
+    "jp": "ポーンボイス（中村悠一）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "20": {
+    "name": "Pawn voice (Hiroki Yasumoto)",
+    "jp": "ポーンボイス（安元洋貴）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "21": {
+    "name": "Pawn voice (Tetsuya Kakihara)",
+    "jp": "ポーンボイス（柿原徹也）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "22": {
+    "name": "Pawn voice (Nana Mizuki)",
+    "jp": "ポーンボイス（水樹奈々）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "23": {
+    "name": "Pawn voice (Maaya Sakamoto)",
+    "jp": "ポーンボイス（坂本真綾）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "24": {
+    "name": "Pawn voice (Rie Tanaka)",
+    "jp": "ポーンボイス（田中理恵）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "25": {
+    "name": "Pawn voice (Chiwa Saito)",
+    "jp": "ポーンボイス（斎藤千和）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
   "52": {
     "name": "Reward Support (1 hour x5)",
     "jp": "報酬サポートコース（1時間）",
@@ -61,6 +117,34 @@
     "count": 1,
     "gp": 9,
     "delivery": "voucher"
+  },
+  "116": {
+    "name": "Pawn voice (Takahiro Sakurai)",
+    "jp": "ポーンボイス（櫻井孝宏）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "117": {
+    "name": "Pawn voice (Toshiyuki Morikawa)",
+    "jp": "ポーンボイス（森川智之）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "118": {
+    "name": "Pawn voice (Yui Horie)",
+    "jp": "ポーンボイス（堀江由衣）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
+  },
+  "119": {
+    "name": "Pawn voice (Emiri Kato)",
+    "jp": "ポーンボイス（加藤英美里）",
+    "count": 1,
+    "gp": 9,
+    "delivery": "voice"
   },
   "180": {
     "name": "White Dragon Attack Upgrade Rock x1",

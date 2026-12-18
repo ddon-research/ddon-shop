@@ -964,6 +964,7 @@ const mapping = {
       '9': 'course/9/index.html',
     },
     '3': { default: 'pawn/top/index.html' },
+    '7': { default: 'voice/top/index.html' },
     '8': { default: 'voice/top/index.html' },
   },
   lineups: {},
@@ -974,6 +975,7 @@ const mapping = {
 // Keep both views useful even when images or script execution are unavailable.
 copyIngameImage(resolveArchiveAsset('/shop/img/payment/icon_course7.png', 'index.html'));
 const productDelivery = {
+  voice: ['メインポーン作成時と美容院で使用できます。', 'Select this permanent voice at pawn creation or in the salon.'],
   post: ['アイテムポストに届きます。', 'Collect your purchase from Item Post.'],
   voucher: ['購入後180日以内に利用してください。', 'Activate from GP Status within 180 days.'],
   immediate: ['購入後すぐに発動します。', 'Starts as soon as you confirm the purchase.'],
