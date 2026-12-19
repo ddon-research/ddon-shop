@@ -46,7 +46,8 @@ are activated from GP Status, immediate bundles start on confirmation
 and item purchases go to Item Post. A set lists each component and quantity
 on the same card. Its GP price covers the entire order. White Wings sets
 218–222 contain grade-four cosmetics. Craft Skill Reset (127) credits a
-single use at the Riftstone. Regenerate all 73
+single use at the Riftstone. Lineup 1476 starts two hours of Enemy EXP ×5
+on confirmation, following the August 2017 sale. Regenerate all 74
 cards with the sibling ddon-data-s2 catalogue adapter before rebuilding.
 The twelve paid pawn voices in
 category 7 unlock once per Arisen for pawn creation and salon edits.

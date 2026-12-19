@@ -707,6 +707,13 @@
     "count": 1,
     "gp": 10
   },
+  "1476": {
+    "name": "Enemy EXP x5 (2 hours)",
+    "jp": "討伐経験値5倍コース（2時間）",
+    "count": 1,
+    "gp": 8,
+    "delivery": "immediate"
+  },
   "9007": {
     "name": "Grand Mission (3 days)",
     "jp": "グランドミッションコース（3日）",
