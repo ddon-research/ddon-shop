@@ -945,6 +945,10 @@ function renderIngameSet(locale) {
 renderIngameSet('ja');
 // Extract any remaining English segments from ingame/ pages, and write ingame-en/ if complete.
 const ingameMissing = renderIngameSet('en');
+// Page 48 identifies this March campaign icon. The client fetches it outside the HTML.
+const radianceIcon = 'lot_icon_170316_00.jpg';
+fs.copyFileSync(path.join(staticImg, 'sp_ingame/campaign/bnr/lotto', radianceIcon),
+  path.join(ingameImg, 'shop/payment', radianceIcon));
 if (isServerBuild && !ingameMissing) {
   // The download role mounts only ingame/. English pages share its CSS and images.
   fs.cpSync(ingameEnDir, path.join(ingameDir, 'en'), { recursive: true });
@@ -997,7 +1001,7 @@ for (const [id, product] of Object.entries(products)) {
 <body bgcolor="#191919" text="#d5d4d4" style="margin:0;padding:0">
 <div style="width:340px;padding:4px 8px;font-size:14px;line-height:20px">
 <div style="color:#edcd87">${product.gp} GP &nbsp; ${escapePanel(product.name)}</div>
-<div>${escapePanel(product.jp)} × ${product.count}</div>
+${(product.contents ?? [product]).map(item => `<div>${escapePanel(item.jp)} × ${item.count}</div>`).join('\n')}
 <div>${escapePanel(delivery[0])}</div>
 <div>${escapePanel(delivery[1])}</div>
 </div></body></html>\n`;
