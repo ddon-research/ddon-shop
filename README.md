@@ -44,7 +44,9 @@ Lineups 1 and 2 belong to courses. The two local consumables use
 10001 and 10002. Each card names the delivery method. Course vouchers
 are activated from GP Status, immediate bundles start on confirmation
 and item purchases go to Item Post. A set lists each component and quantity
-on the same card. Its GP price covers the entire order. Regenerate all 67
+on the same card. Its GP price covers the entire order. White Wings sets
+218–222 contain grade-four cosmetics. Craft Skill Reset (127) credits a
+single use at the Riftstone. Regenerate all 73
 cards with the sibling ddon-data-s2 catalogue adapter before rebuilding.
 The twelve paid pawn voices in
 category 7 unlock once per Arisen for pawn creation and salon edits.
